@@ -109,24 +109,31 @@
         eyebrow: "Oberflächen-Anleitung",
         title: "Wählen Sie Ihr Player-Layout",
         intro: "Behalten Sie die vollständige Steuerung oder wechseln Sie zu einer fokussierten Ansicht für Cover, Fortschritt und die wichtigsten Tasten.",
-        surfacesTitle: "Zwei Bedienoberflächen",
-        surfacesBody: `<p>Die <strong>Seitenleiste</strong> bleibt an Chrome angeheftet und hält Last.fm-Status, Warteschlange und Werkzeuge griffbereit. Der <strong>Mini-Player</strong> ist ein separates, größenveränderbares Fenster für Wiedergabe und Cover.</p><p>Beide zeigen denselben laufenden Yandex-Music-Titel. Ein Layoutwechsel ändert nur die Darstellung; Wiedergabe, Likes, Suche im Titel und Scrobbling laufen weiter über die Erweiterung.</p>`,
+        surfacesTitle: "Symbolleistenschaltfläche",
+        surfacesBody: "<p>Nutzen Sie die Seitenleiste neben der Webseite, den Miniplayer im eigenen Fenster oder das Popup für schnellen Zugriff. Wählen Sie unter „<strong>Werkzeuge → Schnellaktionen → Symbolleistenschaltfläche</strong>“, was ein Klick auf das Erweiterungssymbol öffnet. Lassen Sie den Musik-Tab geöffnet.</p>",
         playerTitle: "Mini-Player-Layouts",
-        playerBody: `<p>Nutzen Sie den vollständigen Player für alle Bedienelemente, <strong>Progress disc</strong> für eine Cover-zentrierte Ansicht oder <strong>Ambient</strong> für ein breites Fenster, das das Cover mit seiner ermittelten Farbe verbindet.</p>`,
+        playerBody: "<p>Nutzen Sie den vollständigen Player für alle Bedienelemente, <strong>Fortschrittsring</strong> für eine Cover-zentrierte Ansicht oder <strong>Atmosphärisch</strong> für ein breites Fenster, das das Cover mit seiner ermittelten Farbe verbindet.</p>",
         playerTabsAria: "Mini-Player-Layouts",
         fullLabel: "Vollständig",
         fullPlayerAlt: "Vollständiger YM-Bridge-Mini-Player im hellen und dunklen Design",
         discPlayerAlt: "YM-Bridge-Mini-Player im Progress-disc-Layout",
         ambientPlayerAlt: "YM-Bridge-Mini-Player im Ambient-Layout",
         panelTitle: "Seitenleistenlayouts",
-        panelBody: `<p>Die vollständige Leiste zeigt Status und Werkzeuge. Kompakte Ansichten halten die Wiedergabe im Vordergrund: <strong>Progress disc</strong> betont das Cover, <strong>Control deck</strong> ist dicht und direkt, und <strong>Glass card</strong> legt die Steuerung über einen atmosphärischen Hintergrund.</p>`,
+        panelBody: "<p>Die vollständige Leiste zeigt Status und Werkzeuge. Kompakte Ansichten halten die Wiedergabe im Vordergrund: <strong>Fortschrittsring</strong> betont das Cover, <strong>Bedienpult</strong> ist dicht und direkt, und <strong>Glaskarte</strong> legt die Steuerung über einen atmosphärischen Hintergrund.</p>",
         panelTabsAria: "Seitenleistenlayouts",
         fullPanelAlt: "Vollständige YM-Bridge-Seitenleiste",
         discPanelAlt: "YM-Bridge-Seitenleiste im Progress-disc-Layout",
         deckPanelAlt: "YM-Bridge-Seitenleiste im Control-deck-Layout",
         glassPanelAlt: "YM-Bridge-Seitenleiste im Glass-card-Layout",
         switchTitle: "Layouts wechseln oder fest einstellen",
-        switchBody: `<p>Drücken Sie die Layouttaste oben rechts, um von der vollständigen Ansicht durch alle Kompaktvarianten zu wechseln. Fortschritt und Steuerung bleiben während des Übergangs aktiv.</p><p>Für ein festes Design öffnen Sie <strong>Global settings</strong> und wählen unter <strong>Mini player compact view</strong> oder <strong>Side panel compact view</strong> einen Wert. <strong>Cycle all</strong> behält den Rundlauf bei.</p>`
+        switchBody: "<p>Drücken Sie die Layouttaste oben rechts, um von der vollständigen Ansicht durch alle Kompaktvarianten zu wechseln. Fortschritt und Steuerung bleiben während des Übergangs aktiv.</p><p>Für ein festes Design öffnen Sie <strong>Werkzeuge → Einstellungen → Oberfläche</strong> und wählen unter <strong>Kompaktansicht des Mini-Players</strong> oder <strong>Kompaktansicht der Seitenleiste</strong> einen Wert. <strong>Alle durchwechseln</strong> behält den Rundlauf bei.</p><p>Mit „<strong>App-Farbe</strong>“ ändern Sie den Hintergrund und behalten die Akzentfarben des Covers. Öffnen Sie in unterstützten Browsern „<strong>Bild-in-Bild-Player</strong>“ im Miniplayer. Lassen Sie den Miniplayer geöffnet.</p>",
+        discLabel: "Fortschrittsring",
+        ambientLabel: "Atmosphärisch",
+        glassLabel: "Glaskarte",
+        deckLabel: "Bedienpult",
+        musicTitle: "Musikmenü",
+        musicBody: "<p>Klicken Sie in der Seitenleiste oder im Miniplayer auf die Note über dem Titel. Klicken Sie auf eine synchronisierte Zeile, um dorthin zu springen. Nach dem Scrollen kehren Sie mit „<strong>Zur aktuellen Zeile</strong>“ zurück. Texte ohne Zeitmarken scrollen Sie selbst.</p><p>Songtext · Suche · Bibliothek · Hörverlauf · Meine Welle · Neuromusik · Überblenden</p><p>Öffnen Sie neben dem Titel ⋯ und dann „<strong>Klangeinstellungen</strong>“. Hier finden Sie Tonqualität, Voreinstellungen, einen 10-Band-Equalizer und Vorverstärkung, je nach Browser und Abo.</p>",
+        lyricsAlt: "YM Bridge · Songtext · Zur aktuellen Zeile"
       },
       "guide-shortcuts": {
         metaTitle: "Yandex-Music-Tastenkürzel in Chrome | YM Bridge",
@@ -136,13 +143,13 @@
         intro: "Chrome lässt Sie eigene Tasten für YM-Bridge-Befehle vergeben und festlegen, welche wichtigen Transporttasten außerhalb des Browsers funktionieren.",
         demoAria: "Beispiel für Chrome-Tastenkürzel von YM Bridge",
         openTitle: "Chrome-Tastenkürzel öffnen",
-        openBody: `<p>Geben Sie <code>chrome://extensions/shortcuts</code> in die Adresszeile ein. Suchen Sie <strong>Yandex Music to Last.fm Bridge</strong>, drücken Sie den Stift neben einem Befehl und geben Sie die gewünschte Kombination ein.</p><p>Chrome verwaltet diese Seite und speichert die Belegung. YM Bridge kann eine bereits verwendete Taste nicht unbemerkt ersetzen.</p>`,
+        openBody: "<p>Geben Sie <code>chrome://extensions/shortcuts</code> in die Adresszeile ein. Suchen Sie <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, drücken Sie den Stift neben einem Befehl und geben Sie die gewünschte Kombination ein.</p><p>Chrome verwaltet diese Seite und speichert die Belegung. YM Bridge kann eine bereits verwendete Taste nicht unbemerkt ersetzen.</p>",
         keymapTitle: "Eine praktische Tastenbelegung",
         keymapBody: `<p>Ein Ziffernblock ist leicht zu merken: <strong>7</strong> vorheriger Titel, <strong>8</strong> Wiedergabe oder Pause, <strong>9</strong> nächster Titel sowie <strong>4</strong> und <strong>6</strong> zum Zurück- und Vorspulen. Verwenden Sie <strong>L</strong> für Like und <strong>X</strong> für Dislike.</p><p><strong>Strg + Umschalt</strong> vermeidet Konflikte mit normaler Eingabe und häufigen Browserbefehlen. Die Lautstärke kann mit <strong>Strg + Umschalt + Pfeil hoch</strong> und <strong>Pfeil runter</strong> gesteuert werden.</p>`,
         scopeTitle: "Global oder nur in Chrome",
         scopeBody: `<p>Stellen Sie <strong>Wiedergabe/Pause</strong>, <strong>Nächster</strong> und <strong>Vorheriger</strong> auf <strong>Global</strong>, wenn sie auch bei aktiver anderer Anwendung funktionieren sollen. Like, Dislike, Titelsuche und Lautstärke können in <strong>In Chrome</strong> bleiben, solange kein systemweiter Zugriff nötig ist.</p><p>Der Yandex-Music-Tab muss trotzdem geöffnet sein. Global ändert nur, wo die Taste angenommen wird; die Musikseite wird dadurch nicht gestartet.</p>`,
         conflictsTitle: "Konflikte beheben",
-        conflictsBody: `<p>Lehnt Chrome eine Kombination ab oder reagiert sie nicht, kann sie bereits von einer anderen Erweiterung oder dem Betriebssystem belegt sein. Wählen Sie eine andere Taste und testen Sie sie während der Wiedergabe.</p><p>Wird das Kürzel angenommen, aber der Titel reagiert nicht, öffnen Sie <strong>Tools</strong> und führen <strong>Control health</strong> aus. Nutzen Sie bei einer veralteten Seitenverbindung <strong>Repair controls</strong> oder laden Sie den Yandex-Music-Tab neu.</p>`
+        conflictsBody: "<p>Lehnt Chrome eine Kombination ab oder reagiert sie nicht, kann sie bereits von einer anderen Erweiterung oder dem Betriebssystem belegt sein. Wählen Sie eine andere Taste und testen Sie sie während der Wiedergabe.</p><p>Öffnen Sie in der vollständigen Seitenleiste „<strong>Werkzeuge → Schnellaktionen → Steuerungsdiagnose</strong>“. Wählen Sie „<strong>Prüfungen ausführen</strong>“ und dann „<strong>Steuerung reparieren</strong>“. Laden Sie bei Bedarf den Yandex-Music-Tab neu.</p>"
       },
       "guide-obs": {
         metaTitle: "Yandex Music Now Playing für OBS | YM Bridge",
@@ -154,18 +161,23 @@
         permissionLabel: "Vor Freigabe",
         readyLabel: "Bereit",
         permissionDemo: "Chrome benötigt eine ausdrückliche Ordnerauswahl, bevor die Erweiterung lokale Dateien erstellen kann.",
-        grantLabel: "Ordnerzugriff gewähren",
+        grantLabel: "Ordnerzugriff erlauben",
         filesAria: "Erzeugte Dateien",
         changeFolderLabel: "Ordner ändern",
-        disableLabel: "Now Playing deaktivieren",
+        disableLabel: "Titeldateien deaktivieren",
         enableTitle: "Ordnerzugriff gewähren",
-        enableBody: `<p>Öffnen Sie die Seitenleiste, klappen Sie <strong>Tools</strong> auf, wählen Sie <strong>Settings</strong> und drücken Sie im Bereich Now Playing files auf <strong>Grant folder access</strong>. Wählen Sie einen eigenen Ordner, den OBS dauerhaft lesen kann.</p><p>Chrome fragt direkt nach, weil die Erweiterung keinen Ordner für Sie auswählen darf. Die Berechtigung bleibt lokal und lässt sich über <strong>Change folder</strong> ändern oder mit <strong>Disable Now Playing</strong> entfernen.</p>`,
+        enableBody: "<p>Öffnen Sie „<strong>Werkzeuge → Einstellungen → OBS / Export</strong>“. Legen Sie über „<strong>Ordner auswählen</strong>“ einen eigenen Ordner fest, wählen Sie die Formate und aktivieren Sie „<strong>Dateien zum aktuellen Titel schreiben</strong>“. Starten Sie einen Titel, klicken Sie auf „<strong>Aktuellen Titel jetzt schreiben</strong>“ und prüfen Sie die Dateien.</p>",
         filesTitle: "Von YM Bridge geschriebene Dateien",
         filesBody: `<p><strong>now-playing.txt</strong> enthält eine einfache Zeile aus Künstler und Titel für eine OBS-Textquelle. <strong>now-playing.json</strong> bietet strukturierte Metadaten für eigene Browser-Overlays. <strong>now-playing-cover.png</strong> folgt dem aktuellen Cover, wenn der Coverexport aktiviert ist.</p><p>Bei einem Titelwechsel werden die Dateien an derselben Stelle ersetzt und bleiben auf Ihrem Computer. Last.fm-Zustellung und der optionale Desktop-Companion sind davon getrennt.</p>`,
         obsTitle: "Ausgabe zu OBS hinzufügen",
         obsBody: `<ol><li>Fügen Sie eine Quelle <strong>Text (GDI+)</strong> hinzu, aktivieren Sie das Lesen aus einer Datei und wählen Sie <strong>now-playing.txt</strong>.</li><li>Fügen Sie für <strong>now-playing-cover.png</strong> eine Quelle <strong>Bild</strong> hinzu.</li><li>Gestalten und platzieren Sie beide Quellen in Ihrer Szene. OBS erkennt spätere Dateiänderungen, ohne dass die Erweiterung OBS steuern muss.</li></ol><p>Nutzen Sie die JSON-Datei, wenn Ihr Overlay Künstler, Titel, Album oder Cover getrennt benötigt.</p>`,
         healthTitle: "Exportstatus prüfen",
-        healthBody: `<p>Öffnen Sie <strong>Control health</strong> und lesen Sie die Zeile <strong>Now Playing files</strong>. <strong>writing - just now</strong> bestätigt eine aktuelle Änderung; <strong>permission needed</strong> bedeutet, dass Chrome den Ordner erneut freigeben muss.</p><p>Sind die Titeldaten selbst veraltet, führen Sie <strong>Repair controls</strong> aus und laden den Yandex-Music-Tab neu. Ordnerzugriff repariert keine inaktive Seitenverbindung.</p>`
+        healthBody: "<p>Öffnen Sie <strong>Werkzeuge → Schnellaktionen → Steuerungsdiagnose</strong> und lesen Sie die Zeile <strong>Dateien zum aktuellen Titel</strong>. <strong>wird geschrieben · gerade eben</strong> bestätigt eine aktuelle Änderung; <strong>Berechtigung erforderlich</strong> bedeutet, dass Chrome den Ordner erneut freigeben muss.</p><p>Sind die Titeldaten selbst veraltet, führen Sie <strong>Steuerung reparieren</strong> aus und laden den Yandex-Music-Tab neu. Ordnerzugriff repariert keine inaktive Seitenverbindung.</p>",
+        exportLabel: "Dateien zum aktuellen Titel",
+        permissionHint: "Berechtigung erforderlich",
+        writingHint: "wird geschrieben · gerade eben",
+        coverLabel: "Cover",
+        imageAlt: "YM Bridge · OBS / Export · Dateien zum aktuellen Titel"
       }
     },
     es: {
@@ -175,24 +187,31 @@
         eyebrow: "Guía de interfaz",
         title: "Elige el diseño de tu reproductor",
         intro: "Conserva todos los controles o cambia a una vista centrada en la portada, el progreso y las acciones que más utilizas.",
-        surfacesTitle: "Dos superficies de control",
-        surfacesBody: `<p>El <strong>panel lateral</strong> permanece unido a Chrome y mantiene cerca el estado de Last.fm, la cola y las herramientas. El <strong>minirreproductor</strong> es una ventana independiente y redimensionable para los controles y la portada.</p><p>Ambos muestran la misma pista activa de Yandex Music. Cambiar el diseño solo modifica la presentación; la reproducción, los me gusta, la búsqueda en la pista y el scrobbling siguen a cargo de la extensión.</p>`,
+        surfacesTitle: "Botón de la barra de herramientas",
+        surfacesBody: "<p>Usa el panel lateral junto a la página, el minirreproductor en una ventana aparte o la ventana emergente para un acceso rápido. En «<strong>Herramientas → Acciones rápidas → Botón de la barra de herramientas</strong>», elige qué se abre al pulsar el icono de la extensión. Deja abierta la pestaña de música.</p>",
         playerTitle: "Diseños del minirreproductor",
-        playerBody: `<p>Usa el reproductor completo para acceder a todos los controles, <strong>Progress disc</strong> para destacar la portada o <strong>Ambient</strong> para una ventana ancha que integra la portada con el color obtenido de ella.</p>`,
+        playerBody: "<p>Usa el reproductor completo para acceder a todos los controles, <strong>Disco de progreso</strong> para destacar la portada o <strong>Ambiental</strong> para una ventana ancha que integra la portada con el color obtenido de ella.</p>",
         playerTabsAria: "Diseños del minirreproductor",
         fullLabel: "Completo",
         fullPlayerAlt: "Minirreproductor completo de YM Bridge en temas claro y oscuro",
         discPlayerAlt: "Minirreproductor YM Bridge con diseño Progress disc",
         ambientPlayerAlt: "Minirreproductor YM Bridge con diseño Ambient",
         panelTitle: "Diseños del panel lateral",
-        panelBody: `<p>El panel completo muestra estados y herramientas. Las vistas compactas mantienen la reproducción a mano: <strong>Progress disc</strong> resalta la portada, <strong>Control deck</strong> es denso y directo, y <strong>Glass card</strong> coloca los controles sobre un fondo ambiental.</p>`,
+        panelBody: "<p>El panel completo muestra estados y herramientas. Las vistas compactas mantienen la reproducción a mano: <strong>Disco de progreso</strong> resalta la portada, <strong>Panel de controles</strong> es denso y directo, y <strong>Tarjeta de cristal</strong> coloca los controles sobre un fondo ambiental.</p>",
         panelTabsAria: "Diseños del panel lateral",
         fullPanelAlt: "Panel lateral completo de YM Bridge",
         discPanelAlt: "Panel lateral YM Bridge con diseño Progress disc",
         deckPanelAlt: "Panel lateral YM Bridge con diseño Control deck",
         glassPanelAlt: "Panel lateral YM Bridge con diseño Glass card",
         switchTitle: "Recorre o fija un diseño",
-        switchBody: `<p>Pulsa el botón de diseño de la esquina superior derecha para pasar de la vista completa a cada variante compacta. El progreso y los controles siguen activos durante el cambio.</p><p>Para conservar un diseño, abre <strong>Global settings</strong> y selecciona un valor en <strong>Mini player compact view</strong> o <strong>Side panel compact view</strong>. Elige <strong>Cycle all</strong> para mantener el recorrido circular.</p>`
+        switchBody: "<p>Pulsa el botón de diseño de la esquina superior derecha para pasar de la vista completa a cada variante compacta. El progreso y los controles siguen activos durante el cambio.</p><p>Para conservar un diseño, abre <strong>Herramientas → Ajustes → Interfaz</strong> y selecciona un valor en <strong>Vista compacta del minirreproductor</strong> o <strong>Vista compacta del panel lateral</strong>. Elige <strong>Alternar todas</strong> para mantener el recorrido circular.</p><p>Con «<strong>Color de la aplicación</strong>» cambias el fondo sin perder los acentos de la portada. En navegadores compatibles, abre «<strong>Reproductor de imagen en imagen</strong>» desde el minirreproductor y deja el minirreproductor abierto.</p>",
+        discLabel: "Disco de progreso",
+        ambientLabel: "Ambiental",
+        glassLabel: "Tarjeta de cristal",
+        deckLabel: "Panel de controles",
+        musicTitle: "Menú de música",
+        musicBody: "<p>Pulsa la nota sobre la canción en el panel lateral o el minirreproductor. Pulsa una línea sincronizada para saltar a ese punto. Tras desplazarte, pulsa «<strong>Ir a la línea actual</strong>». Desplázate manualmente si la letra no tiene marcas de tiempo.</p><p>Letra · Buscar · Biblioteca · Historial de escucha · Mi ola · Neuromúsica · Fundido cruzado</p><p>Pulsa ⋯ junto a la canción y abre «<strong>Ajustes de sonido</strong>». Según el navegador y la suscripción, puedes elegir la calidad, aplicar ajustes predefinidos y ajustar las diez bandas del ecualizador y la preamplificación.</p>",
+        lyricsAlt: "YM Bridge · Letra · Ir a la línea actual"
       },
       "guide-shortcuts": {
         metaTitle: "Atajos de teclado de Yandex Music en Chrome | YM Bridge",
@@ -202,13 +221,13 @@
         intro: "Chrome permite asignar tus propias teclas a los comandos de YM Bridge y decidir qué controles esenciales funcionan fuera del navegador.",
         demoAria: "Ejemplo de atajos de teclado de Chrome para YM Bridge",
         openTitle: "Abre los atajos de Chrome",
-        openBody: `<p>Escribe <code>chrome://extensions/shortcuts</code> en la barra de direcciones. Busca <strong>Yandex Music to Last.fm Bridge</strong>, pulsa el lápiz junto a un comando e introduce la combinación deseada.</p><p>Chrome administra esta página y guarda las asignaciones. YM Bridge no puede sustituir silenciosamente una tecla que ya utilizas.</p>`,
+        openBody: "<p>Escribe <code>chrome://extensions/shortcuts</code> en la barra de direcciones. Busca <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, pulsa el lápiz junto a un comando e introduce la combinación deseada.</p><p>Chrome administra esta página y guarda las asignaciones. YM Bridge no puede sustituir silenciosamente una tecla que ya utilizas.</p>",
         keymapTitle: "Un mapa de teclas práctico",
         keymapBody: `<p>Una disposición numérica es fácil de recordar: <strong>7</strong> pista anterior, <strong>8</strong> reproducir o pausar, <strong>9</strong> pista siguiente, y <strong>4</strong> y <strong>6</strong> para retroceder y avanzar. Usa <strong>L</strong> para me gusta y <strong>X</strong> para no me gusta.</p><p>Añadir <strong>Ctrl + Mayús</strong> reduce los conflictos con la escritura y los atajos habituales del navegador. El volumen puede usar <strong>Ctrl + Mayús + Arriba</strong> y <strong>Abajo</strong>.</p>`,
         scopeTitle: "Global o solo en Chrome",
         scopeBody: `<p>Configura <strong>reproducir o pausar</strong>, <strong>siguiente</strong> y <strong>anterior</strong> como <strong>Global</strong> si deben funcionar mientras otra aplicación está activa. Mantén me gusta, no me gusta, búsqueda y volumen en <strong>In Chrome</strong> salvo que necesites acceso en todo el sistema.</p><p>La pestaña de Yandex Music debe seguir abierta. El modo global solo cambia dónde se acepta la tecla; no abre el sitio de música por sí mismo.</p>`,
         conflictsTitle: "Resuelve los conflictos",
-        conflictsBody: `<p>Si Chrome rechaza una combinación o no ocurre nada, otra extensión o el sistema operativo puede tenerla asignada. Elige otra tecla y pruébala con Yandex Music reproduciendo.</p><p>Si el atajo se acepta pero la pista no responde, abre <strong>Tools</strong> y ejecuta <strong>Control health</strong>. Usa <strong>Repair controls</strong> o recarga la pestaña de Yandex Music si la conexión con la página está desactualizada.</p>`
+        conflictsBody: "<p>Si Chrome rechaza una combinación o no ocurre nada, otra extensión o el sistema operativo puede tenerla asignada. Elige otra tecla y pruébala con Yandex Music reproduciendo.</p><p>En el panel lateral completo, abre «<strong>Herramientas → Acciones rápidas → Estado de los controles</strong>». Pulsa «<strong>Ejecutar comprobaciones</strong>» y luego «<strong>Reparar controles</strong>». Si hace falta, vuelve a cargar la pestaña de Yandex Music.</p>"
       },
       "guide-obs": {
         metaTitle: "Now Playing de Yandex Music para OBS | YM Bridge",
@@ -223,15 +242,20 @@
         grantLabel: "Conceder acceso a la carpeta",
         filesAria: "Archivos generados",
         changeFolderLabel: "Cambiar carpeta",
-        disableLabel: "Desactivar Now Playing",
+        disableLabel: "Desactivar archivos de la canción actual",
         enableTitle: "Concede acceso a una carpeta",
-        enableBody: `<p>Abre el panel lateral, despliega <strong>Tools</strong>, elige <strong>Settings</strong> y pulsa <strong>Grant folder access</strong> en la sección Now Playing files. Selecciona una carpeta dedicada que OBS pueda seguir leyendo.</p><p>Chrome pregunta directamente porque la extensión no puede elegir una carpeta por ti. El permiso permanece local y se puede cambiar con <strong>Change folder</strong> o eliminar con <strong>Disable Now Playing</strong>.</p>`,
+        enableBody: "<p>Abre «<strong>Herramientas → Ajustes → OBS / exportación</strong>». Pulsa «<strong>Elegir carpeta</strong>», elige una carpeta dedicada, selecciona los formatos y activa «<strong>Escribir archivos de la canción actual</strong>». Reproduce una canción, pulsa «<strong>Escribir la canción actual ahora</strong>» y comprueba los archivos.</p>",
         filesTitle: "Archivos que escribe YM Bridge",
         filesBody: `<p><strong>now-playing.txt</strong> contiene una línea sencilla con artista y pista para una fuente de texto de OBS. <strong>now-playing.json</strong> incluye metadatos estructurados para superposiciones personalizadas. <strong>now-playing-cover.png</strong> sigue la portada actual cuando su exportación está activada.</p><p>Los archivos se sustituyen en la misma ubicación cuando cambia la reproducción y permanecen en tu equipo. La entrega a Last.fm y el companion de escritorio opcional son funciones separadas.</p>`,
         obsTitle: "Añade la salida a OBS",
         obsBody: `<ol><li>Añade una fuente <strong>Texto (GDI+)</strong>, activa la lectura desde archivo y selecciona <strong>now-playing.txt</strong>.</li><li>Añade una fuente <strong>Imagen</strong> para <strong>now-playing-cover.png</strong>.</li><li>Da estilo y coloca ambas fuentes en la escena. OBS detectará las actualizaciones posteriores sin que la extensión controle OBS.</li></ol><p>Usa el archivo JSON cuando tu superposición necesite por separado el artista, el título, el álbum o la portada.</p>`,
         healthTitle: "Comprueba el estado de la exportación",
-        healthBody: `<p>Abre <strong>Control health</strong> y revisa la fila <strong>Now Playing files</strong>. <strong>writing - just now</strong> confirma una actualización reciente; <strong>permission needed</strong> indica que Chrome necesita volver a recibir la carpeta.</p><p>Si los propios datos de la pista están desactualizados, ejecuta <strong>Repair controls</strong> y recarga la pestaña de Yandex Music. El acceso a la carpeta no repara una conexión inactiva con la página.</p>`
+        healthBody: "<p>Abre <strong>Herramientas → Acciones rápidas → Estado de los controles</strong> y revisa la fila <strong>Archivos de la canción actual</strong>. <strong>escribiendo · ahora mismo</strong> confirma una actualización reciente; <strong>se necesita permiso</strong> indica que Chrome necesita volver a recibir la carpeta.</p><p>Si los propios datos de la pista están desactualizados, ejecuta <strong>Reparar controles</strong> y recarga la pestaña de Yandex Music. El acceso a la carpeta no repara una conexión inactiva con la página.</p>",
+        exportLabel: "Archivos de la canción actual",
+        permissionHint: "se necesita permiso",
+        writingHint: "escribiendo · ahora mismo",
+        coverLabel: "Portada",
+        imageAlt: "YM Bridge · OBS / exportación · Archivos de la canción actual"
       }
     },
     fr: {
@@ -241,24 +265,31 @@
         eyebrow: "Guide de l'interface",
         title: "Choisissez la disposition de votre lecteur",
         intro: "Gardez tous les contrôles ou passez à une vue centrée sur la pochette, la progression et les actions les plus utiles.",
-        surfacesTitle: "Deux surfaces de contrôle",
-        surfacesBody: `<p>Le <strong>panneau latéral</strong> reste attaché à Chrome et garde à portée de main l'état Last.fm, la file et les outils. Le <strong>mini-lecteur</strong> est une fenêtre indépendante et redimensionnable pour la lecture et la pochette.</p><p>Les deux affichent le même titre Yandex Music en cours. Changer de disposition modifie seulement la présentation ; lecture, mentions J'aime, navigation dans le titre et scrobbling restent gérés par l'extension.</p>`,
+        surfacesTitle: "Bouton de la barre d’outils",
+        surfacesBody: "<p>Utilisez le panneau latéral à côté de la page, le mini-lecteur dans sa propre fenêtre ou la fenêtre contextuelle pour un accès rapide. Sous « <strong>Outils → Actions rapides → Bouton de la barre d’outils</strong> », choisissez ce que l’icône de l’extension ouvre. Gardez l’onglet de musique ouvert.</p>",
         playerTitle: "Dispositions du mini-lecteur",
-        playerBody: `<p>Utilisez le lecteur complet pour tous les contrôles, <strong>Progress disc</strong> pour mettre la pochette au premier plan ou <strong>Ambient</strong> pour une fenêtre large qui fond la pochette dans sa couleur calculée.</p>`,
+        playerBody: "<p>Utilisez le lecteur complet pour tous les contrôles, <strong>Disque de progression</strong> pour mettre la pochette au premier plan ou <strong>Ambiance</strong> pour une fenêtre large qui fond la pochette dans sa couleur calculée.</p>",
         playerTabsAria: "Dispositions du mini-lecteur",
         fullLabel: "Complet",
         fullPlayerAlt: "Mini-lecteur YM Bridge complet en thèmes clair et sombre",
         discPlayerAlt: "Mini-lecteur YM Bridge en disposition Progress disc",
         ambientPlayerAlt: "Mini-lecteur YM Bridge en disposition Ambient",
         panelTitle: "Dispositions du panneau latéral",
-        panelBody: `<p>Le panneau complet présente les états et les outils. Les vues compactes gardent la lecture accessible : <strong>Progress disc</strong> valorise la pochette, <strong>Control deck</strong> est dense et direct, et <strong>Glass card</strong> pose les contrôles sur un fond ambiant.</p>`,
+        panelBody: "<p>Le panneau complet présente les états et les outils. Les vues compactes gardent la lecture accessible : <strong>Disque de progression</strong> valorise la pochette, <strong>Console de contrôle</strong> est dense et direct, et <strong>Carte vitrée</strong> pose les contrôles sur un fond ambiant.</p>",
         panelTabsAria: "Dispositions du panneau latéral",
         fullPanelAlt: "Panneau latéral YM Bridge complet",
         discPanelAlt: "Panneau latéral YM Bridge en disposition Progress disc",
         deckPanelAlt: "Panneau latéral YM Bridge en disposition Control deck",
         glassPanelAlt: "Panneau latéral YM Bridge en disposition Glass card",
         switchTitle: "Parcourir ou fixer une disposition",
-        switchBody: `<p>Appuyez sur le bouton de disposition en haut à droite pour passer de la vue complète à chaque variante compacte. La progression et les contrôles restent actifs pendant la transition.</p><p>Pour conserver un design, ouvrez <strong>Global settings</strong> et choisissez une valeur sous <strong>Mini player compact view</strong> ou <strong>Side panel compact view</strong>. Sélectionnez <strong>Cycle all</strong> pour garder le parcours en boucle.</p>`
+        switchBody: "<p>Appuyez sur le bouton de disposition en haut à droite pour passer de la vue complète à chaque variante compacte. La progression et les contrôles restent actifs pendant la transition.</p><p>Pour conserver un design, ouvrez <strong>Outils → Paramètres → Interface</strong> et choisissez une valeur sous <strong>Vue compacte du mini-lecteur</strong> ou <strong>Vue compacte du panneau latéral</strong>. Sélectionnez <strong>Faire défiler toutes les vues</strong> pour garder le parcours en boucle.</p><p>Avec « <strong>Couleur de l’application</strong> », changez le fond tout en conservant les accents de la pochette. Dans les navigateurs compatibles, ouvrez « <strong>Lecteur image dans l’image</strong> » depuis le mini-lecteur et laissez le mini-lecteur ouvert.</p>",
+        discLabel: "Disque de progression",
+        ambientLabel: "Ambiance",
+        glassLabel: "Carte vitrée",
+        deckLabel: "Console de contrôle",
+        musicTitle: "Menu musique",
+        musicBody: "<p>Dans le panneau latéral ou le mini-lecteur, cliquez sur la note au-dessus du morceau. Cliquez sur une ligne synchronisée pour atteindre ce passage. Après défilement, cliquez sur « <strong>Revenir à la ligne en cours</strong> ». Faites défiler manuellement les paroles sans repères temporels.</p><p>Paroles · Recherche · Bibliothèque · Historique d’écoute · Ma vague · Neuromusique · Fondu enchaîné</p><p>Cliquez sur ⋯ à côté du morceau puis sur « <strong>Réglages audio</strong> ». Selon le navigateur et l’abonnement, réglez la qualité, les préréglages, les dix bandes de l’égaliseur et la préamplification.</p>",
+        lyricsAlt: "YM Bridge · Paroles · Revenir à la ligne en cours"
       },
       "guide-shortcuts": {
         metaTitle: "Raccourcis clavier Yandex Music dans Chrome | YM Bridge",
@@ -268,13 +299,13 @@
         intro: "Chrome vous permet d'attribuer vos propres touches aux commandes YM Bridge et de choisir les contrôles essentiels qui fonctionnent hors du navigateur.",
         demoAria: "Exemple de raccourcis clavier Chrome pour YM Bridge",
         openTitle: "Ouvrir les raccourcis Chrome",
-        openBody: `<p>Saisissez <code>chrome://extensions/shortcuts</code> dans la barre d'adresse. Trouvez <strong>Yandex Music to Last.fm Bridge</strong>, cliquez sur le crayon à côté d'une commande, puis entrez la combinaison voulue.</p><p>Chrome gère cet écran et enregistre les affectations. YM Bridge ne peut pas remplacer silencieusement une touche déjà utilisée.</p>`,
+        openBody: "<p>Saisissez <code>chrome://extensions/shortcuts</code> dans la barre d'adresse. Trouvez <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, cliquez sur le crayon à côté d'une commande, puis entrez la combinaison voulue.</p><p>Chrome gère cet écran et enregistre les affectations. YM Bridge ne peut pas remplacer silencieusement une touche déjà utilisée.</p>",
         keymapTitle: "Une disposition pratique",
         keymapBody: `<p>Une organisation numérique est facile à retenir : <strong>7</strong> titre précédent, <strong>8</strong> lecture ou pause, <strong>9</strong> titre suivant, et <strong>4</strong> et <strong>6</strong> pour reculer et avancer. Utilisez <strong>L</strong> pour J'aime et <strong>X</strong> pour Je n'aime pas.</p><p><strong>Ctrl + Maj</strong> réduit les conflits avec la saisie et les raccourcis courants du navigateur. Le volume peut utiliser <strong>Ctrl + Maj + Haut</strong> et <strong>Bas</strong>.</p>`,
         scopeTitle: "Global ou seulement dans Chrome",
         scopeBody: `<p>Réglez <strong>lecture ou pause</strong>, <strong>suivant</strong> et <strong>précédent</strong> sur <strong>Global</strong> pour les utiliser lorsqu'une autre application est active. Gardez J'aime, Je n'aime pas, la navigation et le volume sur <strong>In Chrome</strong> sauf besoin d'un accès système.</p><p>L'onglet Yandex Music doit tout de même rester ouvert. Le mode global change uniquement l'endroit où la touche est acceptée ; il ne lance pas le site.</p>`,
         conflictsTitle: "Résoudre les conflits",
-        conflictsBody: `<p>Si Chrome refuse une combinaison ou qu'elle ne produit aucun effet, une autre extension ou le système peut déjà l'utiliser. Choisissez une autre touche et testez-la pendant la lecture.</p><p>Si le raccourci est accepté mais que le titre ne réagit pas, ouvrez <strong>Tools</strong> et lancez <strong>Control health</strong>. Utilisez <strong>Repair controls</strong> ou rechargez l'onglet Yandex Music si la connexion de page est obsolète.</p>`
+        conflictsBody: "<p>Si Chrome refuse une combinaison ou qu'elle ne produit aucun effet, une autre extension ou le système peut déjà l'utiliser. Choisissez une autre touche et testez-la pendant la lecture.</p><p>Dans le panneau latéral complet, ouvrez « <strong>Outils → Actions rapides → État des commandes</strong> ». Cliquez sur « <strong>Lancer les vérifications</strong> », puis « <strong>Réparer les commandes</strong> ». Si nécessaire, rechargez l’onglet Yandex Music.</p>"
       },
       "guide-obs": {
         metaTitle: "Now Playing Yandex Music pour OBS | YM Bridge",
@@ -286,18 +317,23 @@
         permissionLabel: "Avant l'accès",
         readyLabel: "Prêt",
         permissionDemo: "Chrome exige un choix explicite de dossier avant que l'extension puisse créer des fichiers locaux.",
-        grantLabel: "Autoriser l'accès au dossier",
+        grantLabel: "Autoriser l’accès au dossier",
         filesAria: "Fichiers générés",
         changeFolderLabel: "Changer de dossier",
-        disableLabel: "Désactiver Now Playing",
+        disableLabel: "Désactiver les fichiers du morceau en cours",
         enableTitle: "Autoriser l'accès au dossier",
-        enableBody: `<p>Ouvrez le panneau latéral, développez <strong>Tools</strong>, choisissez <strong>Settings</strong>, puis appuyez sur <strong>Grant folder access</strong> dans la section Now Playing files. Choisissez un dossier dédié qu'OBS pourra continuer à lire.</p><p>Chrome vous interroge directement, car l'extension ne peut pas choisir un dossier à votre place. L'autorisation reste locale et peut être modifiée avec <strong>Change folder</strong> ou retirée avec <strong>Disable Now Playing</strong>.</p>`,
+        enableBody: "<p>Ouvrez « <strong>Outils → Paramètres → OBS / export</strong> ». Cliquez sur « <strong>Choisir un dossier</strong> » pour définir un dossier dédié, sélectionnez les formats et activez « <strong>Écrire les fichiers du morceau en cours</strong> ». Lancez un morceau, cliquez sur « <strong>Écrire le morceau actuel maintenant</strong> » et vérifiez les fichiers.</p>",
         filesTitle: "Fichiers écrits par YM Bridge",
         filesBody: `<p><strong>now-playing.txt</strong> contient une ligne simple artiste-titre pour une source texte OBS. <strong>now-playing.json</strong> fournit des métadonnées structurées pour les superpositions personnalisées. <strong>now-playing-cover.png</strong> suit la pochette actuelle lorsque son export est activé.</p><p>Les fichiers sont remplacés au même emplacement à chaque changement de lecture et restent sur votre ordinateur. L'envoi vers Last.fm et le companion de bureau facultatif sont des fonctions distinctes.</p>`,
         obsTitle: "Ajouter la sortie à OBS",
         obsBody: `<ol><li>Ajoutez une source <strong>Texte (GDI+)</strong>, activez la lecture depuis un fichier et sélectionnez <strong>now-playing.txt</strong>.</li><li>Ajoutez une source <strong>Image</strong> pour <strong>now-playing-cover.png</strong>.</li><li>Stylisez et placez les deux sources dans votre scène. OBS détectera les mises à jour sans que l'extension le contrôle.</li></ol><p>Utilisez le fichier JSON si votre superposition a besoin séparément de l'artiste, du titre, de l'album ou de la pochette.</p>`,
         healthTitle: "Vérifier l'état de l'export",
-        healthBody: `<p>Ouvrez <strong>Control health</strong> et consultez la ligne <strong>Now Playing files</strong>. <strong>writing - just now</strong> confirme une mise à jour récente ; <strong>permission needed</strong> indique que Chrome doit recevoir à nouveau le dossier.</p><p>Si les données du titre sont elles-mêmes obsolètes, lancez <strong>Repair controls</strong> et rechargez l'onglet Yandex Music. L'accès au dossier ne répare pas une connexion de page inactive.</p>`
+        healthBody: "<p>Ouvrez <strong>Outils → Actions rapides → État des commandes</strong> et consultez la ligne <strong>Fichiers du morceau en cours</strong>. <strong>écriture · à l’instant</strong> confirme une mise à jour récente ; <strong>autorisation nécessaire</strong> indique que Chrome doit recevoir à nouveau le dossier.</p><p>Si les données du titre sont elles-mêmes obsolètes, lancez <strong>Réparer les commandes</strong> et rechargez l'onglet Yandex Music. L'accès au dossier ne répare pas une connexion de page inactive.</p>",
+        exportLabel: "Fichiers du morceau en cours",
+        permissionHint: "autorisation nécessaire",
+        writingHint: "écriture · à l’instant",
+        coverLabel: "Pochette",
+        imageAlt: "YM Bridge · OBS / export · Fichiers du morceau en cours"
       }
     },
     ja: {
@@ -307,24 +343,31 @@
         eyebrow: "インターフェースガイド",
         title: "プレーヤーのレイアウトを選ぶ",
         intro: "すべての操作を表示したまま使うことも、カバー、進行状況、よく使う操作に集中した表示へ切り替えることもできます。",
-        surfacesTitle: "2 つの操作画面",
-        surfacesBody: `<p><strong>サイドパネル</strong>は Chrome に固定され、Last.fm の状態、キュー、ツールをまとめて確認できます。<strong>ミニプレーヤー</strong>は、再生操作とカバーを表示する独立したサイズ変更可能なウィンドウです。</p><p>どちらも Yandex Music で再生中の同じ曲を表示します。レイアウトを変更しても見た目だけが変わり、再生、評価、シーク、スクロブリングは拡張機能が引き続き処理します。</p>`,
+        surfacesTitle: "ツールバーボタン",
+        surfacesBody: "<p>ページの横にサイドパネルを表示するか、別ウィンドウのミニプレーヤーやポップアップを使えます。「<strong>ツール → クイック操作 → ツールバーボタン</strong>」で拡張機能アイコンを押したときの動作を選びます。音楽のタブは開いたままにします。</p>",
         playerTitle: "ミニプレーヤーのレイアウト",
-        playerBody: `<p>すべての操作にはフル表示、カバー中心の表示には <strong>Progress disc</strong>、カバーと抽出色をなじませた横長表示には <strong>Ambient</strong> を使います。</p>`,
+        playerBody: "<p>すべての操作にはフル表示、カバー中心の表示には <strong>進行状況ディスク</strong>、カバーと抽出色をなじませた横長表示には <strong>アンビエント</strong> を使います。</p>",
         playerTabsAria: "ミニプレーヤーのレイアウト",
         fullLabel: "フル",
         fullPlayerAlt: "ライトとダークテーマの YM Bridge フルミニプレーヤー",
         discPlayerAlt: "Progress disc レイアウトの YM Bridge ミニプレーヤー",
         ambientPlayerAlt: "Ambient レイアウトの YM Bridge ミニプレーヤー",
         panelTitle: "サイドパネルのレイアウト",
-        panelBody: `<p>フルパネルでは状態とツールを確認できます。コンパクト表示では、<strong>Progress disc</strong> がカバーを強調し、<strong>Control deck</strong> が操作を密にまとめ、<strong>Glass card</strong> が背景の上に操作部を浮かせます。</p>`,
+        panelBody: "<p>フルパネルでは状態とツールを確認できます。コンパクト表示では、<strong>進行状況ディスク</strong> がカバーを強調し、<strong>コントロールデッキ</strong> が操作を密にまとめ、<strong>ガラスカード</strong> が背景の上に操作部を浮かせます。</p>",
         panelTabsAria: "サイドパネルのレイアウト",
         fullPanelAlt: "YM Bridge のフルサイドパネル",
         discPanelAlt: "Progress disc レイアウトの YM Bridge サイドパネル",
         deckPanelAlt: "Control deck レイアウトの YM Bridge サイドパネル",
         glassPanelAlt: "Glass card レイアウトの YM Bridge サイドパネル",
         switchTitle: "レイアウトを順番に切り替える、または固定する",
-        switchBody: `<p>右上のレイアウトボタンを押すと、フル表示から各コンパクトスキンへ順番に切り替わります。切り替え中も進行状況と操作は有効です。</p><p>1 つのデザインに固定するには、<strong>Global settings</strong> を開き、<strong>Mini player compact view</strong> または <strong>Side panel compact view</strong> で値を選びます。順番に切り替える場合は <strong>Cycle all</strong> を選びます。</p>`
+        switchBody: "<p>右上のレイアウトボタンを押すと、フル表示から各コンパクトスキンへ順番に切り替わります。切り替え中も進行状況と操作は有効です。</p><p>1 つのデザインに固定するには、<strong>ツール → 設定 → インターフェース</strong> を開き、<strong>ミニプレーヤーのコンパクト表示</strong> または <strong>サイドパネルのコンパクト表示</strong> で値を選びます。順番に切り替える場合は <strong>すべてを順番に切り替え</strong> を選びます。</p><p>「<strong>アプリの色</strong>」でカバーのアクセントカラーを保ったまま背景を変更できます。対応ブラウザではミニプレーヤーから「<strong>ピクチャーインピクチャープレーヤー</strong>」を開き、ミニプレーヤーも開いたままにしてください。</p>",
+        discLabel: "進行状況ディスク",
+        ambientLabel: "アンビエント",
+        glassLabel: "ガラスカード",
+        deckLabel: "コントロールデッキ",
+        musicTitle: "音楽メニュー",
+        musicBody: "<p>サイドパネルまたはミニプレーヤーで曲の上にある音符をクリックします。同期歌詞の行をクリックするとその位置に移動します。スクロール後は「<strong>歌詞を自動スクロール</strong>」で戻ります。時間情報のない歌詞は手動でスクロールできます。</p><p>歌詞 · 検索 · ライブラリ · 再生履歴 · マイウェーブ · 生成音楽 · クロスフェード</p><p>曲の横の ⋯ から「<strong>サウンド設定</strong>」を開きます。ブラウザやプランに応じて音質やプリセットを選択し、10バンドのイコライザーとプリアンプを調整できます。</p>",
+        lyricsAlt: "YM Bridge · 歌詞 · 歌詞を自動スクロール"
       },
       "guide-shortcuts": {
         metaTitle: "Chrome の Yandex Music キーボードショートカット | YM Bridge",
@@ -334,13 +377,13 @@
         intro: "Chrome では YM Bridge の各コマンドに好きなキーを割り当て、主要な再生操作をブラウザー外でも有効にするか選べます。",
         demoAria: "YM Bridge の Chrome キーボードショートカット設定例",
         openTitle: "Chrome のショートカット設定を開く",
-        openBody: `<p>アドレスバーに <code>chrome://extensions/shortcuts</code> と入力します。<strong>Yandex Music to Last.fm Bridge</strong> を見つけ、コマンド横の鉛筆を押して、使いたいキーの組み合わせを入力します。</p><p>この画面と割り当ての保存は Chrome が管理します。YM Bridge が使用中のキーを自動で置き換えることはありません。</p>`,
+        openBody: "<p>アドレスバーに <code>chrome://extensions/shortcuts</code> と入力します。<strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong> を見つけ、コマンド横の鉛筆を押して、使いたいキーの組み合わせを入力します。</p><p>この画面と割り当ての保存は Chrome が管理します。YM Bridge が使用中のキーを自動で置き換えることはありません。</p>",
         keymapTitle: "覚えやすいキー配置",
         keymapBody: `<p>数字を使うと覚えやすくなります。<strong>7</strong> は前の曲、<strong>8</strong> は再生または一時停止、<strong>9</strong> は次の曲、<strong>4</strong> と <strong>6</strong> は巻き戻しと早送りです。Like は <strong>L</strong>、Dislike は <strong>X</strong> にします。</p><p><strong>Ctrl + Shift</strong> を加えると、通常の入力や一般的なブラウザー操作との競合を減らせます。音量には <strong>Ctrl + Shift + 上</strong> と <strong>下</strong> を使えます。</p>`,
         scopeTitle: "グローバルまたは Chrome 内のみ",
         scopeBody: `<p>別のアプリを使用中でも操作したい場合は、<strong>再生/一時停止</strong>、<strong>次へ</strong>、<strong>前へ</strong>を <strong>Global</strong> にします。Like、Dislike、シーク、音量は、必要になるまで <strong>In Chrome</strong> のままにできます。</p><p>Yandex Music のタブは開いている必要があります。Global はキーを受け付ける範囲を変えるだけで、音楽サイトを起動する機能ではありません。</p>`,
         conflictsTitle: "競合を解決する",
-        conflictsBody: `<p>Chrome が組み合わせを受け付けない、または反応しない場合は、別の拡張機能や OS がそのキーを使用している可能性があります。別のキーを選び、再生中に一度テストしてください。</p><p>設定は受け付けられたのに曲が反応しない場合は、<strong>Tools</strong> から <strong>Control health</strong> を実行します。ページ接続が古いときは <strong>Repair controls</strong> を使うか、Yandex Music のタブを再読み込みします。</p>`
+        conflictsBody: "<p>Chrome が組み合わせを受け付けない、または反応しない場合は、別の拡張機能や OS がそのキーを使用している可能性があります。別のキーを選び、再生中に一度テストしてください。</p><p>通常表示のサイドパネルで「<strong>ツール → クイック操作 → 操作機能の状態</strong>」を開きます。「<strong>確認を実行</strong>」の後に「<strong>操作機能を修復</strong>」を押します。必要に応じて Yandex Music のタブを再読み込みします。</p>"
       },
       "guide-obs": {
         metaTitle: "OBS に Yandex Music Now Playing を表示 | YM Bridge",
@@ -355,15 +398,20 @@
         grantLabel: "フォルダーへのアクセスを許可",
         filesAria: "生成されるファイル",
         changeFolderLabel: "フォルダーを変更",
-        disableLabel: "Now Playing を無効化",
+        disableLabel: "再生中情報を無効にする",
         enableTitle: "フォルダーへのアクセスを許可する",
-        enableBody: `<p>サイドパネルで <strong>Tools</strong> を開き、<strong>Settings</strong> を選び、Now Playing files の <strong>Grant folder access</strong> を押します。OBS が継続して読み取れる専用フォルダーを選びます。</p><p>拡張機能が利用者に代わってフォルダーを選ぶことはできないため、Chrome が直接確認します。権限はローカルに保たれ、<strong>Change folder</strong> で変更し、<strong>Disable Now Playing</strong> で解除できます。</p>`,
+        enableBody: "<p>「<strong>ツール → 設定 → OBS / エクスポート</strong>」を開きます。「<strong>フォルダーを選択</strong>」で専用フォルダーを指定し、形式を選んで「<strong>再生中情報をファイルに書き出す</strong>」を有効にします。曲を再生し、「<strong>再生中の曲を今すぐ書き込む</strong>」を押してファイルを確認します。</p>",
         filesTitle: "YM Bridge が書き出すファイル",
         filesBody: `<p><strong>now-playing.txt</strong> は OBS のテキストソース向けにアーティストと曲名を 1 行で保存します。<strong>now-playing.json</strong> はカスタムオーバーレイ向けの構造化メタデータです。<strong>now-playing-cover.png</strong> はカバー書き出しが有効な場合に現在のカバーへ更新されます。</p><p>再生が変わると同じ場所のファイルが置き換えられ、すべて利用者の PC に残ります。Last.fm への送信と任意のデスクトップ companion は別の機能です。</p>`,
         obsTitle: "出力を OBS に追加する",
         obsBody: `<ol><li><strong>テキスト (GDI+)</strong> ソースを追加し、ファイルからの読み取りを有効にして <strong>now-playing.txt</strong> を選びます。</li><li><strong>now-playing-cover.png</strong> 用に <strong>画像</strong> ソースを追加します。</li><li>両方のソースをシーン内で整えて配置します。拡張機能が OBS を操作しなくても、OBS はその後のファイル更新を検出します。</li></ol><p>アーティスト、曲名、アルバム、カバーを別々に使うオーバーレイでは JSON ファイルを利用します。</p>`,
         healthTitle: "書き出し状態を確認する",
-        healthBody: `<p><strong>Control health</strong> を開き、<strong>Now Playing files</strong> の行を確認します。<strong>writing - just now</strong> は直近の更新を示し、<strong>permission needed</strong> は Chrome でフォルダーを再許可する必要があることを示します。</p><p>曲情報自体が古い場合は <strong>Repair controls</strong> を実行して Yandex Music のタブを再読み込みします。フォルダー権限では停止したページ接続を修復できません。</p>`
+        healthBody: "<p><strong>ツール → クイック操作 → 操作機能の状態</strong> を開き、<strong>再生中情報ファイル</strong> の行を確認します。<strong>書き込み中 · たった今</strong> は直近の更新を示し、<strong>権限が必要</strong> は Chrome でフォルダーを再許可する必要があることを示します。</p><p>曲情報自体が古い場合は <strong>操作機能を修復</strong> を実行して Yandex Music のタブを再読み込みします。フォルダー権限では停止したページ接続を修復できません。</p>",
+        exportLabel: "再生中情報ファイル",
+        permissionHint: "権限が必要",
+        writingHint: "書き込み中 · たった今",
+        coverLabel: "カバー",
+        imageAlt: "YM Bridge · OBS / エクスポート · 再生中情報ファイル"
       }
     },
     ko: {
@@ -373,24 +421,31 @@
         eyebrow: "인터페이스 가이드",
         title: "플레이어 레이아웃 선택하기",
         intro: "전체 제어 화면을 유지하거나 커버, 진행률, 자주 쓰는 버튼에 집중한 보기로 전환할 수 있습니다.",
-        surfacesTitle: "두 가지 제어 화면",
-        surfacesBody: `<p><strong>사이드 패널</strong>은 Chrome에 붙어 Last.fm 상태, 대기열, 도구를 가까이 보여 줍니다. <strong>미니 플레이어</strong>는 재생 제어와 커버를 위한 별도의 크기 조절 가능한 창입니다.</p><p>두 화면 모두 Yandex Music에서 재생 중인 같은 트랙을 표시합니다. 레이아웃 전환은 표시 방식만 바꾸며 재생, 좋아요, 탐색, 스크로블링은 계속 확장 프로그램이 처리합니다.</p>`,
+        surfacesTitle: "도구 모음 버튼",
+        surfacesBody: "<p>페이지 옆의 사이드 패널, 별도 창의 미니 플레이어 또는 팝업을 사용할 수 있습니다. ‘<strong>도구 → 빠른 작업 → 도구 모음 버튼</strong>’에서 확장 프로그램 아이콘을 클릭할 때 열 항목을 선택하세요. 음악 탭을 열어 두세요.</p>",
         playerTitle: "미니 플레이어 레이아웃",
-        playerBody: `<p>모든 제어가 필요하면 전체 플레이어를, 커버 중심 감상에는 <strong>Progress disc</strong>를, 커버와 추출된 색상이 이어지는 넓은 창에는 <strong>Ambient</strong>를 사용하세요.</p>`,
+        playerBody: "<p>모든 제어가 필요하면 전체 플레이어를, 커버 중심 감상에는 <strong>재생 진행 디스크</strong>를, 커버와 추출된 색상이 이어지는 넓은 창에는 <strong>앰비언트</strong>를 사용하세요.</p>",
         playerTabsAria: "미니 플레이어 레이아웃",
         fullLabel: "전체",
         fullPlayerAlt: "밝은 테마와 어두운 테마의 YM Bridge 전체 미니 플레이어",
         discPlayerAlt: "Progress disc 레이아웃의 YM Bridge 미니 플레이어",
         ambientPlayerAlt: "Ambient 레이아웃의 YM Bridge 미니 플레이어",
         panelTitle: "사이드 패널 레이아웃",
-        panelBody: `<p>전체 패널은 상태와 도구를 보여 줍니다. 압축 보기는 재생 제어를 가까이 둡니다. <strong>Progress disc</strong>는 커버를 강조하고, <strong>Control deck</strong>은 조밀하고 직접적이며, <strong>Glass card</strong>는 배경 위에 제어부를 띄웁니다.</p>`,
+        panelBody: "<p>전체 패널은 상태와 도구를 보여 줍니다. 압축 보기는 재생 제어를 가까이 둡니다. <strong>재생 진행 디스크</strong>는 커버를 강조하고, <strong>컨트롤 데크</strong>은 조밀하고 직접적이며, <strong>글래스 카드</strong>는 배경 위에 제어부를 띄웁니다.</p>",
         panelTabsAria: "사이드 패널 레이아웃",
         fullPanelAlt: "YM Bridge 전체 사이드 패널",
         discPanelAlt: "Progress disc 레이아웃의 YM Bridge 사이드 패널",
         deckPanelAlt: "Control deck 레이아웃의 YM Bridge 사이드 패널",
         glassPanelAlt: "Glass card 레이아웃의 YM Bridge 사이드 패널",
         switchTitle: "레이아웃 순환 또는 고정",
-        switchBody: `<p>오른쪽 위의 레이아웃 버튼을 눌러 전체 보기와 모든 압축 스킨을 순서대로 전환하세요. 전환 중에도 진행률과 제어는 계속 작동합니다.</p><p>한 디자인을 유지하려면 <strong>Global settings</strong>에서 <strong>Mini player compact view</strong> 또는 <strong>Side panel compact view</strong> 값을 선택하세요. 순환 동작을 유지하려면 <strong>Cycle all</strong>을 선택합니다.</p>`
+        switchBody: "<p>오른쪽 위의 레이아웃 버튼을 눌러 전체 보기와 모든 압축 스킨을 순서대로 전환하세요. 전환 중에도 진행률과 제어는 계속 작동합니다.</p><p>한 디자인을 유지하려면 <strong>도구 → 설정 → 인터페이스</strong>에서 <strong>미니 플레이어 간략 보기</strong> 또는 <strong>사이드 패널 간략 보기</strong> 값을 선택하세요. 순환 동작을 유지하려면 <strong>모두 순환</strong>을 선택합니다.</p><p>‘<strong>앱 색상</strong>’으로 표지의 강조색을 유지하며 배경을 바꾸세요. 지원되는 브라우저에서 미니 플레이어로 ‘<strong>화면 속 화면 플레이어</strong>’를 열고 미니 플레이어도 열어 두세요.</p>",
+        discLabel: "재생 진행 디스크",
+        ambientLabel: "앰비언트",
+        glassLabel: "글래스 카드",
+        deckLabel: "컨트롤 데크",
+        musicTitle: "음악 메뉴",
+        musicBody: "<p>사이드 패널이나 미니 플레이어에서 곡 위의 음표를 클릭하세요. 동기화된 가사의 줄을 클릭하면 해당 위치로 이동합니다. 스크롤한 후 ‘<strong>가사 자동 스크롤</strong>’를 누르세요. 시간 정보가 없는 가사는 직접 스크롤할 수 있습니다.</p><p>가사 · 검색 · 보관함 · 재생 기록 · 마이 웨이브 · 생성형 음악 · 크로스페이드</p><p>곡 옆의 ⋯ 메뉴에서 ‘<strong>사운드 설정</strong>’을 여세요. 브라우저와 구독에 따라 음질과 프리셋을 선택하고 10밴드 이퀄라이저와 프리앰프를 조정할 수 있습니다.</p>",
+        lyricsAlt: "YM Bridge · 가사 · 가사 자동 스크롤"
       },
       "guide-shortcuts": {
         metaTitle: "Chrome의 Yandex Music 키보드 단축키 | YM Bridge",
@@ -400,13 +455,13 @@
         intro: "Chrome에서 YM Bridge 명령에 원하는 키를 지정하고 핵심 재생 제어를 브라우저 밖에서도 사용할지 선택할 수 있습니다.",
         demoAria: "YM Bridge용 Chrome 키보드 단축키 지정 예시",
         openTitle: "Chrome 단축키 열기",
-        openBody: `<p>주소창에 <code>chrome://extensions/shortcuts</code>를 입력하세요. <strong>Yandex Music to Last.fm Bridge</strong>를 찾아 명령 옆의 연필을 누른 뒤 원하는 키 조합을 입력합니다.</p><p>이 화면과 지정값 저장은 Chrome이 관리합니다. YM Bridge는 이미 사용 중인 키를 몰래 바꾸지 않습니다.</p>`,
+        openBody: "<p>주소창에 <code>chrome://extensions/shortcuts</code>를 입력하세요. <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>를 찾아 명령 옆의 연필을 누른 뒤 원하는 키 조합을 입력합니다.</p><p>이 화면과 지정값 저장은 Chrome이 관리합니다. YM Bridge는 이미 사용 중인 키를 몰래 바꾸지 않습니다.</p>",
         keymapTitle: "실용적인 키 배치",
         keymapBody: `<p>숫자 배치는 기억하기 쉽습니다. <strong>7</strong>은 이전 트랙, <strong>8</strong>은 재생 또는 일시정지, <strong>9</strong>는 다음 트랙, <strong>4</strong>와 <strong>6</strong>은 뒤로 및 앞으로 탐색입니다. 좋아요는 <strong>L</strong>, 싫어요는 <strong>X</strong>를 사용하세요.</p><p><strong>Ctrl + Shift</strong>를 더하면 일반 입력과 브라우저 단축키 충돌을 줄일 수 있습니다. 음량에는 <strong>Ctrl + Shift + 위쪽</strong>과 <strong>아래쪽</strong>을 사용할 수 있습니다.</p>`,
         scopeTitle: "전역 또는 Chrome에서만",
         scopeBody: `<p>다른 앱이 활성화된 동안에도 쓰려면 <strong>재생/일시정지</strong>, <strong>다음</strong>, <strong>이전</strong>을 <strong>Global</strong>로 설정하세요. 시스템 전체 접근이 필요하지 않다면 좋아요, 싫어요, 탐색, 음량은 <strong>In Chrome</strong>으로 두세요.</p><p>Yandex Music 탭은 계속 열려 있어야 합니다. 전역 설정은 키가 허용되는 범위만 바꾸며 음악 사이트를 직접 실행하지 않습니다.</p>`,
         conflictsTitle: "충돌 해결하기",
-        conflictsBody: `<p>Chrome이 조합을 거부하거나 아무 반응이 없으면 다른 확장 프로그램이나 운영체제가 이미 그 키를 사용 중일 수 있습니다. 다른 키를 선택하고 음악 재생 중 한 번 테스트하세요.</p><p>단축키는 등록됐지만 트랙이 반응하지 않으면 <strong>Tools</strong>에서 <strong>Control health</strong>를 실행하세요. 페이지 연결이 오래된 경우 <strong>Repair controls</strong>를 사용하거나 Yandex Music 탭을 새로고침합니다.</p>`
+        conflictsBody: "<p>Chrome이 조합을 거부하거나 아무 반응이 없으면 다른 확장 프로그램이나 운영체제가 이미 그 키를 사용 중일 수 있습니다. 다른 키를 선택하고 음악 재생 중 한 번 테스트하세요.</p><p>전체 사이드 패널에서 ‘<strong>도구 → 빠른 작업 → 컨트롤 상태</strong>’을 여세요. ‘<strong>점검 실행</strong>’를 누른 다음 ‘<strong>컨트롤 복구</strong>’를 누르세요. 필요하면 Yandex Music 탭을 새로고침하세요.</p>"
       },
       "guide-obs": {
         metaTitle: "OBS용 Yandex Music Now Playing | YM Bridge",
@@ -421,15 +476,20 @@
         grantLabel: "폴더 접근 허용",
         filesAria: "생성된 파일",
         changeFolderLabel: "폴더 변경",
-        disableLabel: "Now Playing 비활성화",
+        disableLabel: "재생 중 정보 끄기",
         enableTitle: "폴더 접근 허용하기",
-        enableBody: `<p>사이드 패널에서 <strong>Tools</strong>를 펼치고 <strong>Settings</strong>를 선택한 뒤 Now Playing files 영역의 <strong>Grant folder access</strong>를 누르세요. OBS가 계속 읽을 수 있는 전용 폴더를 선택합니다.</p><p>확장 프로그램이 사용자를 대신해 폴더를 고를 수 없기 때문에 Chrome이 직접 묻습니다. 권한은 로컬에 유지되며 <strong>Change folder</strong>로 바꾸거나 <strong>Disable Now Playing</strong>으로 제거할 수 있습니다.</p>`,
+        enableBody: "<p>‘<strong>도구 → 설정 → OBS / 내보내기</strong>’을 여세요. ‘<strong>폴더 선택</strong>’로 전용 폴더를 지정하고 형식을 선택한 뒤 ‘<strong>재생 중 정보 파일 기록</strong>’를 켜세요. 곡을 재생한 뒤 ‘<strong>현재 트랙 지금 기록</strong>’를 눌러 파일을 확인하세요.</p>",
         filesTitle: "YM Bridge가 기록하는 파일",
         filesBody: `<p><strong>now-playing.txt</strong>는 OBS 텍스트 소스용 아티스트와 트랙 한 줄을 담습니다. <strong>now-playing.json</strong>은 사용자 지정 오버레이용 구조화 메타데이터를 담습니다. <strong>now-playing-cover.png</strong>는 커버 내보내기가 켜져 있을 때 현재 커버를 따라갑니다.</p><p>재생이 바뀌면 같은 위치의 파일이 교체되며 모두 사용자 컴퓨터에 남습니다. Last.fm 전송과 선택적 데스크톱 companion은 별도 기능입니다.</p>`,
         obsTitle: "OBS에 출력 추가하기",
         obsBody: `<ol><li><strong>텍스트 (GDI+)</strong> 소스를 추가하고 파일에서 읽기를 켠 뒤 <strong>now-playing.txt</strong>를 선택합니다.</li><li><strong>now-playing-cover.png</strong>용 <strong>이미지</strong> 소스를 추가합니다.</li><li>두 소스의 모양과 위치를 장면에서 조정하세요. 확장 프로그램이 OBS를 제어하지 않아도 OBS가 이후 파일 변경을 감지합니다.</li></ol><p>오버레이에서 아티스트, 제목, 앨범 또는 커버를 따로 써야 하면 JSON 파일을 사용하세요.</p>`,
         healthTitle: "내보내기 상태 확인하기",
-        healthBody: `<p><strong>Control health</strong>를 열고 <strong>Now Playing files</strong> 행을 확인하세요. <strong>writing - just now</strong>는 최근 업데이트를 뜻하며 <strong>permission needed</strong>는 Chrome에서 폴더를 다시 허용해야 함을 뜻합니다.</p><p>트랙 데이터 자체가 오래된 경우 <strong>Repair controls</strong>를 실행하고 Yandex Music 탭을 새로고침하세요. 폴더 권한으로 비활성 페이지 연결을 복구할 수는 없습니다.</p>`
+        healthBody: "<p><strong>도구 → 빠른 작업 → 컨트롤 상태</strong>를 열고 <strong>재생 중 정보 파일</strong> 행을 확인하세요. <strong>기록 중 · 방금</strong>는 최근 업데이트를 뜻하며 <strong>권한 필요</strong>는 Chrome에서 폴더를 다시 허용해야 함을 뜻합니다.</p><p>트랙 데이터 자체가 오래된 경우 <strong>컨트롤 복구</strong>를 실행하고 Yandex Music 탭을 새로고침하세요. 폴더 권한으로 비활성 페이지 연결을 복구할 수는 없습니다.</p>",
+        exportLabel: "재생 중 정보 파일",
+        permissionHint: "권한 필요",
+        writingHint: "기록 중 · 방금",
+        coverLabel: "커버",
+        imageAlt: "YM Bridge · OBS / 내보내기 · 재생 중 정보 파일"
       }
     },
     pl: {
@@ -439,24 +499,31 @@
         eyebrow: "Przewodnik po interfejsie",
         title: "Wybierz układ odtwarzacza",
         intro: "Zachowaj pełny zestaw elementów sterujących albo przełącz się na widok skupiony na okładce, postępie i najważniejszych przyciskach.",
-        surfacesTitle: "Dwa interfejsy sterowania",
-        surfacesBody: `<p><strong>Panel boczny</strong> pozostaje przypięty do Chrome i zapewnia szybki dostęp do stanu Last.fm, kolejki oraz narzędzi. <strong>Miniodtwarzacz</strong> to osobne okno o zmiennym rozmiarze z okładką i sterowaniem.</p><p>Oba pokazują ten sam utwór odtwarzany w Yandex Music. Zmiana układu wpływa tylko na wygląd; odtwarzanie, polubienia, przewijanie i scrobbling nadal obsługuje rozszerzenie.</p>`,
+        surfacesTitle: "Przycisk paska narzędzi",
+        surfacesBody: "<p>Wybierz panel boczny obok strony, miniodtwarzacz w osobnym oknie lub okno podręczne. W sekcji „<strong>Narzędzia → Szybkie akcje → Przycisk paska narzędzi</strong>” ustaw, co otwiera kliknięcie ikony rozszerzenia. Nie zamykaj karty z muzyką.</p>",
         playerTitle: "Układy miniodtwarzacza",
-        playerBody: `<p>Pełny odtwarzacz udostępnia wszystkie elementy sterujące, <strong>Progress disc</strong> skupia uwagę na okładce, a <strong>Ambient</strong> tworzy szeroki widok łączący okładkę z wyliczonym z niej kolorem.</p>`,
+        playerBody: "<p>Pełny odtwarzacz udostępnia wszystkie elementy sterujące, <strong>Dysk postępu</strong> skupia uwagę na okładce, a <strong>Nastrojowy</strong> tworzy szeroki widok łączący okładkę z wyliczonym z niej kolorem.</p>",
         playerTabsAria: "Układy miniodtwarzacza",
         fullLabel: "Pełny",
         fullPlayerAlt: "Pełny miniodtwarzacz YM Bridge w jasnym i ciemnym motywie",
         discPlayerAlt: "Miniodtwarzacz YM Bridge w układzie Progress disc",
         ambientPlayerAlt: "Miniodtwarzacz YM Bridge w układzie Ambient",
         panelTitle: "Układy panelu bocznego",
-        panelBody: `<p>Pełny panel pokazuje stan i narzędzia. Widoki kompaktowe eksponują odtwarzanie: <strong>Progress disc</strong> podkreśla okładkę, <strong>Control deck</strong> jest zwarty i bezpośredni, a <strong>Glass card</strong> umieszcza sterowanie na nastrojowym tle.</p>`,
+        panelBody: "<p>Pełny panel pokazuje stan i narzędzia. Widoki kompaktowe eksponują odtwarzanie: <strong>Dysk postępu</strong> podkreśla okładkę, <strong>Pulpit sterowania</strong> jest zwarty i bezpośredni, a <strong>Szklana karta</strong> umieszcza sterowanie na nastrojowym tle.</p>",
         panelTabsAria: "Układy panelu bocznego",
         fullPanelAlt: "Pełny panel boczny YM Bridge",
         discPanelAlt: "Panel boczny YM Bridge w układzie Progress disc",
         deckPanelAlt: "Panel boczny YM Bridge w układzie Control deck",
         glassPanelAlt: "Panel boczny YM Bridge w układzie Glass card",
         switchTitle: "Przełączaj układy albo wybierz jeden",
-        switchBody: `<p>Naciskaj przycisk układu w prawym górnym rogu, aby przejść od pełnego widoku przez wszystkie kompaktowe warianty. Postęp i sterowanie pozostają aktywne podczas zmiany.</p><p>Aby zachować jeden wygląd, otwórz <strong>Global settings</strong> i wybierz wartość w <strong>Mini player compact view</strong> lub <strong>Side panel compact view</strong>. Opcja <strong>Cycle all</strong> zachowuje przełączanie w pętli.</p>`
+        switchBody: "<p>Naciskaj przycisk układu w prawym górnym rogu, aby przejść od pełnego widoku przez wszystkie kompaktowe warianty. Postęp i sterowanie pozostają aktywne podczas zmiany.</p><p>Aby zachować jeden wygląd, otwórz <strong>Narzędzia → Ustawienia → Interfejs</strong> i wybierz wartość w <strong>Widok kompaktowy miniodtwarzacza</strong> lub <strong>Widok kompaktowy panelu bocznego</strong>. Opcja <strong>Przełączaj wszystkie</strong> zachowuje przełączanie w pętli.</p><p>Opcja „<strong>Kolor aplikacji</strong>” zmienia tło i zachowuje akcenty kolorystyczne okładki. W obsługiwanej przeglądarce wybierz „<strong>Odtwarzacz obraz w obrazie</strong>” w miniodtwarzaczu i zostaw go otwartego.</p>",
+        discLabel: "Dysk postępu",
+        ambientLabel: "Nastrojowy",
+        glassLabel: "Szklana karta",
+        deckLabel: "Pulpit sterowania",
+        musicTitle: "Menu muzyki",
+        musicBody: "<p>Kliknij nutę nad utworem w panelu bocznym lub miniodtwarzaczu. Kliknij zsynchronizowany wers, aby przejść do tego miejsca. Po przewinięciu kliknij „<strong>Przejdź do bieżącego wersu</strong>”. Tekst bez znaczników czasu przewijaj ręcznie.</p><p>Tekst utworu · Wyszukiwanie · Biblioteka · Historia słuchania · Moja fala · Neuromuzyka · Płynne przejścia</p><p>Kliknij ⋯ obok utworu i wybierz „<strong>Ustawienia dźwięku</strong>”. Zależnie od przeglądarki i abonamentu możesz ustawić jakość, wybrać gotowe ustawienia lub dostroić 10 pasm korektora i wzmocnienie wstępne.</p>",
+        lyricsAlt: "YM Bridge · Tekst utworu · Przejdź do bieżącego wersu"
       },
       "guide-shortcuts": {
         metaTitle: "Skróty klawiaturowe Yandex Music w Chrome | YM Bridge",
@@ -466,13 +533,13 @@
         intro: "Chrome pozwala przypisać własne klawisze do poleceń YM Bridge i wskazać, które podstawowe funkcje mają działać poza przeglądarką.",
         demoAria: "Przykład skrótów Chrome dla YM Bridge",
         openTitle: "Otwórz skróty Chrome",
-        openBody: `<p>Wpisz <code>chrome://extensions/shortcuts</code> w pasku adresu. Znajdź <strong>Yandex Music to Last.fm Bridge</strong>, naciśnij ołówek przy poleceniu i wpisz wybraną kombinację.</p><p>Ta strona i zapis przypisań są obsługiwane przez Chrome. YM Bridge nie może po cichu zastąpić klawisza używanego już gdzie indziej.</p>`,
+        openBody: "<p>Wpisz <code>chrome://extensions/shortcuts</code> w pasku adresu. Znajdź <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, naciśnij ołówek przy poleceniu i wpisz wybraną kombinację.</p><p>Ta strona i zapis przypisań są obsługiwane przez Chrome. YM Bridge nie może po cichu zastąpić klawisza używanego już gdzie indziej.</p>",
         keymapTitle: "Praktyczny układ klawiszy",
         keymapBody: `<p>Układ numeryczny łatwo zapamiętać: <strong>7</strong> to poprzedni utwór, <strong>8</strong> odtwarzanie lub pauza, <strong>9</strong> następny utwór, a <strong>4</strong> i <strong>6</strong> przewijanie wstecz i do przodu. Użyj <strong>L</strong> dla polubienia i <strong>X</strong> dla niepolubienia.</p><p><strong>Ctrl + Shift</strong> ogranicza konflikty ze zwykłym pisaniem i popularnymi poleceniami przeglądarki. Głośność można przypisać do <strong>Ctrl + Shift + strzałka w górę</strong> i <strong>strzałka w dół</strong>.</p>`,
         scopeTitle: "Globalnie lub tylko w Chrome",
         scopeBody: `<p>Ustaw <strong>Play / pause</strong>, <strong>Next track</strong> i <strong>Previous track</strong> jako <strong>Global</strong>, jeśli mają działać także w czasie korzystania z innej aplikacji. Polubienie, niepolubienie, przewijanie i głośność mogą pozostać w trybie <strong>In Chrome</strong>.</p><p>Karta Yandex Music nadal musi być otwarta. Tryb globalny zmienia tylko miejsce odbierania skrótu i nie uruchamia strony muzycznej.</p>`,
         conflictsTitle: "Rozwiązywanie konfliktów",
-        conflictsBody: `<p>Jeśli Chrome odrzuca kombinację lub nie reaguje, klawisz może być używany przez inne rozszerzenie albo system operacyjny. Wybierz inny i sprawdź go podczas odtwarzania.</p><p>Jeśli skrót został zapisany, ale utwór nie reaguje, otwórz <strong>Tools</strong> i uruchom <strong>Control health</strong>. Przy nieaktualnym połączeniu ze stroną użyj <strong>Repair controls</strong> albo odśwież kartę Yandex Music.</p>`
+        conflictsBody: "<p>Jeśli Chrome odrzuca kombinację lub nie reaguje, klawisz może być używany przez inne rozszerzenie albo system operacyjny. Wybierz inny i sprawdź go podczas odtwarzania.</p><p>W pełnym panelu bocznym otwórz „<strong>Narzędzia → Szybkie akcje → Stan sterowania</strong>”. Kliknij „<strong>Uruchom sprawdzanie</strong>”, potem „<strong>Napraw sterowanie</strong>”. W razie potrzeby odśwież kartę Yandex Music.</p>"
       },
       "guide-obs": {
         metaTitle: "Yandex Music Now Playing dla OBS | YM Bridge",
@@ -484,18 +551,23 @@
         permissionLabel: "Przed zgodą",
         readyLabel: "Gotowe",
         permissionDemo: "Chrome wymaga wyraźnego wyboru folderu, zanim rozszerzenie utworzy pliki lokalne.",
-        grantLabel: "Przyznaj dostęp do folderu",
+        grantLabel: "Zezwól na dostęp do folderu",
         filesAria: "Utworzone pliki",
         changeFolderLabel: "Zmień folder",
-        disableLabel: "Wyłącz Now Playing",
+        disableLabel: "Wyłącz zapis aktualnego utworu",
         enableTitle: "Przyznaj dostęp do folderu",
-        enableBody: `<p>W panelu bocznym rozwiń <strong>Tools</strong>, wybierz <strong>Settings</strong> i w sekcji Now Playing files naciśnij <strong>Grant folder access</strong>. Wybierz osobny folder, który OBS będzie mógł stale odczytywać.</p><p>Chrome pyta bezpośrednio, ponieważ rozszerzenie nie może wybrać folderu za użytkownika. Uprawnienie pozostaje lokalne; można je zmienić przez <strong>Change folder</strong> lub usunąć przez <strong>Disable Now Playing</strong>.</p>`,
+        enableBody: "<p>Otwórz „<strong>Narzędzia → Ustawienia → OBS / eksport</strong>”. Kliknij „<strong>Wybierz folder</strong>”, wskaż oddzielny folder, wybierz formaty i włącz „<strong>Zapisuj pliki aktualnego utworu</strong>”. Włącz utwór, kliknij „<strong>Zapisz bieżący utwór teraz</strong>” i sprawdź pliki.</p>",
         filesTitle: "Pliki zapisywane przez YM Bridge",
         filesBody: `<p><strong>now-playing.txt</strong> zawiera jedną linię z wykonawcą i tytułem dla źródła tekstowego OBS. <strong>now-playing.json</strong> udostępnia uporządkowane metadane dla własnych nakładek. <strong>now-playing-cover.png</strong> jest aktualizowany bieżącą okładką, jeśli eksport okładki jest włączony.</p><p>Po zmianie utworu pliki są zastępowane w tym samym miejscu i pozostają na komputerze. Dostarczanie do Last.fm i opcjonalny desktop companion to osobne funkcje.</p>`,
         obsTitle: "Dodaj dane do OBS",
         obsBody: `<ol><li>Dodaj źródło <strong>Text (GDI+)</strong>, włącz odczyt z pliku i wybierz <strong>now-playing.txt</strong>.</li><li>Dodaj źródło <strong>Image</strong> dla <strong>now-playing-cover.png</strong>.</li><li>Ustaw wygląd i położenie obu źródeł w scenie. OBS wykrywa późniejsze zmiany plików bez sterowania aplikacją przez rozszerzenie.</li></ol><p>Użyj pliku JSON, jeśli nakładka potrzebuje osobno wykonawcy, tytułu, albumu lub okładki.</p>`,
         healthTitle: "Sprawdź stan eksportu",
-        healthBody: `<p>Otwórz <strong>Control health</strong> i sprawdź wiersz <strong>Now Playing files</strong>. <strong>writing - just now</strong> potwierdza świeżą zmianę, a <strong>permission needed</strong> oznacza, że Chrome musi ponownie zezwolić na dostęp do folderu.</p><p>Jeśli nieaktualne są same dane utworu, uruchom <strong>Repair controls</strong> i odśwież kartę Yandex Music. Uprawnienie folderu nie naprawia nieaktywnego połączenia ze stroną.</p>`
+        healthBody: "<p>Otwórz <strong>Narzędzia → Szybkie akcje → Stan sterowania</strong> i sprawdź wiersz <strong>Pliki aktualnego utworu</strong>. <strong>zapis · przed chwilą</strong> potwierdza świeżą zmianę, a <strong>wymagane uprawnienia</strong> oznacza, że Chrome musi ponownie zezwolić na dostęp do folderu.</p><p>Jeśli nieaktualne są same dane utworu, uruchom <strong>Napraw sterowanie</strong> i odśwież kartę Yandex Music. Uprawnienie folderu nie naprawia nieaktywnego połączenia ze stroną.</p>",
+        exportLabel: "Pliki aktualnego utworu",
+        permissionHint: "wymagane uprawnienia",
+        writingHint: "zapis · przed chwilą",
+        coverLabel: "Okładka",
+        imageAlt: "YM Bridge · OBS / eksport · Pliki aktualnego utworu"
       }
     },
     "pt-BR": {
@@ -505,24 +577,31 @@
         eyebrow: "Guia de interface",
         title: "Escolha o layout do player",
         intro: "Mantenha todos os controles ou mude para uma visualização focada na capa, no progresso e nas ações mais usadas.",
-        surfacesTitle: "Duas superfícies de controle",
-        surfacesBody: `<p>O <strong>painel lateral</strong> fica preso ao Chrome e mantém o status do Last.fm, a fila e as ferramentas por perto. O <strong>miniplayer</strong> é uma janela separada e redimensionável para controles e capa.</p><p>Os dois mostram a mesma faixa ativa do Yandex Music. Trocar o layout altera apenas a apresentação; reprodução, curtidas, busca na faixa e scrobbling continuam sob responsabilidade da extensão.</p>`,
+        surfacesTitle: "Botão da barra de ferramentas",
+        surfacesBody: "<p>Use o painel lateral ao lado da página, o miniplayer em uma janela separada ou o pop-up para acesso rápido. Em “<strong>Ferramentas → Ações rápidas → Botão da barra de ferramentas</strong>”, escolha o que abrir ao clicar no ícone da extensão. Mantenha a aba de música aberta.</p>",
         playerTitle: "Layouts do miniplayer",
-        playerBody: `<p>Use o player completo para ter todos os controles, <strong>Progress disc</strong> para uma visualização centrada na capa ou <strong>Ambient</strong> para uma janela ampla que integra a capa à cor extraída dela.</p>`,
+        playerBody: "<p>Use o player completo para ter todos os controles, <strong>Disco de progresso</strong> para uma visualização centrada na capa ou <strong>Ambiente</strong> para uma janela ampla que integra a capa à cor extraída dela.</p>",
         playerTabsAria: "Layouts do miniplayer",
         fullLabel: "Completo",
         fullPlayerAlt: "Miniplayer completo do YM Bridge nos temas claro e escuro",
         discPlayerAlt: "Miniplayer do YM Bridge no layout Progress disc",
         ambientPlayerAlt: "Miniplayer do YM Bridge no layout Ambient",
         panelTitle: "Layouts do painel lateral",
-        panelBody: `<p>O painel completo mostra status e ferramentas. As visualizações compactas mantêm a reprodução em destaque: <strong>Progress disc</strong> valoriza a capa, <strong>Control deck</strong> é denso e direto, e <strong>Glass card</strong> coloca os controles sobre um fundo ambiente.</p>`,
+        panelBody: "<p>O painel completo mostra status e ferramentas. As visualizações compactas mantêm a reprodução em destaque: <strong>Disco de progresso</strong> valoriza a capa, <strong>Painel de controles</strong> é denso e direto, e <strong>Cartão de vidro</strong> coloca os controles sobre um fundo ambiente.</p>",
         panelTabsAria: "Layouts do painel lateral",
         fullPanelAlt: "Painel lateral completo do YM Bridge",
         discPanelAlt: "Painel lateral do YM Bridge no layout Progress disc",
         deckPanelAlt: "Painel lateral do YM Bridge no layout Control deck",
         glassPanelAlt: "Painel lateral do YM Bridge no layout Glass card",
         switchTitle: "Percorra ou fixe um layout",
-        switchBody: `<p>Pressione o botão de layout no canto superior direito para passar da visualização completa por todas as opções compactas. O progresso e os controles continuam ativos durante a troca.</p><p>Para manter um design, abra <strong>Global settings</strong> e escolha um valor em <strong>Mini player compact view</strong> ou <strong>Side panel compact view</strong>. Selecione <strong>Cycle all</strong> para continuar alternando em sequência.</p>`
+        switchBody: "<p>Pressione o botão de layout no canto superior direito para passar da visualização completa por todas as opções compactas. O progresso e os controles continuam ativos durante a troca.</p><p>Para manter um design, abra <strong>Ferramentas → Configurações → Interface</strong> e escolha um valor em <strong>Visualização compacta do miniplayer</strong> ou <strong>Visualização compacta do painel lateral</strong>. Selecione <strong>Alternar todas</strong> para continuar alternando em sequência.</p><p>Use “<strong>Cor do aplicativo</strong>” para mudar o fundo e manter os destaques da capa. Em navegadores compatíveis, abra “<strong>Player de picture-in-picture</strong>” pelo miniplayer e mantenha o miniplayer aberto.</p>",
+        discLabel: "Disco de progresso",
+        ambientLabel: "Ambiente",
+        glassLabel: "Cartão de vidro",
+        deckLabel: "Painel de controles",
+        musicTitle: "Menu de música",
+        musicBody: "<p>No painel lateral ou no miniplayer, clique na nota acima da faixa. Clique em uma linha sincronizada para ir até aquele trecho. Após rolar, clique em “<strong>Ir para o verso atual</strong>”. Role manualmente as letras sem marcações de tempo.</p><p>Letra · Busca · Biblioteca · Histórico de reprodução · Minha onda · Neuromúsica · Transição gradual</p><p>Clique em ⋯ ao lado da faixa e escolha “<strong>Configurações de som</strong>”. Dependendo do navegador e da assinatura, escolha a qualidade e uma predefinição ou ajuste as dez bandas do equalizador e a pré-amplificação.</p>",
+        lyricsAlt: "YM Bridge · Letra · Ir para o verso atual"
       },
       "guide-shortcuts": {
         metaTitle: "Atalhos do Yandex Music no Chrome | YM Bridge",
@@ -532,13 +611,13 @@
         intro: "O Chrome permite definir teclas próprias para os comandos do YM Bridge e escolher quais controles principais funcionarão fora do navegador.",
         demoAria: "Exemplo de atalhos do Chrome para o YM Bridge",
         openTitle: "Abra os atalhos do Chrome",
-        openBody: `<p>Digite <code>chrome://extensions/shortcuts</code> na barra de endereço. Encontre <strong>Yandex Music to Last.fm Bridge</strong>, pressione o lápis ao lado de um comando e digite a combinação desejada.</p><p>O Chrome administra essa página e salva as atribuições. O YM Bridge não pode substituir silenciosamente uma tecla que já esteja em uso.</p>`,
+        openBody: "<p>Digite <code>chrome://extensions/shortcuts</code> na barra de endereço. Encontre <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, pressione o lápis ao lado de um comando e digite a combinação desejada.</p><p>O Chrome administra essa página e salva as atribuições. O YM Bridge não pode substituir silenciosamente uma tecla que já esteja em uso.</p>",
         keymapTitle: "Um mapa de teclas prático",
         keymapBody: `<p>Um esquema numérico é fácil de memorizar: <strong>7</strong> para a faixa anterior, <strong>8</strong> para reproduzir ou pausar, <strong>9</strong> para a próxima faixa e <strong>4</strong> e <strong>6</strong> para voltar e avançar. Use <strong>L</strong> para curtir e <strong>X</strong> para não curtir.</p><p><strong>Ctrl + Shift</strong> reduz conflitos com a digitação comum e comandos frequentes do navegador. O volume pode usar <strong>Ctrl + Shift + seta para cima</strong> e <strong>seta para baixo</strong>.</p>`,
         scopeTitle: "Global ou somente no Chrome",
         scopeBody: `<p>Defina <strong>Play / pause</strong>, <strong>Next track</strong> e <strong>Previous track</strong> como <strong>Global</strong> para usá-los com outro aplicativo em foco. Curtir, não curtir, buscar na faixa e volume podem ficar em <strong>In Chrome</strong> até que você precise de acesso no sistema todo.</p><p>A guia do Yandex Music ainda precisa estar aberta. Global muda apenas onde a tecla é aceita; ele não inicia o site de música.</p>`,
         conflictsTitle: "Resolva conflitos",
-        conflictsBody: `<p>Se o Chrome recusar uma combinação ou ela não responder, outra extensão ou o sistema operacional pode já estar usando a tecla. Escolha outra e teste durante a reprodução.</p><p>Se o atalho for aceito, mas a faixa não reagir, abra <strong>Tools</strong> e execute <strong>Control health</strong>. Use <strong>Repair controls</strong> quando a conexão com a página estiver desatualizada ou recarregue a guia do Yandex Music.</p>`
+        conflictsBody: "<p>Se o Chrome recusar uma combinação ou ela não responder, outra extensão ou o sistema operacional pode já estar usando a tecla. Escolha outra e teste durante a reprodução.</p><p>No painel lateral completo, abra “<strong>Ferramentas → Ações rápidas → Diagnóstico dos controles</strong>”. Clique em “<strong>Executar verificações</strong>” e depois em “<strong>Reparar controles</strong>”. Se necessário, recarregue a aba do Yandex Music.</p>"
       },
       "guide-obs": {
         metaTitle: "Yandex Music Now Playing para OBS | YM Bridge",
@@ -550,18 +629,23 @@
         permissionLabel: "Antes da permissão",
         readyLabel: "Pronto",
         permissionDemo: "O Chrome exige a escolha explícita de uma pasta antes que a extensão crie arquivos locais.",
-        grantLabel: "Conceder acesso à pasta",
+        grantLabel: "Permitir acesso à pasta",
         filesAria: "Arquivos gerados",
         changeFolderLabel: "Alterar pasta",
-        disableLabel: "Desativar Now Playing",
+        disableLabel: "Desativar arquivos da faixa atual",
         enableTitle: "Conceda acesso à pasta",
-        enableBody: `<p>No painel lateral, abra <strong>Tools</strong>, selecione <strong>Settings</strong> e pressione <strong>Grant folder access</strong> na seção Now Playing files. Escolha uma pasta dedicada que o OBS possa ler continuamente.</p><p>O Chrome pergunta diretamente porque a extensão não pode escolher uma pasta por você. A permissão permanece local e pode ser alterada com <strong>Change folder</strong> ou removida com <strong>Disable Now Playing</strong>.</p>`,
+        enableBody: "<p>Abra “<strong>Ferramentas → Configurações → OBS / exportação</strong>”. Clique em “<strong>Escolher pasta</strong>”, escolha uma pasta exclusiva, selecione os formatos e ative “<strong>Gravar arquivos da faixa atual</strong>”. Toque uma faixa, clique em “<strong>Gravar a faixa atual agora</strong>” e confira os arquivos.</p>",
         filesTitle: "Arquivos gravados pelo YM Bridge",
         filesBody: `<p><strong>now-playing.txt</strong> contém uma linha simples com artista e faixa para uma fonte de texto do OBS. <strong>now-playing.json</strong> oferece metadados estruturados para overlays personalizados. <strong>now-playing-cover.png</strong> acompanha a capa atual quando a exportação de capa está ativa.</p><p>Quando a faixa muda, os arquivos são substituídos no mesmo local e permanecem no seu computador. A entrega ao Last.fm e o desktop companion opcional são recursos separados.</p>`,
         obsTitle: "Adicione a saída ao OBS",
         obsBody: `<ol><li>Adicione uma fonte <strong>Text (GDI+)</strong>, ative a leitura de arquivo e selecione <strong>now-playing.txt</strong>.</li><li>Adicione uma fonte <strong>Image</strong> para <strong>now-playing-cover.png</strong>.</li><li>Ajuste e posicione as duas fontes na cena. O OBS detecta as próximas alterações dos arquivos sem que a extensão precise controlar o OBS.</li></ol><p>Use o arquivo JSON se o overlay precisar de artista, título, álbum ou capa em campos separados.</p>`,
         healthTitle: "Verifique o estado da exportação",
-        healthBody: `<p>Abra <strong>Control health</strong> e leia a linha <strong>Now Playing files</strong>. <strong>writing - just now</strong> confirma uma atualização recente; <strong>permission needed</strong> indica que o Chrome precisa autorizar a pasta novamente.</p><p>Se os próprios dados da faixa estiverem desatualizados, execute <strong>Repair controls</strong> e recarregue a guia do Yandex Music. A permissão de pasta não corrige uma conexão inativa com a página.</p>`
+        healthBody: "<p>Abra <strong>Ferramentas → Ações rápidas → Diagnóstico dos controles</strong> e leia a linha <strong>Arquivos da faixa atual</strong>. <strong>gravando · agora mesmo</strong> confirma uma atualização recente; <strong>permissão necessária</strong> indica que o Chrome precisa autorizar a pasta novamente.</p><p>Se os próprios dados da faixa estiverem desatualizados, execute <strong>Reparar controles</strong> e recarregue a guia do Yandex Music. A permissão de pasta não corrige uma conexão inativa com a página.</p>",
+        exportLabel: "Arquivos da faixa atual",
+        permissionHint: "permissão necessária",
+        writingHint: "gravando · agora mesmo",
+        coverLabel: "Capa",
+        imageAlt: "YM Bridge · OBS / exportação · Arquivos da faixa atual"
       }
     },
     ro: {
@@ -571,24 +655,31 @@
         eyebrow: "Ghid de interfață",
         title: "Alege aspectul playerului",
         intro: "Păstrează toate comenzile sau treci la o vizualizare axată pe copertă, progres și acțiunile folosite cel mai des.",
-        surfacesTitle: "Două suprafețe de control",
-        surfacesBody: `<p><strong>Panoul lateral</strong> rămâne atașat la Chrome și ține aproape starea Last.fm, coada și instrumentele. <strong>Miniplayerul</strong> este o fereastră separată, redimensionabilă, pentru comenzi și copertă.</p><p>Ambele afișează aceeași piesă activă din Yandex Music. Schimbarea aspectului modifică doar prezentarea; redarea, aprecierile, căutarea în piesă și scrobblingul rămân gestionate de extensie.</p>`,
+        surfacesTitle: "Buton din bara de instrumente",
+        surfacesBody: "<p>Folosește panoul lateral lângă pagină, miniplayerul într-o fereastră separată sau fereastra pop-up pentru acces rapid. În „<strong>Instrumente → Acțiuni rapide → Buton din bara de instrumente</strong>”, alege ce se deschide la apăsarea pictogramei extensiei. Lasă fila cu muzică deschisă.</p>",
         playerTitle: "Aspectele miniplayerului",
-        playerBody: `<p>Folosește playerul complet pentru toate comenzile, <strong>Progress disc</strong> pentru o vizualizare centrată pe copertă sau <strong>Ambient</strong> pentru o fereastră lată care îmbină coperta cu culoarea extrasă din ea.</p>`,
+        playerBody: "<p>Folosește playerul complet pentru toate comenzile, <strong>Disc de progres</strong> pentru o vizualizare centrată pe copertă sau <strong>Ambiental</strong> pentru o fereastră lată care îmbină coperta cu culoarea extrasă din ea.</p>",
         playerTabsAria: "Aspectele miniplayerului",
         fullLabel: "Complet",
         fullPlayerAlt: "Miniplayerul complet YM Bridge în temele luminoasă și întunecată",
         discPlayerAlt: "Miniplayer YM Bridge cu aspectul Progress disc",
         ambientPlayerAlt: "Miniplayer YM Bridge cu aspectul Ambient",
         panelTitle: "Aspectele panoului lateral",
-        panelBody: `<p>Panoul complet afișează stări și instrumente. Vizualizările compacte mențin redarea în prim-plan: <strong>Progress disc</strong> evidențiază coperta, <strong>Control deck</strong> este dens și direct, iar <strong>Glass card</strong> așază comenzile peste un fundal ambiental.</p>`,
+        panelBody: "<p>Panoul complet afișează stări și instrumente. Vizualizările compacte mențin redarea în prim-plan: <strong>Disc de progres</strong> evidențiază coperta, <strong>Consolă de control</strong> este dens și direct, iar <strong>Card de sticlă</strong> așază comenzile peste un fundal ambiental.</p>",
         panelTabsAria: "Aspectele panoului lateral",
         fullPanelAlt: "Panoul lateral complet YM Bridge",
         discPanelAlt: "Panoul lateral YM Bridge cu aspectul Progress disc",
         deckPanelAlt: "Panoul lateral YM Bridge cu aspectul Control deck",
         glassPanelAlt: "Panoul lateral YM Bridge cu aspectul Glass card",
         switchTitle: "Parcurge sau fixează un aspect",
-        switchBody: `<p>Apasă butonul de aspect din dreapta sus pentru a trece de la vizualizarea completă prin toate variantele compacte. Progresul și comenzile rămân active în timpul schimbării.</p><p>Pentru a păstra un singur design, deschide <strong>Global settings</strong> și alege o valoare la <strong>Mini player compact view</strong> sau <strong>Side panel compact view</strong>. Selectează <strong>Cycle all</strong> pentru a păstra parcurgerea circulară.</p>`
+        switchBody: "<p>Apasă butonul de aspect din dreapta sus pentru a trece de la vizualizarea completă prin toate variantele compacte. Progresul și comenzile rămân active în timpul schimbării.</p><p>Pentru a păstra un singur design, deschide <strong>Instrumente → Setări → Interfață</strong> și alege o valoare la <strong>Vizualizare compactă a miniplayerului</strong> sau <strong>Vizualizare compactă a panoului lateral</strong>. Selectează <strong>Parcurge toate</strong> pentru a păstra parcurgerea circulară.</p><p>Cu „<strong>Culoarea aplicației</strong>” poți schimba fundalul păstrând accentele copertei. În browsere compatibile, deschide „<strong>Player imagine în imagine</strong>” din miniplayer și lasă miniplayerul deschis.</p>",
+        discLabel: "Disc de progres",
+        ambientLabel: "Ambiental",
+        glassLabel: "Card de sticlă",
+        deckLabel: "Consolă de control",
+        musicTitle: "Meniu muzical",
+        musicBody: "<p>În panoul lateral sau în miniplayer, apasă nota de deasupra piesei. Apasă un vers sincronizat ca să sari la acel moment. După derulare, apasă „<strong>Mergi la versul curent</strong>”. Derulează manual versurile fără marcaje de timp.</p><p>Versuri · Căutare · Bibliotecă · Istoric de redare · Valul meu · Neuromuzică · Tranziție lină</p><p>Apasă ⋯ lângă piesă și alege „<strong>Setări de sunet</strong>”. În funcție de browser și abonament, poți alege calitatea și o presetare sau regla cele zece benzi ale egalizatorului și preamplificarea.</p>",
+        lyricsAlt: "YM Bridge · Versuri · Mergi la versul curent"
       },
       "guide-shortcuts": {
         metaTitle: "Scurtături Yandex Music în Chrome | YM Bridge",
@@ -598,13 +689,13 @@
         intro: "Chrome îți permite să atribui propriile taste comenzilor YM Bridge și să alegi ce comenzi principale funcționează în afara browserului.",
         demoAria: "Exemplu de scurtături Chrome pentru YM Bridge",
         openTitle: "Deschide scurtăturile Chrome",
-        openBody: `<p>Introdu <code>chrome://extensions/shortcuts</code> în bara de adrese. Găsește <strong>Yandex Music to Last.fm Bridge</strong>, apasă creionul de lângă o comandă și tastează combinația dorită.</p><p>Chrome gestionează această pagină și salvează atribuirile. YM Bridge nu poate înlocui pe ascuns o tastă deja folosită.</p>`,
+        openBody: "<p>Introdu <code>chrome://extensions/shortcuts</code> în bara de adrese. Găsește <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, apasă creionul de lângă o comandă și tastează combinația dorită.</p><p>Chrome gestionează această pagină și salvează atribuirile. YM Bridge nu poate înlocui pe ascuns o tastă deja folosită.</p>",
         keymapTitle: "O schemă practică de taste",
         keymapBody: `<p>O schemă numerică este ușor de reținut: <strong>7</strong> pentru piesa anterioară, <strong>8</strong> pentru redare sau pauză, <strong>9</strong> pentru piesa următoare, iar <strong>4</strong> și <strong>6</strong> pentru derulare înapoi și înainte. Folosește <strong>L</strong> pentru apreciere și <strong>X</strong> pentru neapreciere.</p><p><strong>Ctrl + Shift</strong> reduce conflictele cu tastarea obișnuită și comenzile frecvente ale browserului. Volumul poate folosi <strong>Ctrl + Shift + săgeată sus</strong> și <strong>săgeată jos</strong>.</p>`,
         scopeTitle: "Global sau numai în Chrome",
         scopeBody: `<p>Setează <strong>Play / pause</strong>, <strong>Next track</strong> și <strong>Previous track</strong> la <strong>Global</strong> dacă vrei să funcționeze când este activă altă aplicație. Aprecierea, neaprecierea, căutarea și volumul pot rămâne la <strong>In Chrome</strong>.</p><p>Fila Yandex Music trebuie să rămână deschisă. Global schimbă doar locul în care este acceptată tasta; nu pornește site-ul de muzică.</p>`,
         conflictsTitle: "Rezolvă conflictele",
-        conflictsBody: `<p>Dacă Chrome refuză combinația sau aceasta nu răspunde, tasta poate fi folosită deja de altă extensie ori de sistemul de operare. Alege alta și testeaz-o în timpul redării.</p><p>Dacă scurtătura este acceptată, dar piesa nu reacționează, deschide <strong>Tools</strong> și rulează <strong>Control health</strong>. Folosește <strong>Repair controls</strong> pentru o conexiune de pagină învechită sau reîncarcă fila Yandex Music.</p>`
+        conflictsBody: "<p>Dacă Chrome refuză combinația sau aceasta nu răspunde, tasta poate fi folosită deja de altă extensie ori de sistemul de operare. Alege alta și testeaz-o în timpul redării.</p><p>În panoul lateral complet, deschide „<strong>Instrumente → Acțiuni rapide → Starea comenzilor</strong>”. Apasă „<strong>Rulează verificările</strong>”, apoi „<strong>Repară comenzile</strong>”. Dacă e nevoie, reîncarcă fila Yandex Music.</p>"
       },
       "guide-obs": {
         metaTitle: "Yandex Music Now Playing pentru OBS | YM Bridge",
@@ -616,18 +707,23 @@
         permissionLabel: "Înainte de permisiune",
         readyLabel: "Pregătit",
         permissionDemo: "Chrome solicită alegerea explicită a unui folder înainte ca extensia să poată crea fișiere locale.",
-        grantLabel: "Acordă acces la folder",
+        grantLabel: "Permite accesul la dosar",
         filesAria: "Fișiere generate",
-        changeFolderLabel: "Schimbă folderul",
-        disableLabel: "Dezactivează Now Playing",
+        changeFolderLabel: "Schimbă dosarul",
+        disableLabel: "Dezactivează redarea curentă în fișiere",
         enableTitle: "Acordă acces la folder",
-        enableBody: `<p>În panoul lateral, extinde <strong>Tools</strong>, alege <strong>Settings</strong> și apasă <strong>Grant folder access</strong> în secțiunea Now Playing files. Selectează un folder dedicat pe care OBS îl poate citi permanent.</p><p>Chrome întreabă direct deoarece extensia nu poate alege un folder în locul tău. Permisiunea rămâne locală și poate fi schimbată prin <strong>Change folder</strong> sau eliminată prin <strong>Disable Now Playing</strong>.</p>`,
+        enableBody: "<p>Deschide „<strong>Instrumente → Setări → OBS / export</strong>”. Apasă „<strong>Alege dosarul</strong>”, alege un dosar dedicat, selectează formatele și activează „<strong>Scrie fișierele redării curente</strong>”. Pornește o piesă, apasă „<strong>Scrie acum piesa curentă</strong>” și verifică fișierele.</p>",
         filesTitle: "Fișierele scrise de YM Bridge",
         filesBody: `<p><strong>now-playing.txt</strong> conține un rând simplu cu artistul și piesa pentru o sursă text OBS. <strong>now-playing.json</strong> oferă metadate structurate pentru overlay-uri personalizate. <strong>now-playing-cover.png</strong> urmărește coperta curentă când exportul copertei este activ.</p><p>La schimbarea piesei, fișierele sunt înlocuite în același loc și rămân pe calculator. Livrarea Last.fm și companionul desktop opțional sunt funcții separate.</p>`,
         obsTitle: "Adaugă rezultatul în OBS",
         obsBody: `<ol><li>Adaugă o sursă <strong>Text (GDI+)</strong>, activează citirea din fișier și alege <strong>now-playing.txt</strong>.</li><li>Adaugă o sursă <strong>Image</strong> pentru <strong>now-playing-cover.png</strong>.</li><li>Stilizează și poziționează ambele surse în scenă. OBS detectează schimbările ulterioare ale fișierelor fără ca extensia să controleze OBS.</li></ol><p>Folosește fișierul JSON dacă overlay-ul are nevoie separat de artist, titlu, album sau copertă.</p>`,
         healthTitle: "Verifică starea exportului",
-        healthBody: `<p>Deschide <strong>Control health</strong> și citește rândul <strong>Now Playing files</strong>. <strong>writing - just now</strong> confirmă o schimbare recentă; <strong>permission needed</strong> înseamnă că Chrome trebuie să autorizeze din nou folderul.</p><p>Dacă datele piesei sunt învechite, rulează <strong>Repair controls</strong> și reîncarcă fila Yandex Music. Permisiunea folderului nu repară o conexiune inactivă cu pagina.</p>`
+        healthBody: "<p>Deschide <strong>Instrumente → Acțiuni rapide → Starea comenzilor</strong> și citește rândul <strong>Fișierele redării curente</strong>. <strong>scriere · chiar acum</strong> confirmă o schimbare recentă; <strong>necesită permisiune</strong> înseamnă că Chrome trebuie să autorizeze din nou folderul.</p><p>Dacă datele piesei sunt învechite, rulează <strong>Repară comenzile</strong> și reîncarcă fila Yandex Music. Permisiunea folderului nu repară o conexiune inactivă cu pagina.</p>",
+        exportLabel: "Fișierele redării curente",
+        permissionHint: "necesită permisiune",
+        writingHint: "scriere · chiar acum",
+        coverLabel: "Copertă",
+        imageAlt: "YM Bridge · OBS / export · Fișierele redării curente"
       }
     },
     tr: {
@@ -637,24 +733,31 @@
         eyebrow: "Arayüz kılavuzu",
         title: "Oynatıcı düzeninizi seçin",
         intro: "Tüm kontrolleri koruyun ya da kapak, ilerleme ve en çok kullandığınız işlemlere odaklanan bir görünüme geçin.",
-        surfacesTitle: "İki kontrol yüzeyi",
-        surfacesBody: `<p><strong>Yan panel</strong> Chrome'a bağlı kalır ve Last.fm durumunu, kuyruğu ve araçları yakında tutar. <strong>Mini oynatıcı</strong>, kontroller ve kapak için ayrı ve yeniden boyutlandırılabilir bir penceredir.</p><p>İkisi de Yandex Music'te çalan aynı parçayı gösterir. Düzeni değiştirmek yalnızca sunumu değiştirir; oynatma, beğeniler, parçada gezinme ve scrobbling uzantı tarafından yürütülmeye devam eder.</p>`,
+        surfacesTitle: "Araç çubuğu düğmesi",
+        surfacesBody: "<p>Sayfanın yanında yan paneli, ayrı bir pencerede mini oynatıcıyı veya hızlı erişim için açılır pencereyi kullanın. Uzantı simgesine tıklayınca ne açılacağını “<strong>Araçlar → Hızlı işlemler → Araç çubuğu düğmesi</strong>” bölümünden seçin. Müzik sekmesini açık tutun.</p>",
         playerTitle: "Mini oynatıcı düzenleri",
-        playerBody: `<p>Tüm kontroller için tam oynatıcıyı, kapak odaklı görünüm için <strong>Progress disc</strong> seçeneğini veya kapağı ondan çıkarılan renkle birleştiren geniş pencere için <strong>Ambient</strong> seçeneğini kullanın.</p>`,
+        playerBody: "<p>Tüm kontroller için tam oynatıcıyı, kapak odaklı görünüm için <strong>İlerleme diski</strong> seçeneğini veya kapağı ondan çıkarılan renkle birleştiren geniş pencere için <strong>Ambiyans</strong> seçeneğini kullanın.</p>",
         playerTabsAria: "Mini oynatıcı düzenleri",
         fullLabel: "Tam",
         fullPlayerAlt: "Açık ve koyu temalarda tam YM Bridge mini oynatıcı",
         discPlayerAlt: "Progress disc düzeninde YM Bridge mini oynatıcı",
         ambientPlayerAlt: "Ambient düzeninde YM Bridge mini oynatıcı",
         panelTitle: "Yan panel düzenleri",
-        panelBody: `<p>Tam panel durumları ve araçları gösterir. Kompakt görünümler oynatmayı öne çıkarır: <strong>Progress disc</strong> kapağı vurgular, <strong>Control deck</strong> yoğun ve doğrudandır, <strong>Glass card</strong> ise kontrolleri ortam arka planının üzerine yerleştirir.</p>`,
+        panelBody: "<p>Tam panel durumları ve araçları gösterir. Kompakt görünümler oynatmayı öne çıkarır: <strong>İlerleme diski</strong> kapağı vurgular, <strong>Kontrol konsolu</strong> yoğun ve doğrudandır, <strong>Cam kart</strong> ise kontrolleri ortam arka planının üzerine yerleştirir.</p>",
         panelTabsAria: "Yan panel düzenleri",
         fullPanelAlt: "Tam YM Bridge yan paneli",
         discPanelAlt: "Progress disc düzeninde YM Bridge yan paneli",
         deckPanelAlt: "Control deck düzeninde YM Bridge yan paneli",
         glassPanelAlt: "Glass card düzeninde YM Bridge yan paneli",
         switchTitle: "Düzenler arasında geçin veya birini sabitleyin",
-        switchBody: `<p>Tam görünümden tüm kompakt seçeneklere sırayla geçmek için sağ üstteki düzen düğmesine basın. Geçiş sırasında ilerleme ve kontroller etkin kalır.</p><p>Tek bir tasarımı korumak için <strong>Global settings</strong> bölümünü açıp <strong>Mini player compact view</strong> veya <strong>Side panel compact view</strong> altında bir değer seçin. Döngüyü korumak için <strong>Cycle all</strong> seçeneğini kullanın.</p>`
+        switchBody: "<p>Tam görünümden tüm kompakt seçeneklere sırayla geçmek için sağ üstteki düzen düğmesine basın. Geçiş sırasında ilerleme ve kontroller etkin kalır.</p><p>Tek bir tasarımı korumak için <strong>Araçlar → Ayarlar → Arayüz</strong> bölümünü açıp <strong>Mini oynatıcı kompakt görünümü</strong> veya <strong>Yan panel kompakt görünümü</strong> altında bir değer seçin. Döngüyü korumak için <strong>Tümü arasında geçiş</strong> seçeneğini kullanın.</p><p>“<strong>Uygulama rengi</strong>” ile kapağın vurgu renklerini koruyarak arka planı değiştirin. Desteklenen tarayıcılarda mini oynatıcıdan “<strong>Resim içinde resim oynatıcı</strong>” seçeneğini açın ve mini oynatıcıyı açık tutun.</p>",
+        discLabel: "İlerleme diski",
+        ambientLabel: "Ambiyans",
+        glassLabel: "Cam kart",
+        deckLabel: "Kontrol konsolu",
+        musicTitle: "Müzik menüsü",
+        musicBody: "<p>Yan panelde veya mini oynatıcıda parçanın üzerindeki notaya tıklayın. Zamanlanmış bir satıra tıklayarak o bölüme geçin. Kaydırdıktan sonra “<strong>Geçerli satıra git</strong>” seçeneğine tıklayın. Zaman damgası olmayan sözleri elle kaydırın.</p><p>Şarkı sözleri · Arama · Kitaplık · Dinleme geçmişi · Benim Dalgam · Nöromüzik · Yumuşak geçiş</p><p>Parçanın yanındaki ⋯ düğmesinden “<strong>Ses ayarları</strong>” seçeneğini açın. Tarayıcı ve aboneliğinize bağlı olarak ses kalitesini ve hazır ayarları seçebilir, on ekolayzır bandını ve ön yükseltmeyi ayarlayabilirsiniz.</p>",
+        lyricsAlt: "YM Bridge · Şarkı sözleri · Geçerli satıra git"
       },
       "guide-shortcuts": {
         metaTitle: "Chrome'da Yandex Music klavye kısayolları | YM Bridge",
@@ -664,13 +767,13 @@
         intro: "Chrome, YM Bridge komutlarına kendi tuşlarınızı atamanıza ve temel oynatma kontrollerinin tarayıcı dışında çalışıp çalışmayacağını seçmenize izin verir.",
         demoAria: "YM Bridge için Chrome klavye kısayolu örneği",
         openTitle: "Chrome kısayollarını açın",
-        openBody: `<p>Adres çubuğuna <code>chrome://extensions/shortcuts</code> yazın. <strong>Yandex Music to Last.fm Bridge</strong> öğesini bulun, bir komutun yanındaki kaleme basın ve istediğiniz birleşimi girin.</p><p>Bu sayfayı ve atamaların kaydını Chrome yönetir. YM Bridge kullanımda olan bir tuşu sessizce değiştiremez.</p>`,
+        openBody: "<p>Adres çubuğuna <code>chrome://extensions/shortcuts</code> yazın. <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong> öğesini bulun, bir komutun yanındaki kaleme basın ve istediğiniz birleşimi girin.</p><p>Bu sayfayı ve atamaların kaydını Chrome yönetir. YM Bridge kullanımda olan bir tuşu sessizce değiştiremez.</p>",
         keymapTitle: "Pratik bir tuş düzeni",
         keymapBody: `<p>Sayısal düzeni hatırlamak kolaydır: <strong>7</strong> önceki parça, <strong>8</strong> oynat veya duraklat, <strong>9</strong> sonraki parça, <strong>4</strong> ve <strong>6</strong> ise geri ve ileri gezinme içindir. Beğenme için <strong>L</strong>, beğenmeme için <strong>X</strong> kullanın.</p><p><strong>Ctrl + Shift</strong>, normal yazım ve yaygın tarayıcı komutlarıyla çakışmaları azaltır. Ses düzeyi için <strong>Ctrl + Shift + yukarı ok</strong> ve <strong>aşağı ok</strong> kullanılabilir.</p>`,
         scopeTitle: "Genel veya yalnızca Chrome'da",
         scopeBody: `<p>Başka bir uygulama etkinken de çalışmaları için <strong>Play / pause</strong>, <strong>Next track</strong> ve <strong>Previous track</strong> komutlarını <strong>Global</strong> olarak ayarlayın. Beğenme, beğenmeme, gezinme ve ses düzeyi <strong>In Chrome</strong> olarak kalabilir.</p><p>Yandex Music sekmesi yine de açık olmalıdır. Global yalnızca tuşun nerede kabul edildiğini değiştirir; müzik sitesini başlatmaz.</p>`,
         conflictsTitle: "Çakışmaları çözün",
-        conflictsBody: `<p>Chrome bir birleşimi reddederse veya birleşim yanıt vermezse başka bir uzantı ya da işletim sistemi bu tuşu kullanıyor olabilir. Başka bir tuş seçin ve oynatma sırasında deneyin.</p><p>Kısayol kabul edildiği halde parça yanıt vermiyorsa <strong>Tools</strong> bölümünü açıp <strong>Control health</strong> çalıştırın. Eski sayfa bağlantısı için <strong>Repair controls</strong> kullanın veya Yandex Music sekmesini yenileyin.</p>`
+        conflictsBody: "<p>Chrome bir birleşimi reddederse veya birleşim yanıt vermezse başka bir uzantı ya da işletim sistemi bu tuşu kullanıyor olabilir. Başka bir tuş seçin ve oynatma sırasında deneyin.</p><p>Tam yan panelde “<strong>Araçlar → Hızlı işlemler → Kontrollerin durumu</strong>” bölümünü açın. Önce “<strong>Denetimleri çalıştır</strong>”, sonra “<strong>Kontrolleri onar</strong>” düğmesine tıklayın. Gerekirse Yandex Music sekmesini yenileyin.</p>"
       },
       "guide-obs": {
         metaTitle: "OBS için Yandex Music Now Playing | YM Bridge",
@@ -682,18 +785,23 @@
         permissionLabel: "İzin öncesi",
         readyLabel: "Hazır",
         permissionDemo: "Uzantı yerel dosyalar oluşturmadan önce Chrome'da açıkça bir klasör seçilmelidir.",
-        grantLabel: "Klasör erişimi ver",
+        grantLabel: "Klasöre erişim ver",
         filesAria: "Oluşturulan dosyalar",
         changeFolderLabel: "Klasörü değiştir",
-        disableLabel: "Now Playing'i devre dışı bırak",
+        disableLabel: "Şu an çalan yazımını kapat",
         enableTitle: "Klasör erişimi verin",
-        enableBody: `<p>Yan panelde <strong>Tools</strong> bölümünü açın, <strong>Settings</strong> öğesini seçin ve Now Playing files bölümündeki <strong>Grant folder access</strong> düğmesine basın. OBS'nin sürekli okuyabileceği ayrı bir klasör seçin.</p><p>Uzantı sizin yerinize klasör seçemediği için Chrome doğrudan sorar. İzin yerel kalır; <strong>Change folder</strong> ile değiştirilebilir veya <strong>Disable Now Playing</strong> ile kaldırılabilir.</p>`,
+        enableBody: "<p>“<strong>Araçlar → Ayarlar → OBS / dışa aktarma</strong>” bölümünü açın. “<strong>Klasör seç</strong>” ile ayrı bir klasör seçin, biçimleri belirleyin ve “<strong>Şu an çalan dosyalarını yaz</strong>” seçeneğini açın. Bir parça çalın, “<strong>Geçerli parçayı şimdi yaz</strong>” düğmesine tıklayın ve dosyaları kontrol edin.</p>",
         filesTitle: "YM Bridge tarafından yazılan dosyalar",
         filesBody: `<p><strong>now-playing.txt</strong>, OBS metin kaynağı için sanatçı ve parçayı tek satırda içerir. <strong>now-playing.json</strong>, özel overlay'ler için yapılandırılmış meta veriler sağlar. Kapak dışa aktarma açıksa <strong>now-playing-cover.png</strong> geçerli kapağı takip eder.</p><p>Parça değiştiğinde dosyalar aynı konumda yenilenir ve bilgisayarınızda kalır. Last.fm teslimi ve isteğe bağlı desktop companion ayrı özelliklerdir.</p>`,
         obsTitle: "Çıktıyı OBS'ye ekleyin",
         obsBody: `<ol><li>Bir <strong>Text (GDI+)</strong> kaynağı ekleyin, dosyadan okumayı açın ve <strong>now-playing.txt</strong> dosyasını seçin.</li><li><strong>now-playing-cover.png</strong> için bir <strong>Image</strong> kaynağı ekleyin.</li><li>Her iki kaynağı sahnenizde biçimlendirin ve konumlandırın. Uzantının OBS'yi kontrol etmesine gerek kalmadan OBS sonraki dosya değişikliklerini algılar.</li></ol><p>Overlay sanatçı, başlık, albüm veya kapağı ayrı ayrı kullanacaksa JSON dosyasını seçin.</p>`,
         healthTitle: "Dışa aktarma durumunu kontrol edin",
-        healthBody: `<p><strong>Control health</strong> bölümünü açıp <strong>Now Playing files</strong> satırını okuyun. <strong>writing - just now</strong> yakın tarihli bir değişikliği doğrular; <strong>permission needed</strong>, Chrome'un klasöre yeniden izin vermesi gerektiği anlamına gelir.</p><p>Parça verilerinin kendisi eskiyse <strong>Repair controls</strong> çalıştırıp Yandex Music sekmesini yenileyin. Klasör izni etkin olmayan sayfa bağlantısını onarmaz.</p>`
+        healthBody: "<p><strong>Araçlar → Hızlı işlemler → Kontrollerin durumu</strong> bölümünü açıp <strong>Şu an çalan dosyaları</strong> satırını okuyun. <strong>yazılıyor · az önce</strong> yakın tarihli bir değişikliği doğrular; <strong>izin gerekli</strong>, Chrome'un klasöre yeniden izin vermesi gerektiği anlamına gelir.</p><p>Parça verilerinin kendisi eskiyse <strong>Kontrolleri onar</strong> çalıştırıp Yandex Music sekmesini yenileyin. Klasör izni etkin olmayan sayfa bağlantısını onarmaz.</p>",
+        exportLabel: "Şu an çalan dosyaları",
+        permissionHint: "izin gerekli",
+        writingHint: "yazılıyor · az önce",
+        coverLabel: "Kapak",
+        imageAlt: "YM Bridge · OBS / dışa aktarma · Şu an çalan dosyaları"
       }
     },
     uk: {
@@ -703,24 +811,31 @@
         eyebrow: "Посібник з інтерфейсу",
         title: "Виберіть режим плеєра",
         intro: "Залиште повний набір елементів керування або перейдіть до вигляду, зосередженого на обкладинці, прогресі та основних діях.",
-        surfacesTitle: "Два інтерфейси керування",
-        surfacesBody: `<p><strong>Бічна панель</strong> залишається прикріпленою до Chrome і тримає поруч стан Last.fm, чергу та інструменти. <strong>Мініплеєр</strong> — це окреме вікно зі змінним розміром для керування й обкладинки.</p><p>Обидва показують той самий активний трек Yandex Music. Зміна режиму впливає лише на оформлення; відтворення, вподобання, перемотування та скроблінг далі виконує розширення.</p>`,
+        surfacesTitle: "Кнопка панелі інструментів",
+        surfacesBody: "<p>Використовуйте бічну панель поруч зі сторінкою, мініплеєр в окремому вікні або спливний плеєр для швидкого доступу. У розділі «<strong>Інструменти → Швидкі дії → Кнопка панелі інструментів</strong>» виберіть, що відкривається після натискання значка розширення. Залиште вкладку з музикою відкритою.</p>",
         playerTitle: "Режими мініплеєра",
-        playerBody: `<p>Використовуйте повний плеєр для всіх елементів керування, <strong>Progress disc</strong> для акценту на обкладинці або <strong>Ambient</strong> для широкого вікна, що поєднує обкладинку з визначеним за нею кольором.</p>`,
+        playerBody: "<p>Використовуйте повний плеєр для всіх елементів керування, <strong>Диск прогресу</strong> для акценту на обкладинці або <strong>Атмосферний</strong> для широкого вікна, що поєднує обкладинку з визначеним за нею кольором.</p>",
         playerTabsAria: "Режими мініплеєра",
         fullLabel: "Повний",
         fullPlayerAlt: "Повний мініплеєр YM Bridge у світлій і темній темах",
         discPlayerAlt: "Мініплеєр YM Bridge у режимі Progress disc",
         ambientPlayerAlt: "Мініплеєр YM Bridge у режимі Ambient",
         panelTitle: "Режими бічної панелі",
-        panelBody: `<p>Повна панель показує стани та інструменти. Компактні режими зосереджені на відтворенні: <strong>Progress disc</strong> підкреслює обкладинку, <strong>Control deck</strong> щільний і прямий, а <strong>Glass card</strong> розміщує керування над атмосферним фоном.</p>`,
+        panelBody: "<p>Повна панель показує стани та інструменти. Компактні режими зосереджені на відтворенні: <strong>Диск прогресу</strong> підкреслює обкладинку, <strong>Пульт керування</strong> щільний і прямий, а <strong>Скляна картка</strong> розміщує керування над атмосферним фоном.</p>",
         panelTabsAria: "Режими бічної панелі",
         fullPanelAlt: "Повна бічна панель YM Bridge",
         discPanelAlt: "Бічна панель YM Bridge у режимі Progress disc",
         deckPanelAlt: "Бічна панель YM Bridge у режимі Control deck",
         glassPanelAlt: "Бічна панель YM Bridge у режимі Glass card",
         switchTitle: "Перемикайте режими або закріпіть один",
-        switchBody: `<p>Натискайте кнопку режиму вгорі праворуч, щоб перейти від повного вигляду через усі компактні варіанти. Прогрес і керування залишаються активними під час переходу.</p><p>Щоб залишити один дизайн, відкрийте <strong>Global settings</strong> і виберіть значення в <strong>Mini player compact view</strong> або <strong>Side panel compact view</strong>. Варіант <strong>Cycle all</strong> зберігає циклічне перемикання.</p>`
+        switchBody: "<p>Натискайте кнопку режиму вгорі праворуч, щоб перейти від повного вигляду через усі компактні варіанти. Прогрес і керування залишаються активними під час переходу.</p><p>Щоб залишити один дизайн, відкрийте <strong>Інструменти → Налаштування → Інтерфейс</strong> і виберіть значення в <strong>Компактний вигляд мініпрогравача</strong> або <strong>Компактний вигляд бічної панелі</strong>. Варіант <strong>Перемикати всі</strong> зберігає циклічне перемикання.</p><p>Параметр «<strong>Колір застосунку</strong>» змінює фон, зберігаючи акценти обкладинки. У підтримуваних браузерах відкрийте «<strong>Плеєр «картинка в картинці»</strong>» у мініплеєрі та залиште мініплеєр відкритим.</p>",
+        discLabel: "Диск прогресу",
+        ambientLabel: "Атмосферний",
+        glassLabel: "Скляна картка",
+        deckLabel: "Пульт керування",
+        musicTitle: "Музичне меню",
+        musicBody: "<p>На бічній панелі чи в мініплеєрі натисніть ноту над треком. Натисніть синхронізований рядок, щоб перейти до цього місця в пісні. Після прокручування натисніть «<strong>Стежити за текстом</strong>». Текст без часових міток прокручуйте вручну.</p><p>Текст пісні · Пошук · Колекція · Історія прослуховувань · Моя хвиля · Нейромузика · Плавний перехід</p><p>Натисніть ⋯ біля треку та виберіть «<strong>Налаштування звуку</strong>». Залежно від браузера та передплати можна вибрати якість, застосувати готовий профіль або налаштувати десять смуг еквалайзера та попереднє підсилення.</p>",
+        lyricsAlt: "YM Bridge · Текст пісні · Стежити за текстом"
       },
       "guide-shortcuts": {
         metaTitle: "Гарячі клавіші Yandex Music у Chrome | YM Bridge",
@@ -730,13 +845,13 @@
         intro: "Chrome дає змогу призначити власні клавіші командам YM Bridge і вибрати, які основні елементи керування працюватимуть поза браузером.",
         demoAria: "Приклад гарячих клавіш Chrome для YM Bridge",
         openTitle: "Відкрийте гарячі клавіші Chrome",
-        openBody: `<p>Введіть <code>chrome://extensions/shortcuts</code> в адресному рядку. Знайдіть <strong>Yandex Music to Last.fm Bridge</strong>, натисніть олівець біля команди та введіть потрібне поєднання.</p><p>Цією сторінкою і збереженням призначень керує Chrome. YM Bridge не може непомітно замінити клавішу, яку вже використовують.</p>`,
+        openBody: "<p>Введіть <code>chrome://extensions/shortcuts</code> в адресному рядку. Знайдіть <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, натисніть олівець біля команди та введіть потрібне поєднання.</p><p>Цією сторінкою і збереженням призначень керує Chrome. YM Bridge не може непомітно замінити клавішу, яку вже використовують.</p>",
         keymapTitle: "Практична схема клавіш",
         keymapBody: `<p>Цифрову схему легко запам'ятати: <strong>7</strong> — попередній трек, <strong>8</strong> — відтворення або пауза, <strong>9</strong> — наступний трек, а <strong>4</strong> і <strong>6</strong> — перемотування назад і вперед. Використовуйте <strong>L</strong> для вподобання та <strong>X</strong> для дизлайка.</p><p><strong>Ctrl + Shift</strong> зменшує конфлікти зі звичайним введенням і поширеними командами браузера. Для гучності можна призначити <strong>Ctrl + Shift + стрілка вгору</strong> та <strong>стрілка вниз</strong>.</p>`,
         scopeTitle: "Глобально або лише в Chrome",
         scopeBody: `<p>Установіть <strong>Play / pause</strong>, <strong>Next track</strong> і <strong>Previous track</strong> як <strong>Global</strong>, якщо вони мають працювати, коли активна інша програма. Вподобання, дизлайк, перемотування та гучність можуть залишатися в режимі <strong>In Chrome</strong>.</p><p>Вкладка Yandex Music усе одно має бути відкритою. Global змінює лише місце приймання клавіші й не запускає музичний сайт.</p>`,
         conflictsTitle: "Усуньте конфлікти",
-        conflictsBody: `<p>Якщо Chrome відхиляє поєднання або воно не реагує, клавіша може вже використовуватися іншим розширенням чи операційною системою. Виберіть іншу та перевірте її під час відтворення.</p><p>Якщо поєднання збережене, але трек не реагує, відкрийте <strong>Tools</strong> і запустіть <strong>Control health</strong>. Для застарілого з'єднання зі сторінкою скористайтеся <strong>Repair controls</strong> або перезавантажте вкладку Yandex Music.</p>`
+        conflictsBody: "<p>Якщо Chrome відхиляє поєднання або воно не реагує, клавіша може вже використовуватися іншим розширенням чи операційною системою. Виберіть іншу та перевірте її під час відтворення.</p><p>У повній бічній панелі відкрийте «<strong>Інструменти → Швидкі дії → Стан керування</strong>». Натисніть «<strong>Запустити перевірку</strong>», а потім «<strong>Відновити керування</strong>». За потреби оновіть вкладку Yandex Music.</p>"
       },
       "guide-obs": {
         metaTitle: "Yandex Music Now Playing для OBS | YM Bridge",
@@ -748,18 +863,23 @@
         permissionLabel: "До надання доступу",
         readyLabel: "Готово",
         permissionDemo: "Chrome потребує явного вибору папки, перш ніж розширення зможе створювати локальні файли.",
-        grantLabel: "Надати доступ до папки",
+        grantLabel: "Надати доступ до теки",
         filesAria: "Створені файли",
-        changeFolderLabel: "Змінити папку",
-        disableLabel: "Вимкнути Now Playing",
+        changeFolderLabel: "Змінити теку",
+        disableLabel: "Вимкнути запис поточного треку",
         enableTitle: "Надайте доступ до папки",
-        enableBody: `<p>На бічній панелі розгорніть <strong>Tools</strong>, виберіть <strong>Settings</strong> і натисніть <strong>Grant folder access</strong> у розділі Now Playing files. Виберіть окрему папку, яку OBS зможе постійно читати.</p><p>Chrome запитує безпосередньо, оскільки розширення не може вибрати папку замість вас. Дозвіл залишається локальним; його можна змінити через <strong>Change folder</strong> або видалити через <strong>Disable Now Playing</strong>.</p>`,
+        enableBody: "<p>Відкрийте «<strong>Інструменти → Налаштування → OBS / експорт</strong>». Натисніть «<strong>Вибрати теку</strong>», укажіть окрему папку, виберіть формати й увімкніть «<strong>Записувати файли поточного треку</strong>». Запустіть пісню, натисніть «<strong>Записати поточний трек зараз</strong>» і перевірте файли.</p>",
         filesTitle: "Файли, які записує YM Bridge",
         filesBody: `<p><strong>now-playing.txt</strong> містить один рядок з виконавцем і назвою для текстового джерела OBS. <strong>now-playing.json</strong> надає структуровані метадані для власних оверлеїв. <strong>now-playing-cover.png</strong> оновлюється поточною обкладинкою, якщо експорт обкладинки ввімкнено.</p><p>Після зміни треку файли замінюються в тому самому місці й залишаються на вашому комп'ютері. Доставка до Last.fm і необов'язковий desktop companion є окремими функціями.</p>`,
         obsTitle: "Додайте дані в OBS",
         obsBody: `<ol><li>Додайте джерело <strong>Text (GDI+)</strong>, увімкніть читання з файлу й виберіть <strong>now-playing.txt</strong>.</li><li>Додайте джерело <strong>Image</strong> для <strong>now-playing-cover.png</strong>.</li><li>Оформіть і розташуйте обидва джерела в сцені. OBS розпізнає подальші зміни файлів без керування OBS із боку розширення.</li></ol><p>Використовуйте JSON-файл, якщо оверлею потрібні окремі поля виконавця, назви, альбому чи обкладинки.</p>`,
         healthTitle: "Перевірте стан експорту",
-        healthBody: `<p>Відкрийте <strong>Control health</strong> і перегляньте рядок <strong>Now Playing files</strong>. <strong>writing - just now</strong> підтверджує недавню зміну, а <strong>permission needed</strong> означає, що Chrome має повторно дозволити доступ до папки.</p><p>Якщо застаріли самі дані треку, запустіть <strong>Repair controls</strong> і перезавантажте вкладку Yandex Music. Дозвіл папки не виправляє неактивне з'єднання зі сторінкою.</p>`
+        healthBody: "<p>Відкрийте <strong>Інструменти → Швидкі дії → Стан керування</strong> і перегляньте рядок <strong>Файли поточного треку</strong>. <strong>запис · щойно</strong> підтверджує недавню зміну, а <strong>потрібен дозвіл</strong> означає, що Chrome має повторно дозволити доступ до папки.</p><p>Якщо застаріли самі дані треку, запустіть <strong>Відновити керування</strong> і перезавантажте вкладку Yandex Music. Дозвіл папки не виправляє неактивне з'єднання зі сторінкою.</p>",
+        exportLabel: "Файли поточного треку",
+        permissionHint: "потрібен дозвіл",
+        writingHint: "запис · щойно",
+        coverLabel: "Обкладинка",
+        imageAlt: "YM Bridge · OBS / експорт · Файли поточного треку"
       }
     },
     "zh-CN": {
@@ -769,24 +889,31 @@
         eyebrow: "界面指南",
         title: "选择播放器布局",
         intro: "保留完整控制界面，或切换到专注于封面、播放进度和常用操作的视图。",
-        surfacesTitle: "两种控制界面",
-        surfacesBody: `<p><strong>侧边栏</strong>固定在 Chrome 中，可随时查看 Last.fm 状态、队列和工具。<strong>迷你播放器</strong>是一个可调整大小的独立窗口，用于播放控制和显示封面。</p><p>两者都显示 Yandex Music 当前播放的同一首曲目。切换布局只会改变外观；播放、喜欢、定位进度和 scrobbling 仍由扩展程序处理。</p>`,
+        surfacesTitle: "工具栏按钮",
+        surfacesBody: "<p>可以在页面旁使用侧边栏，在独立窗口使用迷你播放器，也可以打开弹出式播放器。在“<strong>工具 → 快捷操作 → 工具栏按钮</strong>”中选择点击扩展图标时打开的界面。请保持音乐标签页打开。</p>",
         playerTitle: "迷你播放器布局",
-        playerBody: `<p>完整播放器提供全部控制；<strong>Progress disc</strong> 以封面为中心；<strong>Ambient</strong> 则提供宽屏视图，并将封面与从中提取的颜色自然融合。</p>`,
+        playerBody: "<p>完整播放器提供全部控制；<strong>进度唱片</strong> 以封面为中心；<strong>氛围</strong> 则提供宽屏视图，并将封面与从中提取的颜色自然融合。</p>",
         playerTabsAria: "迷你播放器布局",
         fullLabel: "完整",
         fullPlayerAlt: "采用浅色和深色主题的 YM Bridge 完整迷你播放器",
         discPlayerAlt: "采用 Progress disc 布局的 YM Bridge 迷你播放器",
         ambientPlayerAlt: "采用 Ambient 布局的 YM Bridge 迷你播放器",
         panelTitle: "侧边栏布局",
-        panelBody: `<p>完整面板显示状态和工具。紧凑视图突出播放控制：<strong>Progress disc</strong> 强调封面，<strong>Control deck</strong> 紧凑直接，<strong>Glass card</strong> 则将控制按钮置于氛围背景之上。</p>`,
+        panelBody: "<p>完整面板显示状态和工具。紧凑视图突出播放控制：<strong>进度唱片</strong> 强调封面，<strong>控制台</strong> 紧凑直接，<strong>玻璃卡片</strong> 则将控制按钮置于氛围背景之上。</p>",
         panelTabsAria: "侧边栏布局",
         fullPanelAlt: "YM Bridge 完整侧边栏",
         discPanelAlt: "采用 Progress disc 布局的 YM Bridge 侧边栏",
         deckPanelAlt: "采用 Control deck 布局的 YM Bridge 侧边栏",
         glassPanelAlt: "采用 Glass card 布局的 YM Bridge 侧边栏",
         switchTitle: "循环切换或固定布局",
-        switchBody: `<p>按右上角的布局按钮，即可从完整视图依次切换所有紧凑样式。切换过程中，播放进度和控制仍保持有效。</p><p>如需固定一种设计，请打开 <strong>Global settings</strong>，在 <strong>Mini player compact view</strong> 或 <strong>Side panel compact view</strong> 中选择相应值。选择 <strong>Cycle all</strong> 可继续循环切换。</p>`
+        switchBody: "<p>按右上角的布局按钮，即可从完整视图依次切换所有紧凑样式。切换过程中，播放进度和控制仍保持有效。</p><p>如需固定一种设计，请打开 <strong>工具 → 设置 → 界面</strong>，在 <strong>迷你播放器紧凑视图</strong> 或 <strong>侧边栏紧凑视图</strong> 中选择相应值。选择 <strong>循环切换全部布局</strong> 可继续循环切换。</p><p>“<strong>应用颜色</strong>”可更改背景，同时保留封面的强调色。在支持的浏览器中，从迷你播放器打开“<strong>画中画播放器</strong>”并保持迷你播放器开启。</p>",
+        discLabel: "进度唱片",
+        ambientLabel: "氛围",
+        glassLabel: "玻璃卡片",
+        deckLabel: "控制台",
+        musicTitle: "音乐菜单",
+        musicBody: "<p>在侧边栏或迷你播放器中点击歌曲上方的音符。点击同步歌词中的一行即可跳到相应位置。滚动后点击“<strong>跟随歌词</strong>”即可恢复跟随。没有时间标记的歌词可手动滚动。</p><p>歌词 · 搜索 · 音乐库 · 播放历史 · 我的电台 · 生成式音乐 · 淡入淡出</p><p>点击歌曲旁边的 ⋯，打开“<strong>声音设置</strong>”。根据浏览器和订阅方案，可选择音质和预设，或调节十段均衡器及前置增益。</p>",
+        lyricsAlt: "YM Bridge · 歌词 · 跟随歌词"
       },
       "guide-shortcuts": {
         metaTitle: "Chrome 中的 Yandex Music 键盘快捷键 | YM Bridge",
@@ -796,13 +923,13 @@
         intro: "Chrome 允许为 YM Bridge 命令指定自定义按键，并选择哪些核心播放控制可在浏览器外使用。",
         demoAria: "YM Bridge 的 Chrome 键盘快捷键示例",
         openTitle: "打开 Chrome 快捷键设置",
-        openBody: `<p>在地址栏输入 <code>chrome://extensions/shortcuts</code>。找到 <strong>Yandex Music to Last.fm Bridge</strong>，点击命令旁的铅笔，然后按下所需组合键。</p><p>该页面和快捷键保存均由 Chrome 管理。YM Bridge 无法在后台替换已被占用的按键。</p>`,
+        openBody: "<p>在地址栏输入 <code>chrome://extensions/shortcuts</code>。找到 <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>，点击命令旁的铅笔，然后按下所需组合键。</p><p>该页面和快捷键保存均由 Chrome 管理。YM Bridge 无法在后台替换已被占用的按键。</p>",
         keymapTitle: "实用的按键布局",
         keymapBody: `<p>数字布局容易记忆：<strong>7</strong> 为上一首，<strong>8</strong> 为播放或暂停，<strong>9</strong> 为下一首，<strong>4</strong> 和 <strong>6</strong> 为后退和前进。使用 <strong>L</strong> 表示喜欢，使用 <strong>X</strong> 表示不喜欢。</p><p>加入 <strong>Ctrl + Shift</strong> 可减少与普通输入和常用浏览器命令的冲突。音量可设置为 <strong>Ctrl + Shift + 向上箭头</strong>和<strong>向下箭头</strong>。</p>`,
         scopeTitle: "全局或仅限 Chrome",
         scopeBody: `<p>如果希望在其他应用处于前台时也能操作，请将 <strong>Play / pause</strong>、<strong>Next track</strong> 和 <strong>Previous track</strong> 设为 <strong>Global</strong>。喜欢、不喜欢、定位进度和音量可保留为 <strong>In Chrome</strong>。</p><p>Yandex Music 标签页仍需保持打开。Global 只改变快捷键可被接收的范围，不会启动音乐网站。</p>`,
         conflictsTitle: "解决快捷键冲突",
-        conflictsBody: `<p>如果 Chrome 拒绝某个组合键或按下后没有反应，可能是其他扩展程序或操作系统已占用该按键。请选择其他按键并在播放时测试。</p><p>如果快捷键已保存但曲目没有响应，请打开 <strong>Tools</strong> 并运行 <strong>Control health</strong>。页面连接过期时，使用 <strong>Repair controls</strong> 或重新加载 Yandex Music 标签页。</p>`
+        conflictsBody: "<p>如果 Chrome 拒绝某个组合键或按下后没有反应，可能是其他扩展程序或操作系统已占用该按键。请选择其他按键并在播放时测试。</p><p>在完整侧边栏中打开“<strong>工具 → 快捷操作 → 控制状态</strong>”。点击“<strong>运行检查</strong>”，然后点击“<strong>修复控制</strong>”。必要时重新加载 Yandex Music 标签页。</p>"
       },
       "guide-obs": {
         metaTitle: "用于 OBS 的 Yandex Music Now Playing | YM Bridge",
@@ -817,15 +944,20 @@
         grantLabel: "授予文件夹访问权限",
         filesAria: "生成的文件",
         changeFolderLabel: "更改文件夹",
-        disableLabel: "停用 Now Playing",
+        disableLabel: "禁用正在播放信息",
         enableTitle: "授予文件夹访问权限",
-        enableBody: `<p>在侧边栏中展开 <strong>Tools</strong>，选择 <strong>Settings</strong>，然后在 Now Playing files 区域点击 <strong>Grant folder access</strong>。选择一个 OBS 可以持续读取的专用文件夹。</p><p>扩展程序不能代替您选择文件夹，因此 Chrome 会直接请求确认。权限仅保留在本地，可通过 <strong>Change folder</strong> 更改，或通过 <strong>Disable Now Playing</strong> 移除。</p>`,
+        enableBody: "<p>打开“<strong>工具 → 设置 → OBS / 导出</strong>”。点击“<strong>选择文件夹</strong>”指定专用文件夹，选好格式并开启“<strong>写入正在播放文件</strong>”。播放一首歌，点击“<strong>立即写入当前曲目</strong>”并检查文件夹中的文件。</p>",
         filesTitle: "YM Bridge 写入的文件",
         filesBody: `<p><strong>now-playing.txt</strong> 为 OBS 文本源保存一行艺术家和曲目名称。<strong>now-playing.json</strong> 为自定义叠加层提供结构化元数据。启用封面导出后，<strong>now-playing-cover.png</strong> 会随当前封面更新。</p><p>曲目变化时，同一位置的文件会被替换，并始终留在您的计算机上。Last.fm 传送和可选的桌面 companion 是独立功能。</p>`,
         obsTitle: "将输出添加到 OBS",
         obsBody: `<ol><li>添加 <strong>Text (GDI+)</strong> 源，启用从文件读取，然后选择 <strong>now-playing.txt</strong>。</li><li>为 <strong>now-playing-cover.png</strong> 添加一个 <strong>Image</strong> 源。</li><li>在场景中设置两个源的样式和位置。无需扩展程序控制 OBS，OBS 也会检测后续文件变化。</li></ol><p>如果叠加层需要分别使用艺术家、标题、专辑或封面，请使用 JSON 文件。</p>`,
         healthTitle: "检查导出状态",
-        healthBody: `<p>打开 <strong>Control health</strong>，查看 <strong>Now Playing files</strong> 一行。<strong>writing - just now</strong> 表示刚刚完成更新；<strong>permission needed</strong> 表示需要在 Chrome 中重新授权文件夹。</p><p>如果曲目数据本身已过期，请运行 <strong>Repair controls</strong> 并重新加载 Yandex Music 标签页。文件夹权限无法修复失效的页面连接。</p>`
+        healthBody: "<p>打开 <strong>工具 → 快捷操作 → 控制状态</strong>，查看 <strong>正在播放文件</strong> 一行。<strong>正在写入 · 刚刚</strong> 表示刚刚完成更新；<strong>需要权限</strong> 表示需要在 Chrome 中重新授权文件夹。</p><p>如果曲目数据本身已过期，请运行 <strong>修复控制</strong> 并重新加载 Yandex Music 标签页。文件夹权限无法修复失效的页面连接。</p>",
+        exportLabel: "正在播放文件",
+        permissionHint: "需要权限",
+        writingHint: "正在写入 · 刚刚",
+        coverLabel: "封面",
+        imageAlt: "YM Bridge · OBS / 导出 · 正在播放文件"
       }
     },
     "zh-TW": {
@@ -835,24 +967,31 @@
         eyebrow: "介面指南",
         title: "選擇播放器版面",
         intro: "保留完整控制介面，或切換至專注於封面、播放進度和常用操作的檢視。",
-        surfacesTitle: "兩種控制介面",
-        surfacesBody: `<p><strong>側邊欄</strong>固定在 Chrome 中，可隨時查看 Last.fm 狀態、佇列和工具。<strong>迷你播放器</strong>是可調整大小的獨立視窗，用於播放控制和顯示封面。</p><p>兩者都顯示 Yandex Music 目前播放的同一首曲目。切換版面只會改變外觀；播放、喜歡、定位進度和 scrobbling 仍由擴充功能處理。</p>`,
+        surfacesTitle: "工具欄按鈕",
+        surfacesBody: "<p>可以在頁面旁使用側邊欄，在獨立視窗使用迷你播放器，或開啟彈出式播放器。在「<strong>工具 → 快速操作 → 工具欄按鈕</strong>」選擇點選擴充功能圖示時開啟的介面。請保持音樂分頁開啟。</p>",
         playerTitle: "迷你播放器版面",
-        playerBody: `<p>完整播放器提供全部控制；<strong>Progress disc</strong> 以封面為中心；<strong>Ambient</strong> 則提供寬螢幕檢視，並將封面與從中擷取的色彩自然融合。</p>`,
+        playerBody: "<p>完整播放器提供全部控制；<strong>進度唱片</strong> 以封面為中心；<strong>氛圍</strong> 則提供寬螢幕檢視，並將封面與從中擷取的色彩自然融合。</p>",
         playerTabsAria: "迷你播放器版面",
         fullLabel: "完整",
         fullPlayerAlt: "採用淺色和深色主題的 YM Bridge 完整迷你播放器",
         discPlayerAlt: "採用 Progress disc 版面的 YM Bridge 迷你播放器",
         ambientPlayerAlt: "採用 Ambient 版面的 YM Bridge 迷你播放器",
         panelTitle: "側邊欄版面",
-        panelBody: `<p>完整面板顯示狀態和工具。精簡檢視突出播放控制：<strong>Progress disc</strong> 強調封面，<strong>Control deck</strong> 緊湊直接，<strong>Glass card</strong> 則將控制按鈕置於氛圍背景之上。</p>`,
+        panelBody: "<p>完整面板顯示狀態和工具。精簡檢視突出播放控制：<strong>進度唱片</strong> 強調封面，<strong>控制臺</strong> 緊湊直接，<strong>玻璃卡片</strong> 則將控制按鈕置於氛圍背景之上。</p>",
         panelTabsAria: "側邊欄版面",
         fullPanelAlt: "YM Bridge 完整側邊欄",
         discPanelAlt: "採用 Progress disc 版面的 YM Bridge 側邊欄",
         deckPanelAlt: "採用 Control deck 版面的 YM Bridge 側邊欄",
         glassPanelAlt: "採用 Glass card 版面的 YM Bridge 側邊欄",
         switchTitle: "循環切換或固定版面",
-        switchBody: `<p>按右上角的版面按鈕，即可從完整檢視依序切換所有精簡樣式。切換過程中，播放進度和控制仍保持有效。</p><p>如需固定一種設計，請開啟 <strong>Global settings</strong>，在 <strong>Mini player compact view</strong> 或 <strong>Side panel compact view</strong> 中選擇相應值。選擇 <strong>Cycle all</strong> 可繼續循環切換。</p>`
+        switchBody: "<p>按右上角的版面按鈕，即可從完整檢視依序切換所有精簡樣式。切換過程中，播放進度和控制仍保持有效。</p><p>如需固定一種設計，請開啟 <strong>工具 → 設定 → 介面</strong>，在 <strong>迷你播放器緊湊視圖</strong> 或 <strong>側邊欄緊湊視圖</strong> 中選擇相應值。選擇 <strong>循環切換全部布局</strong> 可繼續循環切換。</p><p>「<strong>應用程式顏色</strong>」可變更背景並保留封面的強調色。在支援的瀏覽器中，從迷你播放器開啟「<strong>子母畫面播放器</strong>」，並讓迷你播放器保持開啟。</p>",
+        discLabel: "進度唱片",
+        ambientLabel: "氛圍",
+        glassLabel: "玻璃卡片",
+        deckLabel: "控制臺",
+        musicTitle: "音樂選單",
+        musicBody: "<p>在側邊欄或迷你播放器中點選歌曲上方的音符。點選同步歌詞中的一行即可跳至對應位置。捲動後點選「<strong>跟隨歌詞</strong>」即可繼續跟隨。沒有時間標記的歌詞可手動捲動。</p><p>歌詞 · 搜尋 · 音樂庫 · 播放記錄 · 我的電台 · 生成式音樂 · 交叉淡化</p><p>點選歌曲旁的 ⋯，開啟「<strong>音效設定</strong>」。依瀏覽器與訂閱方案，可選擇音質和預設集，或調整十段等化器及前置增益。</p>",
+        lyricsAlt: "YM Bridge · 歌詞 · 跟隨歌詞"
       },
       "guide-shortcuts": {
         metaTitle: "Chrome 中的 Yandex Music 鍵盤快速鍵 | YM Bridge",
@@ -862,13 +1001,13 @@
         intro: "Chrome 可讓您為 YM Bridge 指令指定自訂按鍵，並選擇哪些核心播放控制可在瀏覽器外使用。",
         demoAria: "YM Bridge 的 Chrome 鍵盤快速鍵範例",
         openTitle: "開啟 Chrome 快速鍵設定",
-        openBody: `<p>在網址列輸入 <code>chrome://extensions/shortcuts</code>。找到 <strong>Yandex Music to Last.fm Bridge</strong>，按一下指令旁的鉛筆，再按下所需的組合鍵。</p><p>此頁面和快速鍵儲存均由 Chrome 管理。YM Bridge 無法在背景替換已被占用的按鍵。</p>`,
+        openBody: "<p>在網址列輸入 <code>chrome://extensions/shortcuts</code>。找到 <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>，按一下指令旁的鉛筆，再按下所需的組合鍵。</p><p>此頁面和快速鍵儲存均由 Chrome 管理。YM Bridge 無法在背景替換已被占用的按鍵。</p>",
         keymapTitle: "實用的按鍵配置",
         keymapBody: `<p>數字配置容易記憶：<strong>7</strong> 為上一首，<strong>8</strong> 為播放或暫停，<strong>9</strong> 為下一首，<strong>4</strong> 和 <strong>6</strong> 為後退和前進。使用 <strong>L</strong> 表示喜歡，使用 <strong>X</strong> 表示不喜歡。</p><p>加入 <strong>Ctrl + Shift</strong> 可減少與一般輸入和常用瀏覽器指令的衝突。音量可設定為 <strong>Ctrl + Shift + 向上鍵</strong>和<strong>向下鍵</strong>。</p>`,
         scopeTitle: "全域或僅限 Chrome",
         scopeBody: `<p>若要在其他應用程式位於前景時操作，請將 <strong>Play / pause</strong>、<strong>Next track</strong> 和 <strong>Previous track</strong> 設為 <strong>Global</strong>。喜歡、不喜歡、定位進度和音量可保留為 <strong>In Chrome</strong>。</p><p>Yandex Music 分頁仍需保持開啟。Global 只會改變快速鍵可被接收的範圍，不會啟動音樂網站。</p>`,
         conflictsTitle: "解決快速鍵衝突",
-        conflictsBody: `<p>如果 Chrome 拒絕某個組合鍵或按下後沒有反應，可能是其他擴充功能或作業系統已占用該按鍵。請選擇其他按鍵並在播放時測試。</p><p>如果快速鍵已儲存但曲目沒有回應，請開啟 <strong>Tools</strong> 並執行 <strong>Control health</strong>。頁面連線過期時，使用 <strong>Repair controls</strong> 或重新載入 Yandex Music 分頁。</p>`
+        conflictsBody: "<p>如果 Chrome 拒絕某個組合鍵或按下後沒有反應，可能是其他擴充功能或作業系統已占用該按鍵。請選擇其他按鍵並在播放時測試。</p><p>在完整側邊欄中開啟「<strong>工具 → 快速操作 → 控制狀態</strong>」。點選「<strong>執行檢查</strong>」，再點選「<strong>修復控制</strong>」。必要時請重新載入 Yandex Music 分頁。</p>"
       },
       "guide-obs": {
         metaTitle: "用於 OBS 的 Yandex Music Now Playing | YM Bridge",
@@ -880,18 +1019,23 @@
         permissionLabel: "授權前",
         readyLabel: "已就緒",
         permissionDemo: "擴充功能建立本機檔案前，需要在 Chrome 中明確選擇一個資料夾。",
-        grantLabel: "授予資料夾存取權",
+        grantLabel: "授予資料夾訪問權限",
         filesAria: "產生的檔案",
-        changeFolderLabel: "變更資料夾",
-        disableLabel: "停用 Now Playing",
+        changeFolderLabel: "更改資料夾",
+        disableLabel: "停用正在播放資訊",
         enableTitle: "授予資料夾存取權",
-        enableBody: `<p>在側邊欄中展開 <strong>Tools</strong>，選擇 <strong>Settings</strong>，然後在 Now Playing files 區域按 <strong>Grant folder access</strong>。選擇一個 OBS 可以持續讀取的專用資料夾。</p><p>擴充功能不能代替您選擇資料夾，因此 Chrome 會直接要求確認。權限僅保留在本機，可透過 <strong>Change folder</strong> 變更，或透過 <strong>Disable Now Playing</strong> 移除。</p>`,
+        enableBody: "<p>開啟「<strong>工具 → 設定 → OBS / 匯出</strong>」。點選「<strong>選擇資料夾</strong>」指定專用資料夾，選好格式並啟用「<strong>寫入正在播放檔案</strong>」。播放歌曲，點選「<strong>立即寫入當前曲目</strong>」並檢查資料夾中的檔案。</p>",
         filesTitle: "YM Bridge 寫入的檔案",
         filesBody: `<p><strong>now-playing.txt</strong> 為 OBS 文字來源儲存一行演出者和曲目名稱。<strong>now-playing.json</strong> 為自訂疊加層提供結構化中繼資料。啟用封面匯出後，<strong>now-playing-cover.png</strong> 會隨目前封面更新。</p><p>曲目變更時，同一位置的檔案會被取代，並始終留在您的電腦上。Last.fm 傳送和選用的桌面 companion 是獨立功能。</p>`,
         obsTitle: "將輸出加入 OBS",
         obsBody: `<ol><li>新增 <strong>Text (GDI+)</strong> 來源，啟用從檔案讀取，然後選擇 <strong>now-playing.txt</strong>。</li><li>為 <strong>now-playing-cover.png</strong> 新增一個 <strong>Image</strong> 來源。</li><li>在場景中設定兩個來源的樣式和位置。擴充功能不需控制 OBS，OBS 也會偵測後續檔案變更。</li></ol><p>如果疊加層需要分別使用演出者、標題、專輯或封面，請使用 JSON 檔案。</p>`,
         healthTitle: "檢查匯出狀態",
-        healthBody: `<p>開啟 <strong>Control health</strong>，查看 <strong>Now Playing files</strong> 一列。<strong>writing - just now</strong> 表示剛完成更新；<strong>permission needed</strong> 表示需要在 Chrome 中重新授權資料夾。</p><p>如果曲目資料本身已過期，請執行 <strong>Repair controls</strong> 並重新載入 Yandex Music 分頁。資料夾權限無法修復失效的頁面連線。</p>`
+        healthBody: "<p>開啟 <strong>工具 → 快速操作 → 控制狀態</strong>，查看 <strong>正在播放檔案</strong> 一列。<strong>正在寫入 · 剛剛</strong> 表示剛完成更新；<strong>需要權限</strong> 表示需要在 Chrome 中重新授權資料夾。</p><p>如果曲目資料本身已過期，請執行 <strong>修復控制</strong> 並重新載入 Yandex Music 分頁。資料夾權限無法修復失效的頁面連線。</p>",
+        exportLabel: "正在播放檔案",
+        permissionHint: "需要權限",
+        writingHint: "正在寫入 · 剛剛",
+        coverLabel: "封面",
+        imageAlt: "YM Bridge · OBS / 匯出 · 正在播放檔案"
       }
     }
   };
@@ -934,7 +1078,11 @@
     },
     support: {
       guidesTitle: "Step-by-step guides",
-      guidesBody: "Use the detailed guides for account setup, network fallback and queue diagnostics."
+      guidesBody: "Use the detailed guides for account setup, network fallback and queue diagnostics.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "Open <strong>Tools</strong> and select a service. Chrome requests separate access to each site. Keep the tab open to pause, skip 15 seconds or change speed where supported. Books and videos are never scrobbled.",
+      controlsBody: "In the full side panel, go to <strong>Tools → Quick actions → Control health</strong>. Select <strong>Run checks</strong>, then <strong>Repair controls</strong>. If needed, reload the Yandex Music tab.",
+      filesBody: "Open <strong>Tools → Settings → OBS / export</strong>. Choose a dedicated folder with <strong>Choose folder</strong>, select your file formats and enable <strong>Write Now Playing files</strong>. Start a song, click <strong>Write current track now</strong> and check the files in the folder."
     },
     "guide-install": {
       metaTitle: "Connect Yandex Music to Last.fm in Chrome | YM Bridge",
@@ -946,11 +1094,11 @@
       beforeTitle: "Before you start",
       beforeBody: `<ul><li>Use Chrome and keep Yandex Music open in a tab.</li><li>Install YM Bridge from the Chrome Web Store.</li><li>Have a Last.fm account ready. The Windows companion is not required for scrobbling.</li></ul>`,
       connectTitle: "Connect your Last.fm account",
-      connectBody: `<ol><li>Open the YM Bridge side panel, expand <strong>Tools</strong>, choose <strong>Settings</strong>, then open <strong>Extension settings</strong>.</li><li>In <strong>Last.fm setup</strong>, click <strong>Connect Last.fm</strong>.</li><li>Approve access on Last.fm. The extension stores the returned session key in Chrome extension storage.</li><li>Return to the panel and confirm that Last.fm is shown as <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>In the full side panel, click the Last.fm icon at the top and select <strong>Connect Last.fm</strong>. Approve access on Last.fm, then hover over the icon to check your connection.</p>",
       verifyTitle: "Verify delivery",
-      verifyBody: `<p>Start a track in Yandex Music and open the side panel. The current title, artist and delivery target should appear. With normal network access, the target reads <strong>direct to Last.fm</strong>.</p><p>An empty queue can be normal while the current track is handled live. After an eligible listen is sent, <strong>Last delivery</strong> updates and the track appears in your Last.fm history.</p>`,
+      verifyBody: "<p>Start a track in Yandex Music and open the side panel. The current title, artist and delivery target should appear. With normal network access, the target reads <strong>direct to Last.fm</strong>.</p><p>An empty queue can be normal while the current track is handled live. After an eligible listen is sent, <strong>Sent</strong> updates and the track appears in your Last.fm history.</p>",
       alternativeTitle: "If the normal sign-in is unavailable",
-      alternativeBody: `<p>Try <strong>Connect Last.fm</strong> first. If the direct authentication API cannot be reached, YM Bridge can complete the approved token exchange through its service.</p><p>The alternative username-or-email and password form runs only after you press its sign-in button. The credentials are sent once over HTTPS to obtain a Last.fm session key, the password is cleared from the form, and it is not stored by the extension or intentionally logged by the relay. See the <a href="/privacy-policy" data-locale-link>Privacy Policy</a> for the complete data flow.</p>`
+      alternativeBody: "<p>If the direct request times out, YM Bridge tries to complete sign-in through its service. Signing in does not enable backup delivery.</p><p>The alternative username-or-email and password form runs only after you press its sign-in button. The credentials are sent once over HTTPS to obtain a Last.fm session key, the password is cleared from the form, and it is not stored by the extension or intentionally logged by the relay. See the <a href=\"/privacy-policy\" data-locale-link>Privacy Policy</a> for the complete data flow.</p>"
     },
     "guide-relay": {
       metaTitle: "Last.fm Cloud Relay Fallback for Yandex Music | YM Bridge",
@@ -960,15 +1108,15 @@
       intro: "Cloud relay is an optional fallback for networks that cannot reach the Last.fm API directly. Enabling it does not replace normal direct delivery.",
       imageAlt: "YM Bridge Cloud relay and Last.fm settings",
       directTitle: "Direct delivery stays first",
-      directBody: `<p>The setting <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> means exactly that: YM Bridge still tries the Last.fm API from Chrome first. The relay is contacted for scrobble delivery only after a direct network failure that qualifies for fallback.</p><p>When direct access is healthy, the panel shows <strong>Delivery target: direct to Last.fm</strong> and the relay is not used for those scrobbles.</p>`,
+      directBody: "<p>The setting <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> means exactly that: YM Bridge still tries the Last.fm API from Chrome first. The relay is contacted for scrobble delivery only after a direct network failure that qualifies for fallback.</p><p>When direct access is healthy, the panel shows <strong>Delivery target · direct to Last.fm</strong> and the relay is not used for those scrobbles.</p>",
       enableTitle: "Enable the fallback",
-      enableBody: `<ol><li>Open <strong>Extension settings</strong> and find <strong>Cloud relay</strong>.</li><li>Turn on <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>On first use, read the data-use notice and press <strong>Accept and keep relay fallback</strong>. Until that review is accepted, fallback delivery does not start.</li></ol><p>You can turn the option off at any time to require direct delivery only.</p>`,
+      enableBody: "<ol><li>Open <strong>Tools → Settings → Last.fm</strong> and find <strong>Cloud relay</strong>.</li><li>Turn on <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>On first use, read the data-use notice and press <strong>Accept and keep relay fallback</strong>. Until that review is accepted, fallback delivery does not start.</li></ol><p>You can turn the option off at any time to require direct delivery only.</p>",
       dataTitle: "What the relay receives",
       dataBody: `<p>Only when direct delivery is unavailable, completed track metadata and the Last.fm session key are sent over HTTPS to the developer-operated Cloudflare Worker and forwarded to Last.fm.</p><p>The relay does not intentionally persist listening history, session keys or request bodies. Cloudflare may process the IP address and technical request metadata as the infrastructure provider. The complete disclosure is in the <a href="/privacy-policy" data-locale-link>Privacy Policy</a>.</p>`,
       batchingTitle: "Batching and automatic recovery",
-      batchingBody: `<p>Fallback scrobbles are queued and normally sent as a batch after 10 tracks or 30 minutes. This reduces traffic through the Worker. The panel labels these items as <strong>Relay</strong> and keeps them visible in the scrobble queue.</p><p>YM Bridge periodically checks direct Last.fm availability. New delivery returns to the direct path automatically when access recovers, without requiring you to clear the relay setting.</p>`,
+      batchingBody: "<p>Fallback scrobbles are queued and normally sent as a batch after 10 tracks or 30 minutes. This reduces traffic through the Worker. The panel labels these items as <strong>Relay</strong> and keeps them visible in the scrobble queue.</p><p>YM Bridge periodically checks direct Last.fm availability. New delivery returns to the direct path automatically when access recovers, without requiring you to clear the relay setting.</p>",
       checkTitle: "Check that it is working",
-      checkBody: `<ul><li>Open the side panel and read <strong>Delivery target</strong>.</li><li>Open <strong>View queue</strong> to see Relay, Retry or Failed states.</li><li>If a batch remains after it is due, press <strong>Retry</strong> once and inspect the updated error.</li><li>A connected Last.fm label confirms the saved session. It does not by itself prove that the direct Last.fm API is reachable from the current network.</li></ul>`
+      checkBody: "<ul><li>Open the side panel and read <strong>Delivery target</strong>.</li><li>Open <strong>View queue</strong> to see Relay, Retry or Failed states.</li><li>If a batch remains after it is due, press <strong>Retry sending</strong> once and inspect the updated error.</li><li>A connected Last.fm label confirms the saved session. It does not by itself prove that the direct Last.fm API is reachable from the current network.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Fix Missing Last.fm Scrobbles and Retry the Queue | YM Bridge",
@@ -978,15 +1126,17 @@
       intro: "The queue makes delayed Last.fm delivery visible instead of dropping tracks silently. Its state helps separate a current live listen from an item that really needs attention.",
       imageAlt: "YM Bridge side panel with scrobble status, queue access and tools",
       normalTitle: "When an empty queue is normal",
-      normalBody: `<p>The current track is handled live and does not have to remain in the visible queue. The message <strong>Queue is empty. Current playback is being handled live.</strong> is therefore a healthy state.</p><p>Use the panel's <strong>Last delivery</strong> value and your Last.fm recent tracks to confirm completed delivery. Do not expect the currently playing track to appear as a completed scrobble immediately.</p>`,
+      normalBody: "<p>The current track is handled live and does not have to remain in the visible queue. The message <strong>Queue is empty. Current playback is being handled live.</strong> is therefore a healthy state.</p><p>Use the panel's <strong>Sent</strong> value and your Last.fm recent tracks to confirm completed delivery. Do not expect the currently playing track to appear as a completed scrobble immediately.</p>",
       statesTitle: "Read the queue states",
-      statesBody: `<ul><li><strong>Pending</strong>: the track is waiting until it becomes eligible or until the next delivery pass.</li><li><strong>Relay</strong>: direct Last.fm delivery was unavailable and the item is waiting for the fallback batch.</li><li><strong>Retry</strong>: a previous attempt failed and the extension scheduled another one.</li><li><strong>Failed</strong>: the item needs another manual attempt or can be removed with <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>Pending</strong>: the track is waiting until it becomes eligible or until the next delivery pass.</li><li><strong>Relay</strong>: direct Last.fm delivery was unavailable and the item is waiting for the fallback batch.</li><li><strong>Retry</strong>: a previous attempt failed and the extension scheduled another one.</li><li><strong>Failed</strong>: the item needs another manual attempt or can be removed with <strong>Clear failed</strong>.</li></ul>",
       retryTitle: "Retry safely",
-      retryBody: `<ol><li>Open <strong>View queue</strong>.</li><li>Press <strong>Retry</strong> once. The extension immediately runs the eligible delivery work and updates each item's status.</li><li>Wait for the result before pressing it again. If the network path is still unavailable, repeated clicks cannot repair it.</li><li>Use <strong>Clear failed</strong> only when you want to discard failed items. It does not reconnect Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Open <strong>View queue</strong>.</li><li>Press <strong>Retry sending</strong> once. The extension immediately runs the eligible delivery work and updates each item's status.</li><li>Wait for the result before pressing it again. If the network path is still unavailable, repeated clicks cannot repair it.</li><li>Use <strong>Clear failed</strong> only when you want to discard failed items. It does not reconnect Last.fm.</li></ol><p>These entries belong to another Last.fm account. Sign in to the original account.</p>",
       diagnoseTitle: "Diagnose the delivery path",
-      diagnoseBody: `<p>Check the three status areas at the top of the panel: <strong>Last.fm</strong>, <strong>Yandex Music</strong> and <strong>Scrobble queue</strong>. Then read <strong>Delivery target</strong> below the current track.</p><ul><li><strong>direct to Last.fm</strong> means the browser API path is active.</li><li><strong>Cloud relay</strong> means fallback delivery is active or batching.</li><li><strong>connected</strong> confirms that a Last.fm session is saved. Direct profile or statistics requests can still be blocked by the current network.</li></ul>`,
+      diagnoseBody: "<p>Check the three status areas at the top of the panel: <strong>Last.fm</strong>, <strong>Yandex Music</strong> and <strong>Scrobbling</strong>. Then read <strong>Delivery target</strong> below the current track.</p><ul><li><strong>direct to Last.fm</strong> means the browser API path is active.</li><li><strong>Cloud relay</strong> means fallback delivery is active or batching.</li><li><strong>connected</strong> confirms that a Last.fm session is saved. Direct profile or statistics requests can still be blocked by the current network.</li></ul>",
       controlsTitle: "Repair stale track data or controls",
-      controlsBody: `<p>If the title, artwork or playback state no longer follows Yandex Music, the delivery problem starts before Last.fm. Open <strong>Tools</strong>, choose <strong>Settings</strong>, run <strong>Control health</strong>, then use <strong>Repair controls</strong>. Reload the Yandex Music tab if the check still reports stale hooks.</p><p>When asking for help, use <strong>Copy diagnostics</strong> and remove anything you do not want to share. Never publish a Last.fm password or session key.</p>`
+      controlsBody: "<p>In the full side panel, go to <strong>Tools → Quick actions → Control health</strong>. Select <strong>Run checks</strong>, then <strong>Repair controls</strong>. If needed, reload the Yandex Music tab.</p><p>When asking for help, use <strong>Copy diagnostics</strong> and remove anything you do not want to share. Never publish a Last.fm password or session key.</p>",
+      playbackTitle: "Playback queue",
+      playbackBody: "<p>Use <strong>Show playback queue</strong> next to the music menu to play or rate a song. Use ⋯ to play it next or add it to a playlist. Ads, FM radio and generative streams have no playback queue.</p><p>For Last.fm, click the scrobbling status icon at the top of the side panel. Hover over the icons for details. The delivery queue holds listens awaiting submission, separately from the upcoming songs.</p>"
     },
     "guide-layouts": {
       metaTitle: "Mini Player and Side Panel Layouts | YM Bridge",
@@ -994,10 +1144,10 @@
       eyebrow: "Interface guide",
       title: "Choose your player layout",
       intro: "Keep the complete control surface or switch to a focused view built around the artwork, progress and the controls you use most.",
-      surfacesTitle: "Two control surfaces",
-      surfacesBody: `<p>The <strong>side panel</strong> stays attached to Chrome and keeps Last.fm state, the queue and tools nearby. The <strong>mini player</strong> is a separate resizable window for playback controls and artwork.</p><p>Both read the same live Yandex Music track. Switching a layout changes presentation only; playback, likes, seeking and scrobbling continue through the extension.</p>`,
+      surfacesTitle: "Toolbar button",
+      surfacesBody: "<p>Use <strong>Side panel</strong> beside the current page, <strong>Mini player</strong> in a separate window or <strong>Popup player</strong> for quick access. Choose what opens when you click the extension under <strong>Tools → Quick actions → Toolbar button</strong>. Keep the music tab open.</p>",
       playerTitle: "Mini player layouts",
-      playerBody: `<p>Use the full player for every control, <strong>Progress disc</strong> for artwork-led listening, or <strong>Ambient</strong> for a wide window that blends the cover into its sampled color.</p>`,
+      playerBody: "<p>Use the full player for every control, <strong>Progress disc</strong> for artwork-led listening, or <strong>Ambient</strong> for a wide window that blends the cover into its sampled color.</p>",
       playerTabsAria: "Mini player layouts",
       fullLabel: "Full",
       discLabel: "Progress disc",
@@ -1006,7 +1156,7 @@
       discPlayerAlt: "YM Bridge mini player progress disc layout",
       ambientPlayerAlt: "YM Bridge mini player ambient layout",
       panelTitle: "Side panel layouts",
-      panelBody: `<p>The complete panel exposes status and tools. Compact views keep playback close: <strong>Progress disc</strong> emphasizes the cover, <strong>Control deck</strong> is dense and direct, and <strong>Glass card</strong> floats the controls over an ambient backdrop.</p>`,
+      panelBody: "<p>The complete panel exposes status and tools. Compact views keep playback close: <strong>Progress disc</strong> emphasizes the cover, <strong>Control deck</strong> is dense and direct, and <strong>Glass card</strong> floats the controls over an ambient backdrop.</p>",
       panelTabsAria: "Side panel layouts",
       deckLabel: "Control deck",
       glassLabel: "Glass card",
@@ -1015,7 +1165,10 @@
       deckPanelAlt: "YM Bridge side panel control deck layout",
       glassPanelAlt: "YM Bridge side panel glass card layout",
       switchTitle: "Cycle or pin a layout",
-      switchBody: `<p>Press the layout button in the upper-right corner to move through the full view and every compact skin. Progress and controls remain live while the interface changes.</p><p>To keep one design, open <strong>Global settings</strong> and select a fixed value under <strong>Mini player compact view</strong> or <strong>Side panel compact view</strong>. Choose <strong>Cycle all</strong> to keep the round-robin behavior.</p>`
+      switchBody: "<p>Press the layout button in the upper-right corner to move through the full view and every compact skin. Progress and controls remain live while the interface changes.</p><p>To keep one design, open <strong>Tools → Settings → Interface</strong> and select a fixed value under <strong>Mini player compact view</strong> or <strong>Side panel compact view</strong>. Choose <strong>Cycle all</strong> to keep the round-robin behavior.</p><p>Use <strong>App color</strong> to change the app background while keeping the cover accents. In supported browsers, open <strong>Picture-in-picture player</strong> from the mini player and keep the mini player open.</p>",
+      musicTitle: "Music menu",
+      musicBody: "<p>In the side panel or mini player, click the musical note above the track. Select a timed line to jump to it. After scrolling, choose <strong>Follow lyrics</strong> to resume following the lyrics. Scroll untimed lyrics manually.</p><p>Lyrics · Search · Library · Listening history · My Wave · Neuromusic · Crossfade</p><p>Click ⋯ next to the track, then choose <strong>Sound settings</strong> for audio quality, presets, ten equalizer bands and preamp. Options depend on your browser and subscription.</p>",
+      lyricsAlt: "YM Bridge · Lyrics · Follow lyrics"
     },
     "guide-shortcuts": {
       metaTitle: "Yandex Music Keyboard Shortcuts in Chrome | YM Bridge",
@@ -1025,13 +1178,13 @@
       intro: "Chrome lets you assign your own keys to YM Bridge commands and decide whether the essential transport controls should work outside the browser.",
       demoAria: "Example Chrome keyboard shortcut assignments for YM Bridge",
       openTitle: "Open Chrome shortcuts",
-      openBody: `<p>Enter <code>chrome://extensions/shortcuts</code> in the address bar. Find <strong>Yandex Music to Last.fm Bridge</strong>, press the pencil beside a command, then type the combination you want.</p><p>Chrome owns this screen and stores the assignments. YM Bridge cannot silently replace a key you already use.</p>`,
+      openBody: "<p>Enter <code>chrome://extensions/shortcuts</code> in the address bar. Find <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, press the pencil beside a command, then type the combination you want.</p><p>Chrome owns this screen and stores the assignments. YM Bridge cannot silently replace a key you already use.</p>",
       keymapTitle: "A practical key map",
       keymapBody: `<p>A numeric layout keeps transport commands easy to remember: <strong>7</strong> previous, <strong>8</strong> play or pause, <strong>9</strong> next, <strong>4</strong> seek backward and <strong>6</strong> seek forward. Use <strong>L</strong> for like and <strong>X</strong> for dislike.</p><p>Adding <strong>Ctrl + Shift</strong> reduces collisions with normal typing and common browser shortcuts. Volume can use <strong>Ctrl + Shift + Up</strong> and <strong>Ctrl + Shift + Down</strong>.</p>`,
       scopeTitle: "Global or in Chrome",
       scopeBody: `<p>Set <strong>play or pause</strong>, <strong>next</strong> and <strong>previous</strong> to <strong>Global</strong> when you want them to work while another application is active. Keep like, dislike, seeking and volume <strong>In Chrome</strong> unless you specifically need system-wide access.</p><p>The Yandex Music tab still needs to be open. A global shortcut changes where the key is accepted; it does not launch the music site by itself.</p>`,
       conflictsTitle: "Resolve conflicts",
-      conflictsBody: `<p>If Chrome refuses a combination or it does nothing, another extension or the operating system may already own it. Choose a different key, then test it once with Yandex Music playing.</p><p>Open <strong>Tools</strong> and run <strong>Control health</strong> if the shortcut is accepted but the track does not react. Use <strong>Repair controls</strong> or reload the Yandex Music tab when the page hook is stale.</p>`
+      conflictsBody: "<p>If Chrome refuses a combination or it does nothing, another extension or the operating system may already own it. Choose a different key, then test it once with Yandex Music playing.</p><p>In the full side panel, go to <strong>Tools → Quick actions → Control health</strong>. Select <strong>Run checks</strong>, then <strong>Repair controls</strong>. If needed, reload the Yandex Music tab.</p>"
     },
     "guide-obs": {
       metaTitle: "Yandex Music Now Playing Overlay for OBS | YM Bridge",
@@ -1048,13 +1201,18 @@
       changeFolderLabel: "Change folder",
       disableLabel: "Disable Now Playing",
       enableTitle: "Grant folder access",
-      enableBody: `<p>Open the side panel, expand <strong>Tools</strong>, choose <strong>Settings</strong>, then press <strong>Grant folder access</strong> in the Now Playing files section. Select a dedicated folder that OBS can continue to read.</p><p>Chrome asks you directly because the extension cannot choose a folder on your behalf. The permission remains local and can be removed with <strong>Change folder</strong> or <strong>Disable Now Playing</strong>.</p>`,
+      enableBody: "<p>Open <strong>Tools → Settings → OBS / export</strong>. Choose a dedicated folder with <strong>Choose folder</strong>, select your file formats and enable <strong>Write Now Playing files</strong>. Start a song, click <strong>Write current track now</strong> and check the files in the folder.</p>",
       filesTitle: "Files YM Bridge writes",
       filesBody: `<p><strong>now-playing.txt</strong> contains a simple artist and track line for an OBS text source. <strong>now-playing.json</strong> contains structured metadata for custom browser overlays. <strong>now-playing-cover.png</strong> follows the current cover when cover export is enabled.</p><p>The files are replaced in place when playback changes. They stay on your computer; Last.fm delivery and the optional desktop companion are separate features.</p>`,
       obsTitle: "Add the output to OBS",
       obsBody: `<ol><li>Add a <strong>Text (GDI+)</strong> source and enable reading from a file, then select <strong>now-playing.txt</strong>.</li><li>Add an <strong>Image</strong> source for <strong>now-playing-cover.png</strong>.</li><li>Style and position both sources in your scene. OBS notices later file updates without requiring the extension to control OBS.</li></ol><p>Use the JSON file when your overlay software needs separate artist, title, album or artwork values.</p>`,
       healthTitle: "Check export health",
-      healthBody: `<p>Open <strong>Control health</strong> and read the <strong>Now Playing files</strong> row. <strong>writing - just now</strong> confirms a recent update; <strong>permission needed</strong> means Chrome needs the folder to be granted again.</p><p>If track data itself is stale, run <strong>Repair controls</strong> and reload the Yandex Music tab. Folder access cannot repair an inactive page hook.</p>`
+      healthBody: "<p>Open <strong>Tools → Quick actions → Control health</strong> and read the <strong>Now Playing files</strong> row. <strong>writing · just now</strong> confirms a recent update; <strong>permission needed</strong> means Chrome needs the folder to be granted again.</p><p>If track data itself is stale, run <strong>Repair controls</strong> and reload the Yandex Music tab. Folder access cannot repair an inactive page hook.</p>",
+      exportLabel: "Now Playing files",
+      permissionHint: "permission needed",
+      writingHint: "writing · just now",
+      coverLabel: "Cover",
+      imageAlt: "YM Bridge · OBS / export · Now Playing files"
     }
   },
   ru: {
@@ -1083,7 +1241,11 @@
     },
     support: {
       guidesTitle: "Пошаговые руководства",
-      guidesBody: "Подробные инструкции помогут подключить аккаунт, настроить сетевой резерв и проверить очередь."
+      guidesBody: "Подробные инструкции помогут подключить аккаунт, настроить сетевой резерв и проверить очередь.",
+      sourcesTitle: "Яндекс Книги · Кинопоиск",
+      sourcesBody: "Откройте «<strong>Инструменты</strong>» и выберите сервис. Chrome запрашивает доступ к каждому сайту отдельно. Оставьте вкладку открытой. Если сервис поддерживает эти команды, можно включить паузу, перемотать на 15 секунд и изменить скорость. Книги и видео не отправляются в Last.fm.",
+      controlsBody: "В полной боковой панели откройте «<strong>Инструменты → Быстрые действия → Проверка управления</strong>». Нажмите «<strong>Проверить</strong>», затем «<strong>Восстановить управление</strong>». Если это не помогло, обновите вкладку Яндекс Музыки.",
+      filesBody: "Откройте «<strong>Инструменты → Настройки → OBS / экспорт</strong>». Нажмите «<strong>Выбрать папку</strong>», укажите отдельную папку, выберите форматы и включите «<strong>Записывать файлы текущего трека</strong>». Запустите песню, нажмите «<strong>Записать текущий трек сейчас</strong>» и проверьте файлы в папке."
     },
     "guide-install": {
       metaTitle: "Как подключить Яндекс Музыку к Last.fm | YM Bridge",
@@ -1095,11 +1257,11 @@
       beforeTitle: "Перед началом",
       beforeBody: `<ul><li>Используйте Chrome и держите Яндекс Музыку открытой во вкладке.</li><li>Установите YM Bridge из Chrome Web Store.</li><li>Подготовьте аккаунт Last.fm. Windows companion для скробблинга не нужен.</li></ul>`,
       connectTitle: "Подключите аккаунт Last.fm",
-      connectBody: `<ol><li>Откройте боковую панель YM Bridge, разверните <strong>Tools</strong>, выберите <strong>Settings</strong>, затем откройте <strong>Extension settings</strong>.</li><li>В разделе <strong>Last.fm setup</strong> нажмите <strong>Connect Last.fm</strong>.</li><li>Разрешите доступ на Last.fm. Полученный ключ сессии сохранится в хранилище расширения Chrome.</li><li>Вернитесь в панель и убедитесь, что Last.fm отмечен как <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>В полной боковой панели нажмите значок Last.fm вверху и выберите «<strong>Подключить Last.fm</strong>». Разрешите доступ на Last.fm. Вернитесь в панель и наведите курсор на значок, чтобы проверить подключение.</p>",
       verifyTitle: "Проверьте доставку",
-      verifyBody: `<p>Запустите трек в Яндекс Музыке и откройте боковую панель. Должны появиться название, исполнитель и путь доставки. При обычном доступе к сети указано <strong>direct to Last.fm</strong>.</p><p>Пустая очередь может быть нормой, пока текущий трек обрабатывается в реальном времени. После отправки подходящего прослушивания обновится <strong>Last delivery</strong>, а трек появится в истории Last.fm.</p>`,
+      verifyBody: "<p>Запустите трек в Яндекс Музыке и откройте боковую панель. Должны появиться название, исполнитель и путь доставки. При обычном доступе к сети указано <strong>напрямую в Last.fm</strong>.</p><p>Пустая очередь может быть нормой, пока текущий трек обрабатывается в реальном времени. После отправки подходящего прослушивания обновится <strong>Отправлено</strong>, а трек появится в истории Last.fm.</p>",
       alternativeTitle: "Если обычный вход недоступен",
-      alternativeBody: `<p>Сначала попробуйте <strong>Connect Last.fm</strong>. Если прямой API авторизации недоступен, YM Bridge может завершить обмен подтверждённого токена через свой сервис.</p><p>Альтернативная форма с именем или электронной почтой и паролем срабатывает только после нажатия кнопки входа. Данные однократно отправляются по HTTPS для получения ключа сессии Last.fm, пароль очищается из формы, не сохраняется расширением и намеренно не журналируется relay. Полная схема описана в <a href="/privacy-policy" data-locale-link>Политике конфиденциальности</a>.</p>`
+      alternativeBody: "<p>Если время ожидания истекло, YM Bridge попробует завершить вход через свой сервис. Это не включает резервную отправку скробблов.</p><p>Если прямое подключение недоступно, появится форма входа по имени или почте и паролю. Только после нажатия кнопки входа расширение передаст данные сервису YM Bridge по HTTPS для получения ключа сессии Last.fm. Пароль сразу очищается из формы и не сохраняется. Подробнее в <a href=\"/privacy-policy\" data-locale-link>политике конфиденциальности</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay для Last.fm и Яндекс Музыки | YM Bridge",
@@ -1109,15 +1271,15 @@
       intro: "Cloud relay служит необязательным резервом для сетей, из которых API Last.fm недоступен напрямую. Его включение не заменяет обычную прямую доставку.",
       imageAlt: "Настройки Cloud relay и Last.fm в YM Bridge",
       directTitle: "Прямая доставка остаётся первой",
-      directBody: `<p>Настройка <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> означает именно резерв: YM Bridge сначала обращается к API Last.fm напрямую из Chrome. Relay используется для скробблов только после сетевой ошибки, подходящей для резервной доставки.</p><p>Когда прямой доступ исправен, панель показывает <strong>Delivery target: direct to Last.fm</strong>, а relay для этих скробблов не используется.</p>`,
+      directBody: "<p>Настройка <strong>Использовать облачный ретранслятор, если прямая отправка скробблов недоступна</strong> означает именно резерв: YM Bridge сначала обращается к API Last.fm напрямую из Chrome. Relay используется для скробблов только после сетевой ошибки, подходящей для резервной доставки.</p><p>Когда прямой доступ исправен, панель показывает <strong>Отправка · напрямую в Last.fm</strong>, а relay для этих скробблов не используется.</p>",
       enableTitle: "Включите резервный путь",
-      enableBody: `<ol><li>Откройте <strong>Extension settings</strong> и найдите раздел <strong>Cloud relay</strong>.</li><li>Включите <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>При первом использовании прочитайте уведомление об обработке данных и нажмите <strong>Accept and keep relay fallback</strong>. До подтверждения резервная доставка не запускается.</li></ol><p>Настройку можно отключить в любой момент, чтобы оставить только прямую доставку.</p>`,
+      enableBody: "<ol><li>Откройте <strong>Инструменты → Настройки → Last.fm</strong> и найдите раздел <strong>Облачный ретранслятор</strong>.</li><li>Включите <strong>Использовать облачный ретранслятор, если прямая отправка скробблов недоступна</strong>.</li><li>При первом использовании прочитайте уведомление об обработке данных и нажмите <strong>Принять и оставить резервную отправку</strong>. До подтверждения резервная доставка не запускается.</li></ol><p>Настройку можно отключить в любой момент, чтобы оставить только прямую доставку.</p>",
       dataTitle: "Какие данные получает relay",
       dataBody: `<p>Только при недоступности прямой доставки метаданные завершённых треков и ключ сессии Last.fm отправляются по HTTPS в управляемый разработчиком Cloudflare Worker и пересылаются в Last.fm.</p><p>Relay намеренно не сохраняет историю прослушивания, ключи сессий или тела запросов. Cloudflare как поставщик инфраструктуры может обрабатывать IP-адрес и технические метаданные запроса. Полное описание приведено в <a href="/privacy-policy" data-locale-link>Политике конфиденциальности</a>.</p>`,
       batchingTitle: "Пакеты и автоматическое восстановление",
-      batchingBody: `<p>Резервные скробблы попадают в очередь и обычно отправляются пакетом после 10 треков или 30 минут. Так уменьшается трафик через Worker. Панель помечает такие элементы как <strong>Relay</strong> и показывает их в очереди.</p><p>YM Bridge периодически проверяет прямой доступ к Last.fm. После восстановления новые отправки автоматически возвращаются на прямой путь, отключать настройку relay не требуется.</p>`,
+      batchingBody: "<p>Резервные скробблы попадают в очередь и обычно отправляются пакетом после 10 треков или 30 минут. Так уменьшается трафик через Worker. Панель помечает такие элементы как <strong>Ретранслятор</strong> и показывает их в очереди.</p><p>YM Bridge периодически проверяет прямой доступ к Last.fm. После восстановления новые отправки автоматически возвращаются на прямой путь, отключать настройку relay не требуется.</p>",
       checkTitle: "Проверьте работу",
-      checkBody: `<ul><li>Откройте боковую панель и посмотрите <strong>Delivery target</strong>.</li><li>Откройте <strong>View queue</strong>, чтобы увидеть состояния Relay, Retry или Failed.</li><li>Если срок отправки пакета прошёл, нажмите <strong>Retry</strong> один раз и проверьте обновлённую ошибку.</li><li>Метка Last.fm <strong>connected</strong> подтверждает сохранённую сессию, но сама по себе не доказывает доступность прямого API Last.fm из текущей сети.</li></ul>`
+      checkBody: "<ul><li>Откройте боковую панель и посмотрите <strong>Отправка</strong>.</li><li>Нажмите «<strong>Открыть очередь</strong>», чтобы увидеть состояния Ретранслятор, Повторить или Ошибка.</li><li>Если срок отправки пакета прошёл, нажмите <strong>Повторить отправку</strong> один раз и проверьте обновлённую ошибку.</li><li>Метка Last.fm <strong>подключён</strong> подтверждает сохранённую сессию, но сама по себе не доказывает доступность прямого API Last.fm из текущей сети.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Очередь скробблов Last.fm: Retry и ошибки | YM Bridge",
@@ -1127,15 +1289,17 @@
       intro: "Очередь делает задержанную доставку в Last.fm видимой, а не теряет треки молча. По её состоянию можно отличить текущее прослушивание от элемента, которому действительно нужна помощь.",
       imageAlt: "Боковая панель YM Bridge со статусом скробблинга, очередью и инструментами",
       normalTitle: "Когда пустая очередь означает нормальную работу",
-      normalBody: `<p>Текущий трек обрабатывается в реальном времени и не обязан оставаться в видимой очереди. Поэтому сообщение <strong>Queue is empty. Current playback is being handled live.</strong> означает исправное состояние.</p><p>Для проверки завершённой доставки смотрите <strong>Last delivery</strong> в панели и последние треки Last.fm. Текущий трек не должен сразу отображаться как завершённый скроббл.</p>`,
+      normalBody: "<p>Текущий трек обрабатывается в реальном времени и не обязан оставаться в видимой очереди. Поэтому сообщение <strong>Очередь пуста. Текущее воспроизведение обрабатывается в реальном времени.</strong> означает исправное состояние.</p><p>Для проверки завершённой доставки смотрите <strong>Отправлено</strong> в панели и последние треки Last.fm. Текущий трек не должен сразу отображаться как завершённый скроббл.</p>",
       statesTitle: "Состояния очереди",
-      statesBody: `<ul><li><strong>Pending</strong>: трек ждёт момента, когда станет подходящим, или следующего цикла доставки.</li><li><strong>Relay</strong>: прямая доставка в Last.fm недоступна, элемент ждёт резервного пакета.</li><li><strong>Retry</strong>: предыдущая попытка не удалась, расширение назначило следующую.</li><li><strong>Failed</strong>: нужна ещё одна ручная попытка; элемент также можно удалить через <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>Ожидает</strong>: трек ждёт момента, когда станет подходящим, или следующего цикла доставки.</li><li><strong>Ретранслятор</strong>: прямая доставка в Last.fm недоступна, элемент ждёт резервного пакета.</li><li><strong>Повторить</strong>: предыдущая попытка не удалась, расширение назначило следующую.</li><li><strong>Ошибка</strong>: нужна ещё одна ручная попытка; элемент также можно удалить через <strong>Удалить неотправленные</strong>.</li></ul>",
       retryTitle: "Безопасная повторная отправка",
-      retryBody: `<ol><li>Откройте <strong>View queue</strong>.</li><li>Один раз нажмите <strong>Retry</strong>. Расширение сразу запустит подходящие операции доставки и обновит состояние каждого элемента.</li><li>Дождитесь результата перед повторным нажатием. Если сетевой путь всё ещё недоступен, частые клики его не восстановят.</li><li>Используйте <strong>Clear failed</strong> только для удаления неудачных элементов. Эта кнопка не переподключает Last.fm.</li></ol>`,
+      retryBody: "<ol><li>В разделе «Скробблинг» нажмите «<strong>Открыть очередь</strong>».</li><li>Устраните причину ошибки. Если трек записан для другого аккаунта Last.fm, войдите в этот аккаунт. Запись без подтверждённого владельца останется в очереди.</li><li>Нажмите «<strong>Повторить отправку</strong>» один раз. Отправятся только готовые записи. Дождитесь результата.</li><li>Выбирайте «<strong>Удалить неотправленные</strong>», только если хотите удалить записи с ошибками.</li></ol>",
       diagnoseTitle: "Проверьте путь доставки",
-      diagnoseBody: `<p>Посмотрите три области вверху панели: <strong>Last.fm</strong>, <strong>Yandex Music</strong> и <strong>Scrobble queue</strong>. Затем проверьте <strong>Delivery target</strong> под текущим треком.</p><ul><li><strong>direct to Last.fm</strong> означает активный прямой путь из браузера.</li><li><strong>Cloud relay</strong> означает активную резервную доставку или накопление пакета.</li><li><strong>connected</strong> подтверждает сохранённую сессию Last.fm. При этом прямые запросы профиля или статистики всё ещё могут блокироваться текущей сетью.</li></ul>`,
+      diagnoseBody: "<p>Посмотрите три области вверху панели: <strong>Last.fm</strong>, <strong>Яндекс Музыка</strong> и <strong>Скробблинг</strong>. Затем проверьте <strong>Отправка</strong> под текущим треком.</p><ul><li><strong>напрямую в Last.fm</strong> означает активный прямой путь из браузера.</li><li><strong>Облачный ретранслятор</strong> означает активную резервную доставку или накопление пакета.</li><li><strong>подключён</strong> подтверждает сохранённую сессию Last.fm. При этом прямые запросы профиля или статистики всё ещё могут блокироваться текущей сетью.</li></ul>",
       controlsTitle: "Восстановите данные трека или управление",
-      controlsBody: `<p>Если название, обложка или состояние воспроизведения перестали следовать за Яндекс Музыкой, проблема возникает ещё до Last.fm. Откройте <strong>Tools</strong>, выберите <strong>Settings</strong>, запустите <strong>Control health</strong>, затем используйте <strong>Repair controls</strong>. Если проверка по-прежнему видит устаревшее подключение, перезагрузите вкладку Яндекс Музыки.</p><p>Для обращения за помощью используйте <strong>Copy diagnostics</strong> и удалите всё, чем не хотите делиться. Никогда не публикуйте пароль или ключ сессии Last.fm.</p>`
+      controlsBody: "<p>В полной боковой панели откройте «<strong>Инструменты → Быстрые действия → Проверка управления</strong>». Нажмите «<strong>Проверить</strong>», затем «<strong>Восстановить управление</strong>». Если это не помогло, обновите вкладку Яндекс Музыки.</p><p>Для обращения за помощью используйте <strong>Копировать диагностику</strong> и удалите всё, чем не хотите делиться. Никогда не публикуйте пароль или ключ сессии Last.fm.</p>",
+      playbackTitle: "Очередь воспроизведения",
+      playbackBody: "<p>Нажмите «<strong>Показать очередь воспроизведения</strong>», чтобы запустить трек или поставить отметку прямо в списке. Нажмите ⋯, чтобы поставить трек следующим или добавить в плейлист. Во время рекламы, FM-радио и генеративных потоков очередь недоступна.</p><p>Нажмите значок скробблинга вверху боковой панели, чтобы увидеть записи для отправки в Last.fm. При наведении на значки появляются подсказки. У Яндекс Музыки отдельная очередь для следующих треков.</p>"
     },
     "guide-layouts": {
       metaTitle: "Режимы мини-плеера и боковой панели | YM Bridge",
@@ -1143,28 +1307,31 @@
       eyebrow: "Интерфейс",
       title: "Выберите свой режим плеера",
       intro: "Оставьте полный набор управления или переключитесь на компактный вид, построенный вокруг обложки, прогресса и самых нужных кнопок.",
-      surfacesTitle: "Два интерфейса управления",
-      surfacesBody: `<p><strong>Боковая панель</strong> закреплена в Chrome и держит рядом состояние Last.fm, очередь и инструменты. <strong>Мини-плеер</strong> открывается отдельным окном, размер которого можно менять.</p><p>Оба интерфейса получают один и тот же текущий трек Яндекс Музыки. Смена режима влияет только на оформление: воспроизведение, лайки, перемотка и скробблинг продолжают работать через расширение.</p>`,
+      surfacesTitle: "Кнопка на панели браузера",
+      surfacesBody: "<p>Боковая панель остаётся рядом со страницей, мини-плеер открывается в отдельном окне, всплывающий плеер — по нажатию значка расширения. Выберите действие в разделе «<strong>Инструменты → Быстрые действия → Кнопка на панели браузера</strong>». Оставьте вкладку с музыкой открытой.</p>",
       playerTitle: "Режимы мини-плеера",
-      playerBody: `<p>Используйте полный плеер для доступа ко всем кнопкам, <strong>Progress disc</strong> для акцента на обложке или <strong>Ambient</strong> для широкого окна с плавным переходом обложки в рассчитанный по ней цвет.</p>`,
+      playerBody: "<p>Используйте полный плеер для доступа ко всем кнопкам, <strong>Диск прогресса</strong> для акцента на обложке или <strong>Атмосфера</strong> для широкого окна с плавным переходом обложки в рассчитанный по ней цвет.</p>",
       playerTabsAria: "Режимы мини-плеера",
       fullLabel: "Полный",
-      discLabel: "Progress disc",
-      ambientLabel: "Ambient",
+      discLabel: "Диск прогресса",
+      ambientLabel: "Атмосфера",
       fullPlayerAlt: "Полный мини-плеер YM Bridge в светлой и тёмной темах",
       discPlayerAlt: "Мини-плеер YM Bridge в режиме Progress disc",
       ambientPlayerAlt: "Мини-плеер YM Bridge в режиме Ambient",
       panelTitle: "Режимы боковой панели",
-      panelBody: `<p>Полная панель показывает статусы и инструменты. В компактных режимах управление остаётся рядом: <strong>Progress disc</strong> выделяет обложку, <strong>Control deck</strong> собирает всё плотнее, а <strong>Glass card</strong> размещает кнопки на стеклянной панели поверх фоновой обложки.</p>`,
+      panelBody: "<p>Полная панель показывает статусы и инструменты. В компактных режимах управление остаётся рядом: <strong>Диск прогресса</strong> выделяет обложку, <strong>Пульт управления</strong> собирает всё плотнее, а <strong>Стеклянная карточка</strong> размещает кнопки на стеклянной панели поверх фоновой обложки.</p>",
       panelTabsAria: "Режимы боковой панели",
-      deckLabel: "Control deck",
-      glassLabel: "Glass card",
+      deckLabel: "Пульт управления",
+      glassLabel: "Стеклянная карточка",
       fullPanelAlt: "Полная боковая панель YM Bridge",
       discPanelAlt: "Боковая панель YM Bridge в режиме Progress disc",
       deckPanelAlt: "Боковая панель YM Bridge в режиме Control deck",
       glassPanelAlt: "Боковая панель YM Bridge в режиме Glass card",
       switchTitle: "Переключайте или закрепите режим",
-      switchBody: `<p>Нажимайте кнопку режима в правом верхнем углу, чтобы по кругу переходить от полного интерфейса ко всем компактным скинам. Прогресс и управление продолжают работать во время перехода.</p><p>Чтобы оставить один дизайн, откройте <strong>Global settings</strong> и выберите значение в <strong>Mini player compact view</strong> или <strong>Side panel compact view</strong>. Значение <strong>Cycle all</strong> сохраняет последовательное переключение.</p>`
+      switchBody: "<p>Нажимайте кнопку режима в правом верхнем углу, чтобы по кругу переходить от полного интерфейса ко всем компактным скинам. Прогресс и управление продолжают работать во время перехода.</p><p>Чтобы оставить один дизайн, откройте <strong>Инструменты → Настройки → Интерфейс</strong> и выберите значение в <strong>Компактный вид мини-плеера</strong> или <strong>Компактный вид боковой панели</strong>. Значение <strong>Переключать все</strong> сохраняет последовательное переключение.</p><p>Параметр «<strong>Цвет приложения</strong>» меняет фон, сохраняя цветовые акценты обложки. В поддерживаемых браузерах нажмите <strong>Плеер «картинка в картинке»</strong> в мини-плеере, чтобы оставить управление поверх других окон. Не закрывайте сам мини-плеер.</p>",
+      musicTitle: "Музыкальное меню",
+      musicBody: "<p>В боковой панели или мини-плеере нажмите ноту над треком. Если у текста есть временные метки, текущая строка подсвечивается в центре. Нажмите любую строку, чтобы перейти к этому месту в песне. После прокрутки нажмите «<strong>К текущей строке</strong>». Текст без меток можно листать вручную.</p><p>Текст песни · Поиск · Коллекция · История · Моя волна · Нейромузыка · Плавные переходы</p><p>Нажмите ⋯ рядом с треком и выберите «<strong>Настройки звука</strong>». Здесь можно выбрать качество, применить пресет или настроить десять полос эквалайзера и предусиление. Доступность зависит от браузера и подписки.</p>",
+      lyricsAlt: "YM Bridge · Текст песни · К текущей строке"
     },
     "guide-shortcuts": {
       metaTitle: "Горячие клавиши Яндекс Музыки в Chrome | YM Bridge",
@@ -1174,13 +1341,13 @@
       intro: "Chrome позволяет назначить собственные сочетания для команд YM Bridge и решить, какие основные кнопки будут работать за пределами браузера.",
       demoAria: "Пример назначенных в Chrome горячих клавиш YM Bridge",
       openTitle: "Откройте горячие клавиши Chrome",
-      openBody: `<p>Введите <code>chrome://extensions/shortcuts</code> в адресной строке. Найдите <strong>Yandex Music to Last.fm Bridge</strong>, нажмите карандаш рядом с командой и введите нужное сочетание.</p><p>Этой страницей и сохранением назначений управляет Chrome. YM Bridge не может незаметно заменить уже занятое сочетание.</p>`,
+      openBody: "<p>Введите <code>chrome://extensions/shortcuts</code> в адресной строке. Найдите <strong>Yandex Music → Last.fm Bridge (Scrobbler)</strong>, нажмите карандаш рядом с командой и введите нужное сочетание.</p><p>Этой страницей и сохранением назначений управляет Chrome. YM Bridge не может незаметно заменить уже занятое сочетание.</p>",
       keymapTitle: "Удобная схема клавиш",
       keymapBody: `<p>Цифровая схема легко запоминается: <strong>7</strong> — предыдущий трек, <strong>8</strong> — воспроизведение или пауза, <strong>9</strong> — следующий, <strong>4</strong> и <strong>6</strong> — перемотка назад и вперёд. Для лайка используйте <strong>L</strong>, для дизлайка — <strong>X</strong>.</p><p>Модификаторы <strong>Ctrl + Shift</strong> уменьшают число пересечений с обычным вводом и командами браузера. Для громкости подойдут <strong>Ctrl + Shift + Up</strong> и <strong>Ctrl + Shift + Down</strong>.</p>`,
       scopeTitle: "Глобально или только в Chrome",
       scopeBody: `<p>Выберите <strong>Global</strong> для воспроизведения или паузы, следующего и предыдущего трека, если эти команды должны работать поверх других приложений. Лайк, дизлайк, перемотку и громкость разумно оставить в режиме <strong>In Chrome</strong>, пока системный доступ действительно не нужен.</p><p>Вкладка Яндекс Музыки всё равно должна быть открыта. Глобальный режим меняет только область действия клавиши и не запускает сайт автоматически.</p>`,
       conflictsTitle: "Устраните конфликты",
-      conflictsBody: `<p>Если Chrome не принимает сочетание или оно ничего не делает, клавиша может быть занята другим расширением или системой. Выберите другой вариант и один раз проверьте его во время воспроизведения.</p><p>Если сочетание принято, но трек не реагирует, откройте <strong>Tools</strong> и запустите <strong>Control health</strong>. При устаревшем подключении используйте <strong>Repair controls</strong> или перезагрузите вкладку Яндекс Музыки.</p>`
+      conflictsBody: "<p>Если Chrome не принимает сочетание или оно ничего не делает, клавиша может быть занята другим расширением или системой. Выберите другой вариант и один раз проверьте его во время воспроизведения.</p><p>В полной боковой панели откройте «<strong>Инструменты → Быстрые действия → Проверка управления</strong>». Нажмите «<strong>Проверить</strong>», затем «<strong>Восстановить управление</strong>». Если это не помогло, обновите вкладку Яндекс Музыки.</p>"
     },
     "guide-obs": {
       metaTitle: "Now Playing Яндекс Музыки для OBS | YM Bridge",
@@ -1192,18 +1359,23 @@
       permissionLabel: "До доступа",
       readyLabel: "Готово",
       permissionDemo: "Chrome требует явно выбрать папку, прежде чем расширение сможет создать локальные файлы.",
-      grantLabel: "Предоставить доступ к папке",
+      grantLabel: "Разрешить доступ к папке",
       filesAria: "Создаваемые файлы",
-      changeFolderLabel: "Сменить папку",
-      disableLabel: "Отключить Now Playing",
+      changeFolderLabel: "Изменить папку",
+      disableLabel: "Выключить запись трека",
       enableTitle: "Предоставьте доступ к папке",
-      enableBody: `<p>Откройте боковую панель, разверните <strong>Tools</strong>, выберите <strong>Settings</strong> и нажмите <strong>Grant folder access</strong> в разделе Now Playing files. Выберите отдельную папку, которую OBS сможет постоянно читать.</p><p>Chrome запрашивает выбор напрямую, потому что расширение не может выбрать папку за пользователя. Разрешение остаётся локальным; его можно изменить через <strong>Change folder</strong> или отключить через <strong>Disable Now Playing</strong>.</p>`,
+      enableBody: "<p>Откройте «<strong>Инструменты → Настройки → OBS / экспорт</strong>». Нажмите «<strong>Выбрать папку</strong>», укажите отдельную папку, выберите форматы и включите «<strong>Записывать файлы текущего трека</strong>». Запустите песню, нажмите «<strong>Записать текущий трек сейчас</strong>» и проверьте файлы в папке.</p>",
       filesTitle: "Какие файлы создаёт YM Bridge",
       filesBody: `<p><strong>now-playing.txt</strong> содержит простую строку с исполнителем и треком для текстового источника OBS. В <strong>now-playing.json</strong> находятся структурированные метаданные для собственных оверлеев. <strong>now-playing-cover.png</strong> обновляет текущую обложку, если её экспорт включён.</p><p>При смене трека файлы заменяются на месте и остаются на вашем компьютере. Доставка в Last.fm и необязательный desktop companion работают отдельно.</p>`,
       obsTitle: "Добавьте файлы в OBS",
       obsBody: `<ol><li>Добавьте источник <strong>Text (GDI+)</strong>, включите чтение из файла и выберите <strong>now-playing.txt</strong>.</li><li>Добавьте источник <strong>Image</strong> для <strong>now-playing-cover.png</strong>.</li><li>Настройте стиль и расположение источников в сцене. OBS увидит последующие обновления без прямого управления со стороны расширения.</li></ol><p>JSON-файл подходит оверлеям, которым нужны отдельные значения исполнителя, названия, альбома или обложки.</p>`,
       healthTitle: "Проверьте состояние экспорта",
-      healthBody: `<p>Откройте <strong>Control health</strong> и найдите строку <strong>Now Playing files</strong>. Значение <strong>writing - just now</strong> подтверждает недавнее обновление, а <strong>permission needed</strong> означает, что Chrome нужно снова предоставить папку.</p><p>Если устарели сами данные трека, запустите <strong>Repair controls</strong> и перезагрузите вкладку Яндекс Музыки. Разрешение на папку не исправляет неактивное подключение к странице.</p>`
+      healthBody: "<p>Откройте <strong>Инструменты → Быстрые действия → Проверка управления</strong> и найдите строку <strong>Файлы текущего трека</strong>. Значение <strong>запись · только что</strong> подтверждает недавнее обновление, а <strong>требуется разрешение</strong> означает, что Chrome нужно снова предоставить папку.</p><p>Если устарели сами данные трека, запустите <strong>Восстановить управление</strong> и перезагрузите вкладку Яндекс Музыки. Разрешение на папку не исправляет неактивное подключение к странице.</p>",
+      exportLabel: "Файлы текущего трека",
+      permissionHint: "требуется разрешение",
+      writingHint: "запись · только что",
+      coverLabel: "Обложка",
+      imageAlt: "YM Bridge · OBS / экспорт · Файлы текущего трека"
     }
   },
   de: {
@@ -1226,7 +1398,11 @@
     },
     support: {
       guidesTitle: "Schritt-für-Schritt-Anleitungen",
-      guidesBody: "Ausführliche Anleitungen helfen bei Kontoeinrichtung, Netzwerk-Fallback und Warteschlangendiagnose."
+      guidesBody: "Ausführliche Anleitungen helfen bei Kontoeinrichtung, Netzwerk-Fallback und Warteschlangendiagnose.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "Wählen Sie unter „<strong>Werkzeuge</strong>“ einen Dienst. Chrome fragt für jede Website einzeln nach Zugriff. Lassen Sie den Tab geöffnet, um je nach Dienst zu pausieren, 15 Sekunden zu springen oder die Geschwindigkeit zu ändern. Bücher und Videos werden nicht gescrobbelt.",
+      controlsBody: "Öffnen Sie in der vollständigen Seitenleiste „<strong>Werkzeuge → Schnellaktionen → Steuerungsdiagnose</strong>“. Wählen Sie „<strong>Prüfungen ausführen</strong>“ und dann „<strong>Steuerung reparieren</strong>“. Laden Sie bei Bedarf den Yandex-Music-Tab neu.",
+      filesBody: "Öffnen Sie „<strong>Werkzeuge → Einstellungen → OBS / Export</strong>“. Legen Sie über „<strong>Ordner auswählen</strong>“ einen eigenen Ordner fest, wählen Sie die Formate und aktivieren Sie „<strong>Dateien zum aktuellen Titel schreiben</strong>“. Starten Sie einen Titel, klicken Sie auf „<strong>Aktuellen Titel jetzt schreiben</strong>“ und prüfen Sie die Dateien."
     },
     "guide-install": {
       metaTitle: "Yandex Music mit Last.fm verbinden | YM Bridge",
@@ -1238,11 +1414,11 @@
       beforeTitle: "Vor dem Start",
       beforeBody: `<ul><li>Verwenden Sie Chrome und lassen Sie Yandex Music in einem Tab geöffnet.</li><li>Installieren Sie YM Bridge aus dem Chrome Web Store.</li><li>Halten Sie ein Last.fm-Konto bereit. Der Windows-Companion ist für Scrobbling nicht erforderlich.</li></ul>`,
       connectTitle: "Last.fm-Konto verbinden",
-      connectBody: `<ol><li>Öffnen Sie das YM-Bridge-Seitenpanel, klappen Sie <strong>Tools</strong> auf, wählen Sie <strong>Settings</strong> und öffnen Sie <strong>Extension settings</strong>.</li><li>Klicken Sie unter <strong>Last.fm setup</strong> auf <strong>Connect Last.fm</strong>.</li><li>Genehmigen Sie den Zugriff bei Last.fm. Die Erweiterung speichert den zurückgegebenen Sitzungsschlüssel im Chrome-Erweiterungsspeicher.</li><li>Kehren Sie zum Panel zurück und prüfen Sie, dass Last.fm als <strong>connected</strong> angezeigt wird.</li></ol>`,
+      connectBody: "<p>Klicken Sie oben in der vollständigen Seitenleiste auf das Last.fm-Symbol und wählen Sie „<strong>Last.fm verbinden</strong>“. Bestätigen Sie den Zugriff bei Last.fm. Bewegen Sie den Mauszeiger über das Symbol, um die Verbindung zu prüfen.</p>",
       verifyTitle: "Zustellung prüfen",
-      verifyBody: `<p>Starten Sie einen Titel in Yandex Music und öffnen Sie das Seitenpanel. Titel, Interpret und Zustellungsziel sollten erscheinen. Bei normalem Netzwerkzugriff lautet das Ziel <strong>direct to Last.fm</strong>.</p><p>Eine leere Warteschlange kann normal sein, solange der aktuelle Titel live verarbeitet wird. Nach einem gültigen Scrobble wird <strong>Last delivery</strong> aktualisiert und der Titel erscheint im Last.fm-Verlauf.</p>`,
+      verifyBody: "<p>Starten Sie einen Titel in Yandex Music und öffnen Sie das Seitenpanel. Titel, Interpret und Zustellungsziel sollten erscheinen. Bei normalem Netzwerkzugriff lautet das Ziel <strong>direkt an Last.fm</strong>.</p><p>Eine leere Warteschlange kann normal sein, solange der aktuelle Titel live verarbeitet wird. Nach einem gültigen Scrobble wird <strong>Gesendet</strong> aktualisiert und der Titel erscheint im Last.fm-Verlauf.</p>",
       alternativeTitle: "Wenn die normale Anmeldung nicht verfügbar ist",
-      alternativeBody: `<p>Versuchen Sie zuerst <strong>Connect Last.fm</strong>. Ist die direkte Authentifizierungs-API nicht erreichbar, kann YM Bridge den genehmigten Token-Austausch über seinen Dienst abschließen.</p><p>Das alternative Formular mit Benutzername oder E-Mail und Passwort wird erst nach Betätigung der Anmeldeschaltfläche verwendet. Die Zugangsdaten werden einmal per HTTPS gesendet, um einen Last.fm-Sitzungsschlüssel zu erhalten. Das Passwort wird aus dem Formular gelöscht, nicht von der Erweiterung gespeichert und vom relay nicht absichtlich protokolliert. Den vollständigen Datenfluss beschreibt die <a href="/privacy-policy" data-locale-link>Datenschutzerklärung</a>.</p>`
+      alternativeBody: "<p>Bei einer Zeitüberschreitung versucht YM Bridge, die Anmeldung über den eigenen Dienst abzuschließen. Die Anmeldung aktiviert keine Ersatzzustellung.</p><p>Das alternative Formular mit Benutzername oder E-Mail und Passwort wird erst nach Betätigung der Anmeldeschaltfläche verwendet. Die Zugangsdaten werden einmal per HTTPS gesendet, um einen Last.fm-Sitzungsschlüssel zu erhalten. Das Passwort wird aus dem Formular gelöscht, nicht von der Erweiterung gespeichert und vom relay nicht absichtlich protokolliert. Den vollständigen Datenfluss beschreibt die <a href=\"/privacy-policy\" data-locale-link>Datenschutzerklärung</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Last.fm Cloud-relay-Fallback für Yandex Music | YM Bridge",
@@ -1252,15 +1428,15 @@
       intro: "Cloud relay ist ein optionaler Fallback für Netzwerke ohne direkten Zugriff auf die Last.fm-API. Seine Aktivierung ersetzt die normale direkte Zustellung nicht.",
       imageAlt: "Cloud-relay- und Last.fm-Einstellungen in YM Bridge",
       directTitle: "Direkte Zustellung bleibt an erster Stelle",
-      directBody: `<p>Die Einstellung <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> bedeutet genau das: YM Bridge versucht die Last.fm-API zuerst direkt aus Chrome. Das relay wird für Scrobbles nur nach einem geeigneten direkten Netzwerkfehler verwendet.</p><p>Bei gesundem Direktzugriff zeigt das Panel <strong>Delivery target: direct to Last.fm</strong>; das relay wird für diese Scrobbles nicht genutzt.</p>`,
+      directBody: "<p>Die Einstellung <strong>Cloud relay für Scrobbles nutzen, wenn direkte Übertragung nicht verfügbar ist</strong> bedeutet genau das: YM Bridge versucht die Last.fm-API zuerst direkt aus Chrome. Das relay wird für Scrobbles nur nach einem geeigneten direkten Netzwerkfehler verwendet.</p><p>Bei gesundem Direktzugriff zeigt das Panel <strong>Übertragungsziel · direkt an Last.fm</strong>; das relay wird für diese Scrobbles nicht genutzt.</p>",
       enableTitle: "Fallback aktivieren",
-      enableBody: `<ol><li>Öffnen Sie <strong>Extension settings</strong> und suchen Sie <strong>Cloud relay</strong>.</li><li>Aktivieren Sie <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>Lesen Sie bei der ersten Verwendung den Datenhinweis und klicken Sie auf <strong>Accept and keep relay fallback</strong>. Vor dieser Zustimmung startet die Fallback-Zustellung nicht.</li></ol><p>Sie können die Option jederzeit deaktivieren und nur direkte Zustellung verlangen.</p>`,
+      enableBody: "<ol><li>Öffnen Sie <strong>Werkzeuge → Einstellungen → Last.fm</strong> und suchen Sie <strong>Cloud relay</strong>.</li><li>Aktivieren Sie <strong>Cloud relay für Scrobbles nutzen, wenn direkte Übertragung nicht verfügbar ist</strong>.</li><li>Lesen Sie bei der ersten Verwendung den Datenhinweis und klicken Sie auf <strong>Zustimmen und Relay als Ausweichweg behalten</strong>. Vor dieser Zustimmung startet die Fallback-Zustellung nicht.</li></ol><p>Sie können die Option jederzeit deaktivieren und nur direkte Zustellung verlangen.</p>",
       dataTitle: "Welche Daten das relay erhält",
       dataBody: `<p>Nur wenn die direkte Zustellung nicht verfügbar ist, werden Metadaten abgeschlossener Titel und der Last.fm-Sitzungsschlüssel per HTTPS an den vom Entwickler betriebenen Cloudflare Worker gesendet und an Last.fm weitergeleitet.</p><p>Das relay speichert Hörverlauf, Sitzungsschlüssel oder Anfragetexte nicht absichtlich. Cloudflare kann als Infrastrukturanbieter IP-Adresse und technische Anfragemetadaten verarbeiten. Die vollständige Offenlegung steht in der <a href="/privacy-policy" data-locale-link>Datenschutzerklärung</a>.</p>`,
       batchingTitle: "Bündelung und automatische Erholung",
-      batchingBody: `<p>Fallback-Scrobbles werden eingereiht und normalerweise nach 10 Titeln oder 30 Minuten als Paket gesendet. Das reduziert den Traffic über den Worker. Das Panel kennzeichnet solche Einträge als <strong>Relay</strong> und zeigt sie in der Warteschlange.</p><p>YM Bridge prüft regelmäßig den direkten Last.fm-Zugriff. Sobald er wieder funktioniert, kehren neue Zustellungen automatisch zum direkten Weg zurück; die relay-Einstellung muss nicht gelöscht werden.</p>`,
+      batchingBody: "<p>Fallback-Scrobbles werden eingereiht und normalerweise nach 10 Titeln oder 30 Minuten als Paket gesendet. Das reduziert den Traffic über den Worker. Das Panel kennzeichnet solche Einträge als <strong>Relay</strong> und zeigt sie in der Warteschlange.</p><p>YM Bridge prüft regelmäßig den direkten Last.fm-Zugriff. Sobald er wieder funktioniert, kehren neue Zustellungen automatisch zum direkten Weg zurück; die relay-Einstellung muss nicht gelöscht werden.</p>",
       checkTitle: "Funktion prüfen",
-      checkBody: `<ul><li>Öffnen Sie das Seitenpanel und lesen Sie <strong>Delivery target</strong>.</li><li>Öffnen Sie <strong>View queue</strong>, um Relay, Retry oder Failed zu sehen.</li><li>Bleibt ein fälliges Paket liegen, klicken Sie einmal auf <strong>Retry</strong> und prüfen Sie den aktualisierten Fehler.</li><li>Die Last.fm-Anzeige <strong>connected</strong> bestätigt die gespeicherte Sitzung, beweist aber nicht allein, dass die direkte API im aktuellen Netzwerk erreichbar ist.</li></ul>`
+      checkBody: "<ul><li>Öffnen Sie das Seitenpanel und lesen Sie <strong>Übertragungsziel</strong>.</li><li>Öffnen Sie <strong>Warteschlange anzeigen</strong>, um Relay, Erneut versuchen oder Fehlgeschlagen zu sehen.</li><li>Bleibt ein fälliges Paket liegen, klicken Sie einmal auf <strong>Senden erneut versuchen</strong> und prüfen Sie den aktualisierten Fehler.</li><li>Die Last.fm-Anzeige <strong>verbunden</strong> bestätigt die gespeicherte Sitzung, beweist aber nicht allein, dass die direkte API im aktuellen Netzwerk erreichbar ist.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Last.fm-Scrobbles reparieren und erneut senden | YM Bridge",
@@ -1270,15 +1446,17 @@
       intro: "Die Warteschlange macht verzögerte Last.fm-Zustellung sichtbar, statt Titel still zu verlieren. Ihr Status trennt eine Live-Wiedergabe von einem Eintrag, der wirklich Aufmerksamkeit braucht.",
       imageAlt: "YM-Bridge-Seitenpanel mit Scrobble-Status, Warteschlange und Werkzeugen",
       normalTitle: "Wann eine leere Warteschlange normal ist",
-      normalBody: `<p>Der aktuelle Titel wird live verarbeitet und muss nicht in der sichtbaren Warteschlange bleiben. Die Meldung <strong>Queue is empty. Current playback is being handled live.</strong> zeigt daher einen gesunden Zustand.</p><p>Prüfen Sie <strong>Last delivery</strong> im Panel und die letzten Last.fm-Titel, um abgeschlossene Zustellung zu bestätigen. Der laufende Titel erscheint nicht sofort als fertiger Scrobble.</p>`,
+      normalBody: "<p>Der aktuelle Titel wird live verarbeitet und muss nicht in der sichtbaren Warteschlange bleiben. Die Meldung <strong>Die Warteschlange ist leer. Die aktuelle Wiedergabe wird live verarbeitet.</strong> zeigt daher einen gesunden Zustand.</p><p>Prüfen Sie <strong>Gesendet</strong> im Panel und die letzten Last.fm-Titel, um abgeschlossene Zustellung zu bestätigen. Der laufende Titel erscheint nicht sofort als fertiger Scrobble.</p>",
       statesTitle: "Warteschlangenstatus lesen",
-      statesBody: `<ul><li><strong>Pending</strong>: Der Titel wartet auf seine Berechtigung oder den nächsten Zustellungsdurchlauf.</li><li><strong>Relay</strong>: Direkte Last.fm-Zustellung war nicht verfügbar; der Eintrag wartet auf das Fallback-Paket.</li><li><strong>Retry</strong>: Ein früherer Versuch schlug fehl und die Erweiterung hat einen neuen geplant.</li><li><strong>Failed</strong>: Der Eintrag braucht einen manuellen Versuch oder kann mit <strong>Clear failed</strong> entfernt werden.</li></ul>`,
+      statesBody: "<ul><li><strong>Ausstehend</strong>: Der Titel wartet auf seine Berechtigung oder den nächsten Zustellungsdurchlauf.</li><li><strong>Relay</strong>: Direkte Last.fm-Zustellung war nicht verfügbar; der Eintrag wartet auf das Fallback-Paket.</li><li><strong>Erneut versuchen</strong>: Ein früherer Versuch schlug fehl und die Erweiterung hat einen neuen geplant.</li><li><strong>Fehlgeschlagen</strong>: Der Eintrag braucht einen manuellen Versuch oder kann mit <strong>Fehlgeschlagene löschen</strong> entfernt werden.</li></ul>",
       retryTitle: "Sicher erneut senden",
-      retryBody: `<ol><li>Öffnen Sie <strong>View queue</strong>.</li><li>Klicken Sie einmal auf <strong>Retry</strong>. Die Erweiterung startet sofort berechtigte Zustellungen und aktualisiert jeden Status.</li><li>Warten Sie auf das Ergebnis. Ist der Netzwerkweg weiterhin nicht verfügbar, können wiederholte Klicks ihn nicht reparieren.</li><li>Verwenden Sie <strong>Clear failed</strong> nur zum Verwerfen fehlgeschlagener Einträge. Last.fm wird dadurch nicht neu verbunden.</li></ol>`,
+      retryBody: "<ol><li>Öffnen Sie <strong>Warteschlange anzeigen</strong>.</li><li>Klicken Sie einmal auf <strong>Senden erneut versuchen</strong>. Die Erweiterung startet sofort berechtigte Zustellungen und aktualisiert jeden Status.</li><li>Warten Sie auf das Ergebnis. Ist der Netzwerkweg weiterhin nicht verfügbar, können wiederholte Klicks ihn nicht reparieren.</li><li>Verwenden Sie <strong>Fehlgeschlagene löschen</strong> nur zum Verwerfen fehlgeschlagener Einträge. Last.fm wird dadurch nicht neu verbunden.</li></ol><p>Diese Einträge gehören zu einem anderen Last.fm-Konto. Melde dich beim ursprünglichen Konto an.</p>",
       diagnoseTitle: "Zustellungsweg diagnostizieren",
-      diagnoseBody: `<p>Prüfen Sie oben im Panel <strong>Last.fm</strong>, <strong>Yandex Music</strong> und <strong>Scrobble queue</strong>. Lesen Sie danach <strong>Delivery target</strong> unter dem aktuellen Titel.</p><ul><li><strong>direct to Last.fm</strong> bedeutet, dass der direkte Browserweg aktiv ist.</li><li><strong>Cloud relay</strong> bedeutet aktive Fallback-Zustellung oder Bündelung.</li><li><strong>connected</strong> bestätigt eine gespeicherte Last.fm-Sitzung. Direkte Profil- oder Statistikabfragen können im aktuellen Netzwerk trotzdem blockiert sein.</li></ul>`,
+      diagnoseBody: "<p>Prüfen Sie oben im Panel <strong>Last.fm</strong>, <strong>Yandex Music</strong> und <strong>Scrobbeln</strong>. Lesen Sie danach <strong>Übertragungsziel</strong> unter dem aktuellen Titel.</p><ul><li><strong>direkt an Last.fm</strong> bedeutet, dass der direkte Browserweg aktiv ist.</li><li><strong>Cloud relay</strong> bedeutet aktive Fallback-Zustellung oder Bündelung.</li><li><strong>verbunden</strong> bestätigt eine gespeicherte Last.fm-Sitzung. Direkte Profil- oder Statistikabfragen können im aktuellen Netzwerk trotzdem blockiert sein.</li></ul>",
       controlsTitle: "Veraltete Titeldaten oder Steuerungen reparieren",
-      controlsBody: `<p>Folgen Titel, Cover oder Wiedergabestatus Yandex Music nicht mehr, entsteht das Problem vor Last.fm. Öffnen Sie <strong>Tools</strong>, wählen Sie <strong>Settings</strong>, führen Sie <strong>Control health</strong> aus und verwenden Sie <strong>Repair controls</strong>. Laden Sie den Yandex-Music-Tab neu, wenn die Prüfung weiterhin veraltete Hooks meldet.</p><p>Nutzen Sie bei einer Supportanfrage <strong>Copy diagnostics</strong> und entfernen Sie Daten, die Sie nicht teilen möchten. Veröffentlichen Sie niemals Last.fm-Passwort oder Sitzungsschlüssel.</p>`
+      controlsBody: "<p>Öffnen Sie in der vollständigen Seitenleiste „<strong>Werkzeuge → Schnellaktionen → Steuerungsdiagnose</strong>“. Wählen Sie „<strong>Prüfungen ausführen</strong>“ und dann „<strong>Steuerung reparieren</strong>“. Laden Sie bei Bedarf den Yandex-Music-Tab neu.</p><p>Nutzen Sie bei einer Supportanfrage <strong>Diagnose kopieren</strong> und entfernen Sie Daten, die Sie nicht teilen möchten. Veröffentlichen Sie niemals Last.fm-Passwort oder Sitzungsschlüssel.</p>",
+      playbackTitle: "Wiedergabewarteschlange",
+      playbackBody: "<p>Über „<strong>Wiedergabewarteschlange anzeigen</strong>“ können Sie Titel abspielen oder bewerten. Mit ⋯ spielen Sie einen Titel als Nächstes oder fügen ihn einer Playlist hinzu. Bei Werbung, UKW-Radio und generativen Streams ist die Warteschlange nicht verfügbar.</p><p>Klicken Sie oben in der Seitenleiste auf das Scrobbling-Symbol, um ausstehende Last.fm-Einträge zu sehen. Zeigen Sie auf ein Symbol, um Details zu lesen. Die nächsten Titel stehen in einer eigenen Warteschlange.</p>"
     }
   },
   es: {
@@ -1301,7 +1479,11 @@
     },
     support: {
       guidesTitle: "Guías paso a paso",
-      guidesBody: "Usa las guías detalladas para configurar la cuenta, el respaldo de red y el diagnóstico de la cola."
+      guidesBody: "Usa las guías detalladas para configurar la cuenta, el respaldo de red y el diagnóstico de la cola.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "Selecciona un servicio en «<strong>Herramientas</strong>». Chrome solicita acceso a cada sitio por separado. Deja la pestaña abierta para pausar, saltar 15 segundos o cambiar la velocidad cuando esté disponible. Los libros y vídeos no se envían a Last.fm.",
+      controlsBody: "En el panel lateral completo, abre «<strong>Herramientas → Acciones rápidas → Estado de los controles</strong>». Pulsa «<strong>Ejecutar comprobaciones</strong>» y luego «<strong>Reparar controles</strong>». Si hace falta, vuelve a cargar la pestaña de Yandex Music.",
+      filesBody: "Abre «<strong>Herramientas → Ajustes → OBS / exportación</strong>». Pulsa «<strong>Elegir carpeta</strong>», elige una carpeta dedicada, selecciona los formatos y activa «<strong>Escribir archivos de la canción actual</strong>». Reproduce una canción, pulsa «<strong>Escribir la canción actual ahora</strong>» y comprueba los archivos."
     },
     "guide-install": {
       metaTitle: "Conectar Yandex Music con Last.fm | YM Bridge",
@@ -1313,11 +1495,11 @@
       beforeTitle: "Antes de empezar",
       beforeBody: `<ul><li>Usa Chrome y mantén Yandex Music abierto en una pestaña.</li><li>Instala YM Bridge desde Chrome Web Store.</li><li>Ten preparada una cuenta de Last.fm. El companion de Windows no es necesario para el scrobbling.</li></ul>`,
       connectTitle: "Conecta tu cuenta de Last.fm",
-      connectBody: `<ol><li>Abre el panel lateral de YM Bridge, despliega <strong>Tools</strong>, elige <strong>Settings</strong> y abre <strong>Extension settings</strong>.</li><li>En <strong>Last.fm setup</strong>, pulsa <strong>Connect Last.fm</strong>.</li><li>Aprueba el acceso en Last.fm. La extensión guarda la clave de sesión devuelta en el almacenamiento de Chrome.</li><li>Vuelve al panel y confirma que Last.fm aparece como <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>En el panel lateral completo, pulsa el icono de Last.fm de arriba y selecciona «<strong>Conectar Last.fm</strong>». Autoriza el acceso en Last.fm. Pasa el cursor por el icono para comprobar la conexión.</p>",
       verifyTitle: "Verifica la entrega",
-      verifyBody: `<p>Inicia una pista en Yandex Music y abre el panel lateral. Deben aparecer título, artista y destino de entrega. Con acceso normal a la red, se muestra <strong>direct to Last.fm</strong>.</p><p>Una cola vacía puede ser normal mientras la pista actual se procesa en directo. Tras enviar una escucha válida, se actualiza <strong>Last delivery</strong> y la pista aparece en tu historial de Last.fm.</p>`,
+      verifyBody: "<p>Inicia una pista en Yandex Music y abre el panel lateral. Deben aparecer título, artista y destino de entrega. Con acceso normal a la red, se muestra <strong>directamente a Last.fm</strong>.</p><p>Una cola vacía puede ser normal mientras la pista actual se procesa en directo. Tras enviar una escucha válida, se actualiza <strong>Enviado</strong> y la pista aparece en tu historial de Last.fm.</p>",
       alternativeTitle: "Si el inicio de sesión normal no está disponible",
-      alternativeBody: `<p>Prueba primero <strong>Connect Last.fm</strong>. Si no se puede acceder a la API directa de autenticación, YM Bridge puede completar mediante su servicio el intercambio del token aprobado.</p><p>El formulario alternativo con usuario o correo y contraseña solo se ejecuta al pulsar su botón. Las credenciales se envían una vez por HTTPS para obtener una clave de sesión de Last.fm; la contraseña se borra del formulario, no se guarda en la extensión ni se registra intencionadamente en el relay. Consulta el flujo completo en la <a href="/privacy-policy" data-locale-link>Política de privacidad</a>.</p>`
+      alternativeBody: "<p>Si se agota el tiempo de espera, YM Bridge intenta completar el inicio de sesión mediante su servicio. Iniciar sesión no activa el envío alternativo.</p><p>El formulario alternativo con usuario o correo y contraseña solo se ejecuta al pulsar su botón. Las credenciales se envían una vez por HTTPS para obtener una clave de sesión de Last.fm; la contraseña se borra del formulario, no se guarda en la extensión ni se registra intencionadamente en el relay. Consulta el flujo completo en la <a href=\"/privacy-policy\" data-locale-link>Política de privacidad</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay de Last.fm para Yandex Music | YM Bridge",
@@ -1327,15 +1509,15 @@
       intro: "Cloud relay es un respaldo opcional para redes que no pueden alcanzar directamente la API de Last.fm. Activarlo no sustituye el envío directo normal.",
       imageAlt: "Ajustes de Cloud relay y Last.fm en YM Bridge",
       directTitle: "El envío directo sigue siendo prioritario",
-      directBody: `<p>La opción <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> significa exactamente eso: YM Bridge prueba primero la API de Last.fm desde Chrome. El relay solo recibe scrobbles tras un fallo de red directo que permite usar el respaldo.</p><p>Cuando el acceso directo funciona, el panel muestra <strong>Delivery target: direct to Last.fm</strong> y el relay no se usa para esos scrobbles.</p>`,
+      directBody: "<p>La opción <strong>Usar Cloud relay para los scrobbles cuando el envío directo no esté disponible</strong> significa exactamente eso: YM Bridge prueba primero la API de Last.fm desde Chrome. El relay solo recibe scrobbles tras un fallo de red directo que permite usar el respaldo.</p><p>Cuando el acceso directo funciona, el panel muestra <strong>Destino de envío · directamente a Last.fm</strong> y el relay no se usa para esos scrobbles.</p>",
       enableTitle: "Activa el respaldo",
-      enableBody: `<ol><li>Abre <strong>Extension settings</strong> y busca <strong>Cloud relay</strong>.</li><li>Activa <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>La primera vez, lee el aviso de uso de datos y pulsa <strong>Accept and keep relay fallback</strong>. El respaldo no comienza hasta que aceptes la revisión.</li></ol><p>Puedes desactivar la opción en cualquier momento para exigir solo el envío directo.</p>`,
+      enableBody: "<ol><li>Abre <strong>Herramientas → Ajustes → Last.fm</strong> y busca <strong>Cloud relay</strong>.</li><li>Activa <strong>Usar Cloud relay para los scrobbles cuando el envío directo no esté disponible</strong>.</li><li>La primera vez, lee el aviso de uso de datos y pulsa <strong>Aceptar y mantener el relay alternativo</strong>. El respaldo no comienza hasta que aceptes la revisión.</li></ol><p>Puedes desactivar la opción en cualquier momento para exigir solo el envío directo.</p>",
       dataTitle: "Qué recibe el relay",
       dataBody: `<p>Solo cuando no está disponible el envío directo, los metadatos de las pistas completadas y la clave de sesión de Last.fm se envían por HTTPS al Cloudflare Worker operado por el desarrollador y se reenvían a Last.fm.</p><p>El relay no conserva intencionadamente el historial, las claves de sesión ni el cuerpo de las solicitudes. Cloudflare puede tratar la dirección IP y metadatos técnicos como proveedor de infraestructura. La información completa está en la <a href="/privacy-policy" data-locale-link>Política de privacidad</a>.</p>`,
       batchingTitle: "Lotes y recuperación automática",
-      batchingBody: `<p>Los scrobbles de respaldo entran en cola y normalmente se envían en un lote tras 10 pistas o 30 minutos. Así se reduce el tráfico por el Worker. El panel marca estos elementos como <strong>Relay</strong> y los mantiene visibles en la cola.</p><p>YM Bridge comprueba periódicamente el acceso directo a Last.fm. Cuando vuelve a estar disponible, los nuevos envíos regresan automáticamente a la ruta directa sin borrar la opción de relay.</p>`,
+      batchingBody: "<p>Los scrobbles de respaldo entran en cola y normalmente se envían en un lote tras 10 pistas o 30 minutos. Así se reduce el tráfico por el Worker. El panel marca estos elementos como <strong>Relay</strong> y los mantiene visibles en la cola.</p><p>YM Bridge comprueba periódicamente el acceso directo a Last.fm. Cuando vuelve a estar disponible, los nuevos envíos regresan automáticamente a la ruta directa sin borrar la opción de relay.</p>",
       checkTitle: "Comprueba que funciona",
-      checkBody: `<ul><li>Abre el panel lateral y consulta <strong>Delivery target</strong>.</li><li>Abre <strong>View queue</strong> para ver Relay, Retry o Failed.</li><li>Si un lote sigue pendiente después de su plazo, pulsa <strong>Retry</strong> una vez y revisa el error actualizado.</li><li>La etiqueta <strong>connected</strong> confirma una sesión guardada de Last.fm, pero no demuestra por sí sola que la API directa sea accesible desde la red actual.</li></ul>`
+      checkBody: "<ul><li>Abre el panel lateral y consulta <strong>Destino de envío</strong>.</li><li>Abre <strong>Ver cola</strong> para ver Relay, Reintentar o Error.</li><li>Si un lote sigue pendiente después de su plazo, pulsa <strong>Reintentar envío</strong> una vez y revisa el error actualizado.</li><li>La etiqueta <strong>conectado</strong> confirma una sesión guardada de Last.fm, pero no demuestra por sí sola que la API directa sea accesible desde la red actual.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Arreglar scrobbles de Last.fm y reintentar la cola | YM Bridge",
@@ -1345,15 +1527,17 @@
       intro: "La cola muestra los retrasos de entrega a Last.fm en vez de perder pistas en silencio. Su estado separa una escucha actual de un elemento que realmente necesita atención.",
       imageAlt: "Panel lateral de YM Bridge con estado, cola y herramientas de scrobbling",
       normalTitle: "Cuándo es normal que la cola esté vacía",
-      normalBody: `<p>La pista actual se procesa en directo y no tiene que permanecer en la cola visible. Por eso <strong>Queue is empty. Current playback is being handled live.</strong> indica un estado correcto.</p><p>Comprueba <strong>Last delivery</strong> y las pistas recientes de Last.fm para confirmar un envío terminado. La pista que suena no aparecerá inmediatamente como scrobble completado.</p>`,
+      normalBody: "<p>La pista actual se procesa en directo y no tiene que permanecer en la cola visible. Por eso <strong>La cola está vacía. La reproducción actual se procesa en directo.</strong> indica un estado correcto.</p><p>Comprueba <strong>Enviado</strong> y las pistas recientes de Last.fm para confirmar un envío terminado. La pista que suena no aparecerá inmediatamente como scrobble completado.</p>",
       statesTitle: "Lee los estados de la cola",
-      statesBody: `<ul><li><strong>Pending</strong>: la pista espera a ser válida o al siguiente ciclo de entrega.</li><li><strong>Relay</strong>: el envío directo no estaba disponible y el elemento espera el lote de respaldo.</li><li><strong>Retry</strong>: falló un intento anterior y la extensión programó otro.</li><li><strong>Failed</strong>: hace falta otro intento manual o se puede eliminar con <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>Pendiente</strong>: la pista espera a ser válida o al siguiente ciclo de entrega.</li><li><strong>Relay</strong>: el envío directo no estaba disponible y el elemento espera el lote de respaldo.</li><li><strong>Reintentar</strong>: falló un intento anterior y la extensión programó otro.</li><li><strong>Error</strong>: hace falta otro intento manual o se puede eliminar con <strong>Borrar fallidos</strong>.</li></ul>",
       retryTitle: "Reintenta con seguridad",
-      retryBody: `<ol><li>Abre <strong>View queue</strong>.</li><li>Pulsa <strong>Retry</strong> una vez. La extensión ejecuta las entregas válidas y actualiza cada estado.</li><li>Espera el resultado antes de repetir. Si la ruta de red sigue caída, más clics no pueden repararla.</li><li>Usa <strong>Clear failed</strong> solo para descartar elementos fallidos. No vuelve a conectar Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Abre <strong>Ver cola</strong>.</li><li>Pulsa <strong>Reintentar envío</strong> una vez. La extensión ejecuta las entregas válidas y actualiza cada estado.</li><li>Espera el resultado antes de repetir. Si la ruta de red sigue caída, más clics no pueden repararla.</li><li>Usa <strong>Borrar fallidos</strong> solo para descartar elementos fallidos. No vuelve a conectar Last.fm.</li></ol><p>Estas entradas pertenecen a otra cuenta de Last.fm. Inicia sesión en la cuenta original.</p>",
       diagnoseTitle: "Diagnostica la ruta de entrega",
-      diagnoseBody: `<p>Comprueba las tres áreas superiores: <strong>Last.fm</strong>, <strong>Yandex Music</strong> y <strong>Scrobble queue</strong>. Después lee <strong>Delivery target</strong> bajo la pista actual.</p><ul><li><strong>direct to Last.fm</strong> indica que está activa la ruta directa del navegador.</li><li><strong>Cloud relay</strong> indica respaldo activo o formación de un lote.</li><li><strong>connected</strong> confirma una sesión de Last.fm guardada. Las solicitudes directas de perfil o estadísticas aún pueden estar bloqueadas por la red.</li></ul>`,
+      diagnoseBody: "<p>Comprueba las tres áreas superiores: <strong>Last.fm</strong>, <strong>Yandex Music</strong> y <strong>Scrobbling</strong>. Después lee <strong>Destino de envío</strong> bajo la pista actual.</p><ul><li><strong>directamente a Last.fm</strong> indica que está activa la ruta directa del navegador.</li><li><strong>Cloud relay</strong> indica respaldo activo o formación de un lote.</li><li><strong>conectado</strong> confirma una sesión de Last.fm guardada. Las solicitudes directas de perfil o estadísticas aún pueden estar bloqueadas por la red.</li></ul>",
       controlsTitle: "Repara datos o controles desactualizados",
-      controlsBody: `<p>Si título, portada o reproducción dejan de seguir a Yandex Music, el problema empieza antes de Last.fm. Abre <strong>Tools</strong>, elige <strong>Settings</strong>, ejecuta <strong>Control health</strong> y usa <strong>Repair controls</strong>. Recarga la pestaña de Yandex Music si la comprobación sigue indicando enlaces obsoletos.</p><p>Para pedir ayuda usa <strong>Copy diagnostics</strong> y elimina lo que no quieras compartir. Nunca publiques una contraseña o clave de sesión de Last.fm.</p>`
+      controlsBody: "<p>En el panel lateral completo, abre «<strong>Herramientas → Acciones rápidas → Estado de los controles</strong>». Pulsa «<strong>Ejecutar comprobaciones</strong>» y luego «<strong>Reparar controles</strong>». Si hace falta, vuelve a cargar la pestaña de Yandex Music.</p><p>Para pedir ayuda usa <strong>Copiar diagnóstico</strong> y elimina lo que no quieras compartir. Nunca publiques una contraseña o clave de sesión de Last.fm.</p>",
+      playbackTitle: "Cola de reproducción",
+      playbackBody: "<p>Abre «<strong>Mostrar cola de reproducción</strong>» para reproducir o valorar una canción. Pulsa ⋯ para ponerla a continuación o añadirla a una lista. La cola no está disponible en anuncios, radio FM ni emisiones generativas.</p><p>Pulsa el icono de scrobbling arriba en el panel lateral para ver los envíos pendientes a Last.fm. Pasa el cursor por los iconos para ver los detalles. Las canciones siguientes se muestran en otra cola.</p>"
     }
   },
   fr: {
@@ -1376,7 +1560,11 @@
     },
     support: {
       guidesTitle: "Guides pas à pas",
-      guidesBody: "Consultez les guides détaillés pour le compte, le secours réseau et le diagnostic de la file."
+      guidesBody: "Consultez les guides détaillés pour le compte, le secours réseau et le diagnostic de la file.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "Sélectionnez un service dans « <strong>Outils</strong> ». Chrome demande une autorisation distincte pour chaque site. Gardez l’onglet ouvert pour faire une pause, avancer ou reculer de 15 secondes ou changer la vitesse si possible. Les livres et vidéos ne sont pas envoyés à Last.fm.",
+      controlsBody: "Dans le panneau latéral complet, ouvrez « <strong>Outils → Actions rapides → État des commandes</strong> ». Cliquez sur « <strong>Lancer les vérifications</strong> », puis « <strong>Réparer les commandes</strong> ». Si nécessaire, rechargez l’onglet Yandex Music.",
+      filesBody: "Ouvrez « <strong>Outils → Paramètres → OBS / export</strong> ». Cliquez sur « <strong>Choisir un dossier</strong> » pour définir un dossier dédié, sélectionnez les formats et activez « <strong>Écrire les fichiers du morceau en cours</strong> ». Lancez un morceau, cliquez sur « <strong>Écrire le morceau actuel maintenant</strong> » et vérifiez les fichiers."
     },
     "guide-install": {
       metaTitle: "Connecter Yandex Music à Last.fm | YM Bridge",
@@ -1388,11 +1576,11 @@
       beforeTitle: "Avant de commencer",
       beforeBody: `<ul><li>Utilisez Chrome et gardez Yandex Music ouvert dans un onglet.</li><li>Installez YM Bridge depuis le Chrome Web Store.</li><li>Préparez un compte Last.fm. Le companion Windows n'est pas nécessaire au scrobbling.</li></ul>`,
       connectTitle: "Connectez votre compte Last.fm",
-      connectBody: `<ol><li>Ouvrez le panneau latéral YM Bridge, développez <strong>Tools</strong>, choisissez <strong>Settings</strong>, puis <strong>Extension settings</strong>.</li><li>Dans <strong>Last.fm setup</strong>, cliquez sur <strong>Connect Last.fm</strong>.</li><li>Autorisez l'accès sur Last.fm. L'extension stocke la clé de session renvoyée dans le stockage Chrome.</li><li>Revenez au panneau et vérifiez que Last.fm apparaît comme <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>Dans le panneau latéral complet, cliquez en haut sur l’icône Last.fm puis sur « <strong>Connecter Last.fm</strong> ». Autorisez l’accès sur Last.fm. Survolez l’icône pour vérifier la connexion.</p>",
       verifyTitle: "Vérifiez la livraison",
-      verifyBody: `<p>Lancez un titre dans Yandex Music et ouvrez le panneau latéral. Le titre, l'artiste et la cible de livraison doivent apparaître. Avec un accès réseau normal, la cible indique <strong>direct to Last.fm</strong>.</p><p>Une file vide peut être normale pendant le traitement en direct du titre. Après l'envoi d'une écoute admissible, <strong>Last delivery</strong> est actualisé et le titre apparaît dans votre historique Last.fm.</p>`,
+      verifyBody: "<p>Lancez un titre dans Yandex Music et ouvrez le panneau latéral. Le titre, l'artiste et la cible de livraison doivent apparaître. Avec un accès réseau normal, la cible indique <strong>directement vers Last.fm</strong>.</p><p>Une file vide peut être normale pendant le traitement en direct du titre. Après l'envoi d'une écoute admissible, <strong>Envoyé</strong> est actualisé et le titre apparaît dans votre historique Last.fm.</p>",
       alternativeTitle: "Si la connexion normale est indisponible",
-      alternativeBody: `<p>Essayez d'abord <strong>Connect Last.fm</strong>. Si l'API d'authentification directe est inaccessible, YM Bridge peut terminer l'échange du jeton approuvé via son service.</p><p>Le formulaire alternatif avec identifiant ou e-mail et mot de passe n'agit qu'après un clic sur son bouton. Les identifiants sont envoyés une fois par HTTPS afin d'obtenir une clé de session Last.fm; le mot de passe est effacé du formulaire, n'est pas stocké par l'extension et n'est pas volontairement journalisé par le relay. Consultez la <a href="/privacy-policy" data-locale-link>Politique de confidentialité</a> pour le flux complet.</p>`
+      alternativeBody: "<p>En cas de délai dépassé, YM Bridge tente de terminer la connexion via son service. La connexion n’active pas l’envoi de secours.</p><p>Le formulaire alternatif avec identifiant ou e-mail et mot de passe n'agit qu'après un clic sur son bouton. Les identifiants sont envoyés une fois par HTTPS afin d'obtenir une clé de session Last.fm; le mot de passe est effacé du formulaire, n'est pas stocké par l'extension et n'est pas volontairement journalisé par le relay. Consultez la <a href=\"/privacy-policy\" data-locale-link>Politique de confidentialité</a> pour le flux complet.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay Last.fm pour Yandex Music | YM Bridge",
@@ -1402,15 +1590,15 @@
       intro: "Cloud relay est un secours facultatif pour les réseaux qui ne peuvent pas joindre directement l'API Last.fm. Son activation ne remplace pas l'envoi direct normal.",
       imageAlt: "Réglages Cloud relay et Last.fm dans YM Bridge",
       directTitle: "La livraison directe reste prioritaire",
-      directBody: `<p>Le réglage <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> est littéral: YM Bridge essaie d'abord l'API Last.fm depuis Chrome. Le relay n'est sollicité qu'après un échec réseau direct admissible au secours.</p><p>Lorsque l'accès direct fonctionne, le panneau affiche <strong>Delivery target: direct to Last.fm</strong> et le relay n'est pas utilisé pour ces scrobbles.</p>`,
+      directBody: "<p>Le réglage <strong>Utiliser Cloud relay pour les scrobbles lorsque l’envoi direct est indisponible</strong> est littéral: YM Bridge essaie d'abord l'API Last.fm depuis Chrome. Le relay n'est sollicité qu'après un échec réseau direct admissible au secours.</p><p>Lorsque l'accès direct fonctionne, le panneau affiche <strong>Destination d’envoi · directement vers Last.fm</strong> et le relay n'est pas utilisé pour ces scrobbles.</p>",
       enableTitle: "Activez le secours",
-      enableBody: `<ol><li>Ouvrez <strong>Extension settings</strong> et trouvez <strong>Cloud relay</strong>.</li><li>Activez <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>À la première utilisation, lisez l'avis sur les données et cliquez sur <strong>Accept and keep relay fallback</strong>. Le secours ne démarre pas avant cette validation.</li></ol><p>Vous pouvez désactiver l'option à tout moment afin d'exiger uniquement la livraison directe.</p>`,
+      enableBody: "<ol><li>Ouvrez <strong>Outils → Paramètres → Last.fm</strong> et trouvez <strong>Cloud relay</strong>.</li><li>Activez <strong>Utiliser Cloud relay pour les scrobbles lorsque l’envoi direct est indisponible</strong>.</li><li>À la première utilisation, lisez l'avis sur les données et cliquez sur <strong>Accepter et conserver le relais de secours</strong>. Le secours ne démarre pas avant cette validation.</li></ol><p>Vous pouvez désactiver l'option à tout moment afin d'exiger uniquement la livraison directe.</p>",
       dataTitle: "Ce que reçoit le relay",
       dataBody: `<p>Uniquement quand la livraison directe est indisponible, les métadonnées des titres terminés et la clé de session Last.fm sont envoyées par HTTPS au Cloudflare Worker exploité par le développeur, puis transmises à Last.fm.</p><p>Le relay ne conserve volontairement ni historique d'écoute, ni clé de session, ni corps de requête. Cloudflare peut traiter l'adresse IP et les métadonnées techniques en tant que fournisseur d'infrastructure. La description complète se trouve dans la <a href="/privacy-policy" data-locale-link>Politique de confidentialité</a>.</p>`,
       batchingTitle: "Lots et récupération automatique",
-      batchingBody: `<p>Les scrobbles de secours sont mis en file et généralement envoyés par lot après 10 titres ou 30 minutes. Cela réduit le trafic via le Worker. Le panneau les marque <strong>Relay</strong> et les laisse visibles dans la file.</p><p>YM Bridge vérifie régulièrement l'accès direct à Last.fm. Quand il revient, les nouvelles livraisons repassent automatiquement par la voie directe sans supprimer le réglage relay.</p>`,
+      batchingBody: "<p>Les scrobbles de secours sont mis en file et généralement envoyés par lot après 10 titres ou 30 minutes. Cela réduit le trafic via le Worker. Le panneau les marque <strong>Relais</strong> et les laisse visibles dans la file.</p><p>YM Bridge vérifie régulièrement l'accès direct à Last.fm. Quand il revient, les nouvelles livraisons repassent automatiquement par la voie directe sans supprimer le réglage relay.</p>",
       checkTitle: "Vérifiez le fonctionnement",
-      checkBody: `<ul><li>Ouvrez le panneau latéral et consultez <strong>Delivery target</strong>.</li><li>Ouvrez <strong>View queue</strong> pour voir Relay, Retry ou Failed.</li><li>Si un lot reste après son échéance, cliquez une fois sur <strong>Retry</strong> et consultez l'erreur actualisée.</li><li>La mention Last.fm <strong>connected</strong> confirme une session enregistrée, mais ne prouve pas à elle seule que l'API directe est accessible depuis le réseau actuel.</li></ul>`
+      checkBody: "<ul><li>Ouvrez le panneau latéral et consultez <strong>Destination d’envoi</strong>.</li><li>Ouvrez <strong>Voir la file</strong> pour voir Relais, Réessayer ou Échec.</li><li>Si un lot reste après son échéance, cliquez une fois sur <strong>Réessayer l’envoi</strong> et consultez l'erreur actualisée.</li><li>La mention Last.fm <strong>connecté</strong> confirme une session enregistrée, mais ne prouve pas à elle seule que l'API directe est accessible depuis le réseau actuel.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Réparer les scrobbles Last.fm et relancer la file | YM Bridge",
@@ -1420,15 +1608,17 @@
       intro: "La file rend les retards de livraison Last.fm visibles au lieu de perdre silencieusement des titres. Son état distingue l'écoute en cours d'un élément qui nécessite vraiment une action.",
       imageAlt: "Panneau latéral YM Bridge avec état du scrobbling, file et outils",
       normalTitle: "Quand une file vide est normale",
-      normalBody: `<p>Le titre actuel est traité en direct et n'a pas à rester dans la file visible. Le message <strong>Queue is empty. Current playback is being handled live.</strong> indique donc un état sain.</p><p>Consultez <strong>Last delivery</strong> et vos titres récents Last.fm pour confirmer une livraison terminée. Le titre en cours ne doit pas apparaître immédiatement comme scrobble achevé.</p>`,
+      normalBody: "<p>Le titre actuel est traité en direct et n'a pas à rester dans la file visible. Le message <strong>La file est vide. La lecture actuelle est traitée en direct.</strong> indique donc un état sain.</p><p>Consultez <strong>Envoyé</strong> et vos titres récents Last.fm pour confirmer une livraison terminée. Le titre en cours ne doit pas apparaître immédiatement comme scrobble achevé.</p>",
       statesTitle: "Lisez les états de la file",
-      statesBody: `<ul><li><strong>Pending</strong>: le titre attend de devenir admissible ou le prochain passage.</li><li><strong>Relay</strong>: la livraison directe était indisponible et l'élément attend le lot de secours.</li><li><strong>Retry</strong>: une tentative a échoué et l'extension en a planifié une autre.</li><li><strong>Failed</strong>: une tentative manuelle est nécessaire ou l'élément peut être supprimé avec <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>En attente</strong>: le titre attend de devenir admissible ou le prochain passage.</li><li><strong>Relais</strong>: la livraison directe était indisponible et l'élément attend le lot de secours.</li><li><strong>Réessayer</strong>: une tentative a échoué et l'extension en a planifié une autre.</li><li><strong>Échec</strong>: une tentative manuelle est nécessaire ou l'élément peut être supprimé avec <strong>Effacer les échecs</strong>.</li></ul>",
       retryTitle: "Relancez sans risque",
-      retryBody: `<ol><li>Ouvrez <strong>View queue</strong>.</li><li>Cliquez une fois sur <strong>Retry</strong>. L'extension exécute immédiatement les livraisons admissibles et actualise chaque état.</li><li>Attendez le résultat. Si la voie réseau reste indisponible, des clics répétés ne peuvent pas la réparer.</li><li>Utilisez <strong>Clear failed</strong> uniquement pour abandonner les éléments en échec. Cela ne reconnecte pas Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Ouvrez <strong>Voir la file</strong>.</li><li>Cliquez une fois sur <strong>Réessayer l’envoi</strong>. L'extension exécute immédiatement les livraisons admissibles et actualise chaque état.</li><li>Attendez le résultat. Si la voie réseau reste indisponible, des clics répétés ne peuvent pas la réparer.</li><li>Utilisez <strong>Effacer les échecs</strong> uniquement pour abandonner les éléments en échec. Cela ne reconnecte pas Last.fm.</li></ol><p>Ces entrées appartiennent à un autre compte Last.fm. Connectez-vous au compte d’origine.</p>",
       diagnoseTitle: "Diagnostiquez la voie de livraison",
-      diagnoseBody: `<p>Vérifiez les trois zones en haut du panneau: <strong>Last.fm</strong>, <strong>Yandex Music</strong> et <strong>Scrobble queue</strong>. Lisez ensuite <strong>Delivery target</strong> sous le titre actuel.</p><ul><li><strong>direct to Last.fm</strong> signifie que la voie directe du navigateur est active.</li><li><strong>Cloud relay</strong> indique une livraison de secours active ou la constitution d'un lot.</li><li><strong>connected</strong> confirme une session Last.fm enregistrée. Les requêtes directes de profil ou de statistiques peuvent néanmoins rester bloquées par le réseau.</li></ul>`,
+      diagnoseBody: "<p>Vérifiez les trois zones en haut du panneau: <strong>Last.fm</strong>, <strong>Yandex Music</strong> et <strong>Scrobbling</strong>. Lisez ensuite <strong>Destination d’envoi</strong> sous le titre actuel.</p><ul><li><strong>directement vers Last.fm</strong> signifie que la voie directe du navigateur est active.</li><li><strong>Cloud relay</strong> indique une livraison de secours active ou la constitution d'un lot.</li><li><strong>connecté</strong> confirme une session Last.fm enregistrée. Les requêtes directes de profil ou de statistiques peuvent néanmoins rester bloquées par le réseau.</li></ul>",
       controlsTitle: "Réparez les données ou commandes obsolètes",
-      controlsBody: `<p>Si le titre, la pochette ou la lecture ne suivent plus Yandex Music, le problème précède Last.fm. Ouvrez <strong>Tools</strong>, choisissez <strong>Settings</strong>, lancez <strong>Control health</strong>, puis utilisez <strong>Repair controls</strong>. Rechargez l'onglet Yandex Music si le contrôle signale encore des hooks obsolètes.</p><p>Pour demander de l'aide, utilisez <strong>Copy diagnostics</strong> et retirez ce que vous ne souhaitez pas partager. Ne publiez jamais un mot de passe ou une clé de session Last.fm.</p>`
+      controlsBody: "<p>Dans le panneau latéral complet, ouvrez « <strong>Outils → Actions rapides → État des commandes</strong> ». Cliquez sur « <strong>Lancer les vérifications</strong> », puis « <strong>Réparer les commandes</strong> ». Si nécessaire, rechargez l’onglet Yandex Music.</p><p>Pour demander de l'aide, utilisez <strong>Copier le diagnostic</strong> et retirez ce que vous ne souhaitez pas partager. Ne publiez jamais un mot de passe ou une clé de session Last.fm.</p>",
+      playbackTitle: "File d’attente de lecture",
+      playbackBody: "<p>Choisissez « <strong>Afficher la file d’attente de lecture</strong> » pour écouter ou évaluer un morceau. Cliquez sur ⋯ pour le lire ensuite ou l’ajouter à une playlist. La file est indisponible pendant les publicités, la radio FM et les flux génératifs.</p><p>Cliquez sur l’icône de scrobbling en haut du panneau latéral pour voir les envois en attente vers Last.fm. Survolez les icônes pour en savoir plus. Les prochains morceaux ont leur propre file.</p>"
     }
   },
   pl: {
@@ -1451,7 +1641,11 @@
     },
     support: {
       guidesTitle: "Poradniki krok po kroku",
-      guidesBody: "Szczegółowe instrukcje pomogą skonfigurować konto, awaryjną sieć i diagnostykę kolejki."
+      guidesBody: "Szczegółowe instrukcje pomogą skonfigurować konto, awaryjną sieć i diagnostykę kolejki.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "W sekcji „<strong>Narzędzia</strong>” wybierz usługę. Chrome prosi o dostęp do każdej witryny osobno. Przy otwartej karcie możesz wstrzymać odtwarzanie, przewinąć o 15 sekund lub zmienić prędkość, jeśli usługa na to pozwala. Książki i filmy nie są wysyłane do Last.fm.",
+      controlsBody: "W pełnym panelu bocznym otwórz „<strong>Narzędzia → Szybkie akcje → Stan sterowania</strong>”. Kliknij „<strong>Uruchom sprawdzanie</strong>”, potem „<strong>Napraw sterowanie</strong>”. W razie potrzeby odśwież kartę Yandex Music.",
+      filesBody: "Otwórz „<strong>Narzędzia → Ustawienia → OBS / eksport</strong>”. Kliknij „<strong>Wybierz folder</strong>”, wskaż oddzielny folder, wybierz formaty i włącz „<strong>Zapisuj pliki aktualnego utworu</strong>”. Włącz utwór, kliknij „<strong>Zapisz bieżący utwór teraz</strong>” i sprawdź pliki."
     },
     "guide-install": {
       metaTitle: "Połącz Yandex Music z Last.fm | YM Bridge",
@@ -1463,11 +1657,11 @@
       beforeTitle: "Przed rozpoczęciem",
       beforeBody: `<ul><li>Używaj Chrome i pozostaw Yandex Music otwarty w karcie.</li><li>Zainstaluj YM Bridge z Chrome Web Store.</li><li>Przygotuj konto Last.fm. Companion dla Windows nie jest potrzebny do scrobblingu.</li></ul>`,
       connectTitle: "Połącz konto Last.fm",
-      connectBody: `<ol><li>Otwórz panel boczny YM Bridge, rozwiń <strong>Tools</strong>, wybierz <strong>Settings</strong>, a następnie <strong>Extension settings</strong>.</li><li>W sekcji <strong>Last.fm setup</strong> kliknij <strong>Connect Last.fm</strong>.</li><li>Zatwierdź dostęp w Last.fm. Rozszerzenie zapisze zwrócony klucz sesji w pamięci rozszerzenia Chrome.</li><li>Wróć do panelu i sprawdź, czy Last.fm ma stan <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>W pełnym panelu bocznym kliknij ikonę Last.fm u góry i wybierz „<strong>Połącz Last.fm</strong>”. Zezwól na dostęp w Last.fm. Najedź na ikonę, aby sprawdzić połączenie.</p>",
       verifyTitle: "Sprawdź dostarczanie",
-      verifyBody: `<p>Uruchom utwór w Yandex Music i otwórz panel boczny. Powinny pojawić się tytuł, wykonawca i cel dostarczania. Przy normalnym dostępie sieciowym widnieje <strong>direct to Last.fm</strong>.</p><p>Pusta kolejka może być prawidłowa, gdy bieżący utwór jest obsługiwany na żywo. Po wysłaniu kwalifikującego się odsłuchania aktualizuje się <strong>Last delivery</strong>, a utwór trafia do historii Last.fm.</p>`,
+      verifyBody: "<p>Uruchom utwór w Yandex Music i otwórz panel boczny. Powinny pojawić się tytuł, wykonawca i cel dostarczania. Przy normalnym dostępie sieciowym widnieje <strong>bezpośrednio do Last.fm</strong>.</p><p>Pusta kolejka może być prawidłowa, gdy bieżący utwór jest obsługiwany na żywo. Po wysłaniu kwalifikującego się odsłuchania aktualizuje się <strong>Wysłano</strong>, a utwór trafia do historii Last.fm.</p>",
       alternativeTitle: "Gdy zwykłe logowanie jest niedostępne",
-      alternativeBody: `<p>Najpierw użyj <strong>Connect Last.fm</strong>. Jeśli bezpośrednie API uwierzytelniania jest niedostępne, YM Bridge może dokończyć wymianę zatwierdzonego tokenu przez swoją usługę.</p><p>Alternatywny formularz z nazwą lub e-mailem i hasłem działa dopiero po kliknięciu przycisku logowania. Dane są wysyłane raz przez HTTPS w celu uzyskania klucza sesji Last.fm; hasło jest usuwane z formularza, nie jest zapisywane przez rozszerzenie ani celowo rejestrowane przez relay. Pełny przepływ opisuje <a href="/privacy-policy" data-locale-link>Polityka prywatności</a>.</p>`
+      alternativeBody: "<p>Po przekroczeniu czasu oczekiwania YM Bridge spróbuje dokończyć logowanie za pomocą własnej usługi. Logowanie nie włącza wysyłania zapasowego.</p><p>Alternatywny formularz z nazwą lub e-mailem i hasłem działa dopiero po kliknięciu przycisku logowania. Dane są wysyłane raz przez HTTPS w celu uzyskania klucza sesji Last.fm; hasło jest usuwane z formularza, nie jest zapisywane przez rozszerzenie ani celowo rejestrowane przez relay. Pełny przepływ opisuje <a href=\"/privacy-policy\" data-locale-link>Polityka prywatności</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay Last.fm dla Yandex Music | YM Bridge",
@@ -1477,15 +1671,15 @@
       intro: "Cloud relay to opcjonalna ścieżka awaryjna dla sieci bez bezpośredniego dostępu do API Last.fm. Włączenie jej nie zastępuje zwykłego dostarczania bezpośredniego.",
       imageAlt: "Ustawienia Cloud relay i Last.fm w YM Bridge",
       directTitle: "Dostarczanie bezpośrednie ma pierwszeństwo",
-      directBody: `<p>Opcja <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> działa dosłownie: YM Bridge najpierw próbuje API Last.fm bezpośrednio z Chrome. Relay otrzymuje scrobble dopiero po odpowiednim błędzie połączenia bezpośredniego.</p><p>Gdy dostęp bezpośredni działa, panel pokazuje <strong>Delivery target: direct to Last.fm</strong>, a relay nie jest używany dla tych scrobbli.</p>`,
+      directBody: "<p>Opcja <strong>Używaj przekaźnika w chmurze do scrobbli, gdy bezpośrednie wysyłanie jest niedostępne</strong> działa dosłownie: YM Bridge najpierw próbuje API Last.fm bezpośrednio z Chrome. Relay otrzymuje scrobble dopiero po odpowiednim błędzie połączenia bezpośredniego.</p><p>Gdy dostęp bezpośredni działa, panel pokazuje <strong>Cel wysyłania · bezpośrednio do Last.fm</strong>, a relay nie jest używany dla tych scrobbli.</p>",
       enableTitle: "Włącz ścieżkę awaryjną",
-      enableBody: `<ol><li>Otwórz <strong>Extension settings</strong> i znajdź <strong>Cloud relay</strong>.</li><li>Włącz <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>Przy pierwszym użyciu przeczytaj informację o danych i kliknij <strong>Accept and keep relay fallback</strong>. Do czasu akceptacji dostarczanie awaryjne nie ruszy.</li></ol><p>Opcję można wyłączyć w dowolnym momencie, aby wymagać wyłącznie połączenia bezpośredniego.</p>`,
+      enableBody: "<ol><li>Otwórz <strong>Narzędzia → Ustawienia → Last.fm</strong> i znajdź <strong>Przekaźnik w chmurze</strong>.</li><li>Włącz <strong>Używaj przekaźnika w chmurze do scrobbli, gdy bezpośrednie wysyłanie jest niedostępne</strong>.</li><li>Przy pierwszym użyciu przeczytaj informację o danych i kliknij <strong>Zaakceptuj i zachowaj przekaźnik zapasowy</strong>. Do czasu akceptacji dostarczanie awaryjne nie ruszy.</li></ol><p>Opcję można wyłączyć w dowolnym momencie, aby wymagać wyłącznie połączenia bezpośredniego.</p>",
       dataTitle: "Jakie dane otrzymuje relay",
       dataBody: `<p>Tylko gdy dostarczanie bezpośrednie jest niedostępne, metadane ukończonych utworów i klucz sesji Last.fm są wysyłane przez HTTPS do Cloudflare Worker obsługiwanego przez dewelopera, a następnie do Last.fm.</p><p>Relay celowo nie przechowuje historii, kluczy sesji ani treści żądań. Cloudflare może przetwarzać adres IP i techniczne metadane jako dostawca infrastruktury. Pełny opis zawiera <a href="/privacy-policy" data-locale-link>Polityka prywatności</a>.</p>`,
       batchingTitle: "Pakiety i automatyczny powrót",
-      batchingBody: `<p>Awaryjne scrobble trafiają do kolejki i zwykle są wysyłane pakietem po 10 utworach lub 30 minutach. Ogranicza to ruch przez Worker. Panel oznacza je jako <strong>Relay</strong> i pokazuje w kolejce.</p><p>YM Bridge okresowo sprawdza bezpośredni dostęp do Last.fm. Gdy dostęp wraca, nowe dostawy automatycznie przechodzą na ścieżkę bezpośrednią bez usuwania ustawienia relay.</p>`,
+      batchingBody: "<p>Awaryjne scrobble trafiają do kolejki i zwykle są wysyłane pakietem po 10 utworach lub 30 minutach. Ogranicza to ruch przez Worker. Panel oznacza je jako <strong>Przekaźnik</strong> i pokazuje w kolejce.</p><p>YM Bridge okresowo sprawdza bezpośredni dostęp do Last.fm. Gdy dostęp wraca, nowe dostawy automatycznie przechodzą na ścieżkę bezpośrednią bez usuwania ustawienia relay.</p>",
       checkTitle: "Sprawdź działanie",
-      checkBody: `<ul><li>Otwórz panel boczny i odczytaj <strong>Delivery target</strong>.</li><li>Otwórz <strong>View queue</strong>, aby zobaczyć Relay, Retry lub Failed.</li><li>Jeśli pakiet pozostaje po terminie, kliknij raz <strong>Retry</strong> i sprawdź zaktualizowany błąd.</li><li>Stan Last.fm <strong>connected</strong> potwierdza zapisaną sesję, ale sam nie dowodzi dostępności bezpośredniego API w bieżącej sieci.</li></ul>`
+      checkBody: "<ul><li>Otwórz panel boczny i odczytaj <strong>Cel wysyłania</strong>.</li><li>Otwórz <strong>Pokaż kolejkę</strong>, aby zobaczyć Przekaźnik, Ponów lub Nieudane.</li><li>Jeśli pakiet pozostaje po terminie, kliknij raz <strong>Ponów wysyłanie</strong> i sprawdź zaktualizowany błąd.</li><li>Stan Last.fm <strong>połączono</strong> potwierdza zapisaną sesję, ale sam nie dowodzi dostępności bezpośredniego API w bieżącej sieci.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Napraw scrobble Last.fm i ponów kolejkę | YM Bridge",
@@ -1495,15 +1689,17 @@
       intro: "Kolejka pokazuje opóźnione dostarczanie do Last.fm zamiast po cichu gubić utwory. Jej stan odróżnia bieżący odsłuch od elementu wymagającego działania.",
       imageAlt: "Panel boczny YM Bridge ze stanem scrobblingu, kolejką i narzędziami",
       normalTitle: "Kiedy pusta kolejka jest prawidłowa",
-      normalBody: `<p>Bieżący utwór jest obsługiwany na żywo i nie musi pozostawać w widocznej kolejce. Komunikat <strong>Queue is empty. Current playback is being handled live.</strong> oznacza więc prawidłowy stan.</p><p>Sprawdź <strong>Last delivery</strong> i ostatnie utwory Last.fm, aby potwierdzić zakończone dostarczenie. Aktualnie odtwarzany utwór nie pojawi się od razu jako ukończony scrobble.</p>`,
+      normalBody: "<p>Bieżący utwór jest obsługiwany na żywo i nie musi pozostawać w widocznej kolejce. Komunikat <strong>Kolejka jest pusta. Bieżące odtwarzanie jest obsługiwane na żywo.</strong> oznacza więc prawidłowy stan.</p><p>Sprawdź <strong>Wysłano</strong> i ostatnie utwory Last.fm, aby potwierdzić zakończone dostarczenie. Aktualnie odtwarzany utwór nie pojawi się od razu jako ukończony scrobble.</p>",
       statesTitle: "Odczytaj stany kolejki",
-      statesBody: `<ul><li><strong>Pending</strong>: utwór czeka na spełnienie warunku lub następny cykl dostarczania.</li><li><strong>Relay</strong>: bezpośrednia dostawa była niedostępna, element czeka na pakiet awaryjny.</li><li><strong>Retry</strong>: wcześniejsza próba nie powiodła się i rozszerzenie zaplanowało kolejną.</li><li><strong>Failed</strong>: potrzebna jest ręczna próba albo usunięcie przez <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>Oczekuje</strong>: utwór czeka na spełnienie warunku lub następny cykl dostarczania.</li><li><strong>Przekaźnik</strong>: bezpośrednia dostawa była niedostępna, element czeka na pakiet awaryjny.</li><li><strong>Ponów</strong>: wcześniejsza próba nie powiodła się i rozszerzenie zaplanowało kolejną.</li><li><strong>Nieudane</strong>: potrzebna jest ręczna próba albo usunięcie przez <strong>Usuń nieudane</strong>.</li></ul>",
       retryTitle: "Ponów bezpiecznie",
-      retryBody: `<ol><li>Otwórz <strong>View queue</strong>.</li><li>Kliknij raz <strong>Retry</strong>. Rozszerzenie uruchomi kwalifikujące się zadania i zaktualizuje stany.</li><li>Poczekaj na wynik. Jeśli ścieżka sieciowa nadal nie działa, kolejne kliknięcia jej nie naprawią.</li><li>Używaj <strong>Clear failed</strong> tylko do odrzucenia błędnych elementów. Nie łączy to ponownie z Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Otwórz <strong>Pokaż kolejkę</strong>.</li><li>Kliknij raz <strong>Ponów wysyłanie</strong>. Rozszerzenie uruchomi kwalifikujące się zadania i zaktualizuje stany.</li><li>Poczekaj na wynik. Jeśli ścieżka sieciowa nadal nie działa, kolejne kliknięcia jej nie naprawią.</li><li>Używaj <strong>Usuń nieudane</strong> tylko do odrzucenia błędnych elementów. Nie łączy to ponownie z Last.fm.</li></ol><p>Te wpisy należą do innego konta Last.fm. Zaloguj się na pierwotne konto.</p>",
       diagnoseTitle: "Zdiagnozuj ścieżkę dostarczania",
-      diagnoseBody: `<p>Sprawdź u góry panelu <strong>Last.fm</strong>, <strong>Yandex Music</strong> i <strong>Scrobble queue</strong>, a następnie <strong>Delivery target</strong> pod bieżącym utworem.</p><ul><li><strong>direct to Last.fm</strong> oznacza aktywną bezpośrednią ścieżkę przeglądarki.</li><li><strong>Cloud relay</strong> oznacza aktywną ścieżkę awaryjną lub tworzenie pakietu.</li><li><strong>connected</strong> potwierdza zapisaną sesję Last.fm. Bezpośrednie żądania profilu lub statystyk nadal mogą być blokowane przez sieć.</li></ul>`,
+      diagnoseBody: "<p>Sprawdź u góry panelu <strong>Last.fm</strong>, <strong>Yandex Music</strong> i <strong>Scrobblowanie</strong>, a następnie <strong>Cel wysyłania</strong> pod bieżącym utworem.</p><ul><li><strong>bezpośrednio do Last.fm</strong> oznacza aktywną bezpośrednią ścieżkę przeglądarki.</li><li><strong>Przekaźnik w chmurze</strong> oznacza aktywną ścieżkę awaryjną lub tworzenie pakietu.</li><li><strong>połączono</strong> potwierdza zapisaną sesję Last.fm. Bezpośrednie żądania profilu lub statystyk nadal mogą być blokowane przez sieć.</li></ul>",
       controlsTitle: "Napraw nieaktualne dane lub sterowanie",
-      controlsBody: `<p>Jeśli tytuł, okładka lub stan odtwarzania przestają podążać za Yandex Music, problem występuje przed Last.fm. Otwórz <strong>Tools</strong>, wybierz <strong>Settings</strong>, uruchom <strong>Control health</strong>, a następnie <strong>Repair controls</strong>. Przeładuj kartę Yandex Music, jeśli test nadal zgłasza nieaktualne połączenie.</p><p>Przy zgłoszeniu użyj <strong>Copy diagnostics</strong> i usuń informacje, których nie chcesz udostępniać. Nigdy nie publikuj hasła ani klucza sesji Last.fm.</p>`
+      controlsBody: "<p>W pełnym panelu bocznym otwórz „<strong>Narzędzia → Szybkie akcje → Stan sterowania</strong>”. Kliknij „<strong>Uruchom sprawdzanie</strong>”, potem „<strong>Napraw sterowanie</strong>”. W razie potrzeby odśwież kartę Yandex Music.</p><p>Przy zgłoszeniu użyj <strong>Kopiuj diagnostykę</strong> i usuń informacje, których nie chcesz udostępniać. Nigdy nie publikuj hasła ani klucza sesji Last.fm.</p>",
+      playbackTitle: "Kolejka odtwarzania",
+      playbackBody: "<p>Wybierz „<strong>Pokaż kolejkę odtwarzania</strong>”, aby odtworzyć lub ocenić utwór. Kliknij ⋯, aby odtworzyć go jako następny lub dodać do playlisty. Kolejka jest niedostępna podczas reklam, radia FM i strumieni generatywnych.</p><p>Kliknij ikonę scrobblingu u góry panelu bocznego, aby zobaczyć wpisy oczekujące na wysłanie do Last.fm. Najedź na ikony, aby poznać szczegóły. Kolejne utwory mają osobną kolejkę.</p>"
     }
   },
   "pt-BR": {
@@ -1526,7 +1722,11 @@
     },
     support: {
       guidesTitle: "Guias passo a passo",
-      guidesBody: "Use os guias detalhados para configurar a conta, o fallback de rede e o diagnóstico da fila."
+      guidesBody: "Use os guias detalhados para configurar a conta, o fallback de rede e o diagnóstico da fila.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "Escolha um serviço em “<strong>Ferramentas</strong>”. O Chrome solicita acesso a cada site separadamente. Deixe a aba aberta para pausar, pular 15 segundos ou mudar a velocidade quando houver suporte. Livros e vídeos não são enviados ao Last.fm.",
+      controlsBody: "No painel lateral completo, abra “<strong>Ferramentas → Ações rápidas → Diagnóstico dos controles</strong>”. Clique em “<strong>Executar verificações</strong>” e depois em “<strong>Reparar controles</strong>”. Se necessário, recarregue a aba do Yandex Music.",
+      filesBody: "Abra “<strong>Ferramentas → Configurações → OBS / exportação</strong>”. Clique em “<strong>Escolher pasta</strong>”, escolha uma pasta exclusiva, selecione os formatos e ative “<strong>Gravar arquivos da faixa atual</strong>”. Toque uma faixa, clique em “<strong>Gravar a faixa atual agora</strong>” e confira os arquivos."
     },
     "guide-install": {
       metaTitle: "Conectar Yandex Music ao Last.fm | YM Bridge",
@@ -1538,11 +1738,11 @@
       beforeTitle: "Antes de começar",
       beforeBody: `<ul><li>Use o Chrome e mantenha o Yandex Music aberto em uma aba.</li><li>Instale o YM Bridge pela Chrome Web Store.</li><li>Tenha uma conta do Last.fm pronta. O companion do Windows não é necessário para scrobbling.</li></ul>`,
       connectTitle: "Conecte sua conta do Last.fm",
-      connectBody: `<ol><li>Abra o painel lateral do YM Bridge, expanda <strong>Tools</strong>, escolha <strong>Settings</strong> e abra <strong>Extension settings</strong>.</li><li>Em <strong>Last.fm setup</strong>, clique em <strong>Connect Last.fm</strong>.</li><li>Aprove o acesso no Last.fm. A extensão armazena a chave de sessão retornada no armazenamento do Chrome.</li><li>Volte ao painel e confirme que o Last.fm aparece como <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>No painel lateral completo, clique no ícone do Last.fm na parte superior e escolha “<strong>Conectar Last.fm</strong>”. Autorize o acesso no Last.fm. Passe o mouse sobre o ícone para conferir a conexão.</p>",
       verifyTitle: "Verifique a entrega",
-      verifyBody: `<p>Inicie uma faixa no Yandex Music e abra o painel lateral. Título, artista e destino de entrega devem aparecer. Com acesso normal à rede, o destino mostra <strong>direct to Last.fm</strong>.</p><p>Uma fila vazia pode ser normal enquanto a faixa atual é tratada ao vivo. Depois de enviar uma reprodução válida, <strong>Last delivery</strong> é atualizado e a faixa aparece no histórico do Last.fm.</p>`,
+      verifyBody: "<p>Inicie uma faixa no Yandex Music e abra o painel lateral. Título, artista e destino de entrega devem aparecer. Com acesso normal à rede, o destino mostra <strong>diretamente para o Last.fm</strong>.</p><p>Uma fila vazia pode ser normal enquanto a faixa atual é tratada ao vivo. Depois de enviar uma reprodução válida, <strong>Enviado</strong> é atualizado e a faixa aparece no histórico do Last.fm.</p>",
       alternativeTitle: "Se o login normal não estiver disponível",
-      alternativeBody: `<p>Tente primeiro <strong>Connect Last.fm</strong>. Se a API direta de autenticação não puder ser acessada, o YM Bridge pode concluir pelo serviço a troca do token aprovado.</p><p>O formulário alternativo com usuário ou e-mail e senha só é usado depois que você pressiona o botão. As credenciais são enviadas uma vez por HTTPS para obter uma chave de sessão do Last.fm; a senha é removida do formulário, não é salva pela extensão nem registrada intencionalmente pelo relay. Veja o fluxo completo na <a href="/privacy-policy" data-locale-link>Política de Privacidade</a>.</p>`
+      alternativeBody: "<p>Se o tempo de espera expirar, o YM Bridge tenta concluir o login pelo próprio serviço. Fazer login não ativa o envio alternativo.</p><p>O formulário alternativo com usuário ou e-mail e senha só é usado depois que você pressiona o botão. As credenciais são enviadas uma vez por HTTPS para obter uma chave de sessão do Last.fm; a senha é removida do formulário, não é salva pela extensão nem registrada intencionalmente pelo relay. Veja o fluxo completo na <a href=\"/privacy-policy\" data-locale-link>Política de Privacidade</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay do Last.fm para Yandex Music | YM Bridge",
@@ -1552,15 +1752,15 @@
       intro: "Cloud relay é um fallback opcional para redes que não alcançam diretamente a API do Last.fm. Ativá-lo não substitui a entrega direta normal.",
       imageAlt: "Configurações de Cloud relay e Last.fm no YM Bridge",
       directTitle: "A entrega direta continua em primeiro lugar",
-      directBody: `<p>A opção <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> é literal: o YM Bridge tenta primeiro a API do Last.fm pelo Chrome. O relay só recebe scrobbles após uma falha direta de rede compatível com fallback.</p><p>Quando o acesso direto funciona, o painel mostra <strong>Delivery target: direct to Last.fm</strong> e o relay não é usado nesses scrobbles.</p>`,
+      directBody: "<p>A opção <strong>Usar o Cloud relay para scrobbles quando o envio direto estiver indisponível</strong> é literal: o YM Bridge tenta primeiro a API do Last.fm pelo Chrome. O relay só recebe scrobbles após uma falha direta de rede compatível com fallback.</p><p>Quando o acesso direto funciona, o painel mostra <strong>Destino do envio · diretamente para o Last.fm</strong> e o relay não é usado nesses scrobbles.</p>",
       enableTitle: "Ative o fallback",
-      enableBody: `<ol><li>Abra <strong>Extension settings</strong> e encontre <strong>Cloud relay</strong>.</li><li>Ative <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>No primeiro uso, leia o aviso sobre dados e pressione <strong>Accept and keep relay fallback</strong>. O fallback não começa antes dessa aceitação.</li></ol><p>Você pode desativar a opção a qualquer momento para exigir somente a entrega direta.</p>`,
+      enableBody: "<ol><li>Abra <strong>Ferramentas → Configurações → Last.fm</strong> e encontre <strong>Cloud relay</strong>.</li><li>Ative <strong>Usar o Cloud relay para scrobbles quando o envio direto estiver indisponível</strong>.</li><li>No primeiro uso, leia o aviso sobre dados e pressione <strong>Aceitar e manter o relay como alternativa</strong>. O fallback não começa antes dessa aceitação.</li></ol><p>Você pode desativar a opção a qualquer momento para exigir somente a entrega direta.</p>",
       dataTitle: "O que o relay recebe",
       dataBody: `<p>Somente quando a entrega direta está indisponível, os metadados das faixas concluídas e a chave de sessão do Last.fm são enviados por HTTPS ao Cloudflare Worker operado pelo desenvolvedor e encaminhados ao Last.fm.</p><p>O relay não retém intencionalmente histórico, chaves de sessão nem corpos de solicitação. A Cloudflare pode processar o endereço IP e metadados técnicos como provedora de infraestrutura. A descrição completa está na <a href="/privacy-policy" data-locale-link>Política de Privacidade</a>.</p>`,
       batchingTitle: "Lotes e recuperação automática",
-      batchingBody: `<p>Os scrobbles de fallback entram na fila e normalmente são enviados em lote após 10 faixas ou 30 minutos. Isso reduz o tráfego pelo Worker. O painel marca esses itens como <strong>Relay</strong> e os mantém visíveis na fila.</p><p>O YM Bridge verifica periodicamente o acesso direto ao Last.fm. Quando ele volta, novas entregas retornam automaticamente ao caminho direto sem remover a opção de relay.</p>`,
+      batchingBody: "<p>Os scrobbles de fallback entram na fila e normalmente são enviados em lote após 10 faixas ou 30 minutos. Isso reduz o tráfego pelo Worker. O painel marca esses itens como <strong>Relay</strong> e os mantém visíveis na fila.</p><p>O YM Bridge verifica periodicamente o acesso direto ao Last.fm. Quando ele volta, novas entregas retornam automaticamente ao caminho direto sem remover a opção de relay.</p>",
       checkTitle: "Verifique o funcionamento",
-      checkBody: `<ul><li>Abra o painel lateral e leia <strong>Delivery target</strong>.</li><li>Abra <strong>View queue</strong> para ver Relay, Retry ou Failed.</li><li>Se um lote continuar depois do prazo, pressione <strong>Retry</strong> uma vez e examine o erro atualizado.</li><li>O rótulo <strong>connected</strong> confirma uma sessão salva do Last.fm, mas não prova sozinho que a API direta está acessível na rede atual.</li></ul>`
+      checkBody: "<ul><li>Abra o painel lateral e leia <strong>Destino do envio</strong>.</li><li>Abra <strong>Ver fila</strong> para ver Relay, Tentar novamente ou Falha.</li><li>Se um lote continuar depois do prazo, pressione <strong>Tentar enviar novamente</strong> uma vez e examine o erro atualizado.</li><li>O rótulo <strong>conectado</strong> confirma uma sessão salva do Last.fm, mas não prova sozinho que a API direta está acessível na rede atual.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Corrigir scrobbles do Last.fm e repetir a fila | YM Bridge",
@@ -1570,15 +1770,17 @@
       intro: "A fila torna atrasos de entrega ao Last.fm visíveis em vez de perder faixas em silêncio. O estado separa uma reprodução atual de um item que precisa de atenção.",
       imageAlt: "Painel lateral do YM Bridge com estado, fila e ferramentas de scrobbling",
       normalTitle: "Quando uma fila vazia é normal",
-      normalBody: `<p>A faixa atual é tratada ao vivo e não precisa permanecer na fila visível. Por isso, <strong>Queue is empty. Current playback is being handled live.</strong> indica um estado saudável.</p><p>Use <strong>Last delivery</strong> e as faixas recentes do Last.fm para confirmar uma entrega concluída. A faixa atual não aparece imediatamente como scrobble concluído.</p>`,
+      normalBody: "<p>A faixa atual é tratada ao vivo e não precisa permanecer na fila visível. Por isso, <strong>A fila está vazia. A reprodução atual é processada ao vivo.</strong> indica um estado saudável.</p><p>Use <strong>Enviado</strong> e as faixas recentes do Last.fm para confirmar uma entrega concluída. A faixa atual não aparece imediatamente como scrobble concluído.</p>",
       statesTitle: "Leia os estados da fila",
-      statesBody: `<ul><li><strong>Pending</strong>: a faixa aguarda ficar válida ou a próxima passagem de entrega.</li><li><strong>Relay</strong>: a entrega direta estava indisponível e o item espera o lote de fallback.</li><li><strong>Retry</strong>: uma tentativa anterior falhou e a extensão programou outra.</li><li><strong>Failed</strong>: é necessária outra tentativa manual ou o item pode ser removido com <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>Pendente</strong>: a faixa aguarda ficar válida ou a próxima passagem de entrega.</li><li><strong>Relay</strong>: a entrega direta estava indisponível e o item espera o lote de fallback.</li><li><strong>Tentar novamente</strong>: uma tentativa anterior falhou e a extensão programou outra.</li><li><strong>Falha</strong>: é necessária outra tentativa manual ou o item pode ser removido com <strong>Limpar falhas</strong>.</li></ul>",
       retryTitle: "Repita com segurança",
-      retryBody: `<ol><li>Abra <strong>View queue</strong>.</li><li>Pressione <strong>Retry</strong> uma vez. A extensão executa as entregas válidas e atualiza cada estado.</li><li>Espere o resultado. Se o caminho de rede continuar indisponível, cliques repetidos não podem corrigi-lo.</li><li>Use <strong>Clear failed</strong> apenas para descartar itens com falha. Isso não reconecta o Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Abra <strong>Ver fila</strong>.</li><li>Pressione <strong>Tentar enviar novamente</strong> uma vez. A extensão executa as entregas válidas e atualiza cada estado.</li><li>Espere o resultado. Se o caminho de rede continuar indisponível, cliques repetidos não podem corrigi-lo.</li><li>Use <strong>Limpar falhas</strong> apenas para descartar itens com falha. Isso não reconecta o Last.fm.</li></ol><p>Estes registros pertencem a outra conta do Last.fm. Entre na conta original.</p>",
       diagnoseTitle: "Diagnostique o caminho de entrega",
-      diagnoseBody: `<p>Confira no topo do painel <strong>Last.fm</strong>, <strong>Yandex Music</strong> e <strong>Scrobble queue</strong>. Depois leia <strong>Delivery target</strong> abaixo da faixa atual.</p><ul><li><strong>direct to Last.fm</strong> indica que o caminho direto do navegador está ativo.</li><li><strong>Cloud relay</strong> indica fallback ativo ou formação de lote.</li><li><strong>connected</strong> confirma uma sessão salva do Last.fm. Solicitações diretas de perfil ou estatísticas ainda podem estar bloqueadas pela rede.</li></ul>`,
+      diagnoseBody: "<p>Confira no topo do painel <strong>Last.fm</strong>, <strong>Yandex Music</strong> e <strong>Scrobbling</strong>. Depois leia <strong>Destino do envio</strong> abaixo da faixa atual.</p><ul><li><strong>diretamente para o Last.fm</strong> indica que o caminho direto do navegador está ativo.</li><li><strong>Cloud relay</strong> indica fallback ativo ou formação de lote.</li><li><strong>conectado</strong> confirma uma sessão salva do Last.fm. Solicitações diretas de perfil ou estatísticas ainda podem estar bloqueadas pela rede.</li></ul>",
       controlsTitle: "Repare dados ou controles desatualizados",
-      controlsBody: `<p>Se título, capa ou reprodução deixarem de acompanhar o Yandex Music, o problema começa antes do Last.fm. Abra <strong>Tools</strong>, escolha <strong>Settings</strong>, execute <strong>Control health</strong> e use <strong>Repair controls</strong>. Recarregue a aba do Yandex Music se a verificação ainda indicar hooks desatualizados.</p><p>Ao pedir ajuda, use <strong>Copy diagnostics</strong> e remova o que não quiser compartilhar. Nunca publique senha ou chave de sessão do Last.fm.</p>`
+      controlsBody: "<p>No painel lateral completo, abra “<strong>Ferramentas → Ações rápidas → Diagnóstico dos controles</strong>”. Clique em “<strong>Executar verificações</strong>” e depois em “<strong>Reparar controles</strong>”. Se necessário, recarregue a aba do Yandex Music.</p><p>Ao pedir ajuda, use <strong>Copiar diagnóstico</strong> e remova o que não quiser compartilhar. Nunca publique senha ou chave de sessão do Last.fm.</p>",
+      playbackTitle: "Fila de reprodução",
+      playbackBody: "<p>Clique em “<strong>Mostrar fila de reprodução</strong>” para ouvir ou avaliar uma faixa. Em ⋯, coloque a faixa como próxima ou adicione-a a uma playlist. A fila não está disponível em anúncios, rádio FM e transmissões generativas.</p><p>Clique no ícone de scrobbling no topo do painel lateral para ver os envios pendentes ao Last.fm. Passe o mouse sobre os ícones para ver os detalhes. As próximas músicas ficam em outra fila.</p>"
     }
   },
   ro: {
@@ -1601,7 +1803,11 @@
     },
     support: {
       guidesTitle: "Ghiduri pas cu pas",
-      guidesBody: "Folosește ghidurile detaliate pentru configurarea contului, rezerva de rețea și diagnosticarea listei."
+      guidesBody: "Folosește ghidurile detaliate pentru configurarea contului, rezerva de rețea și diagnosticarea listei.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "Alege serviciul în „<strong>Instrumente</strong>”. Chrome cere acces separat pentru fiecare site. Lasă fila deschisă pentru pauză, salt de 15 secunde sau schimbarea vitezei, unde sunt disponibile. Cărțile și videoclipurile nu se trimit la Last.fm.",
+      controlsBody: "În panoul lateral complet, deschide „<strong>Instrumente → Acțiuni rapide → Starea comenzilor</strong>”. Apasă „<strong>Rulează verificările</strong>”, apoi „<strong>Repară comenzile</strong>”. Dacă e nevoie, reîncarcă fila Yandex Music.",
+      filesBody: "Deschide „<strong>Instrumente → Setări → OBS / export</strong>”. Apasă „<strong>Alege dosarul</strong>”, alege un dosar dedicat, selectează formatele și activează „<strong>Scrie fișierele redării curente</strong>”. Pornește o piesă, apasă „<strong>Scrie acum piesa curentă</strong>” și verifică fișierele."
     },
     "guide-install": {
       metaTitle: "Conectează Yandex Music la Last.fm | YM Bridge",
@@ -1613,11 +1819,11 @@
       beforeTitle: "Înainte de a începe",
       beforeBody: `<ul><li>Folosește Chrome și păstrează Yandex Music deschis într-o filă.</li><li>Instalează YM Bridge din Chrome Web Store.</li><li>Pregătește un cont Last.fm. Companion-ul Windows nu este necesar pentru scrobbling.</li></ul>`,
       connectTitle: "Conectează contul Last.fm",
-      connectBody: `<ol><li>Deschide panoul lateral YM Bridge, extinde <strong>Tools</strong>, alege <strong>Settings</strong>, apoi <strong>Extension settings</strong>.</li><li>În <strong>Last.fm setup</strong>, apasă <strong>Connect Last.fm</strong>.</li><li>Aprobă accesul în Last.fm. Extensia salvează cheia de sesiune în spațiul de stocare Chrome.</li><li>Revino în panou și confirmă că Last.fm apare ca <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>În panoul lateral complet, apasă pictograma Last.fm de sus și alege „<strong>Conectează Last.fm</strong>”. Aprobă accesul pe Last.fm. Treci cu mouse-ul peste pictogramă ca să verifici conexiunea.</p>",
       verifyTitle: "Verifică livrarea",
-      verifyBody: `<p>Pornește o piesă în Yandex Music și deschide panoul lateral. Trebuie să apară titlul, artistul și ținta livrării. Cu acces normal la rețea, ținta este <strong>direct to Last.fm</strong>.</p><p>O listă goală poate fi normală cât timp piesa curentă este procesată live. După trimiterea unei ascultări eligibile, <strong>Last delivery</strong> se actualizează și piesa apare în istoricul Last.fm.</p>`,
+      verifyBody: "<p>Pornește o piesă în Yandex Music și deschide panoul lateral. Trebuie să apară titlul, artistul și ținta livrării. Cu acces normal la rețea, ținta este <strong>direct către Last.fm</strong>.</p><p>O listă goală poate fi normală cât timp piesa curentă este procesată live. După trimiterea unei ascultări eligibile, <strong>Trimis</strong> se actualizează și piesa apare în istoricul Last.fm.</p>",
       alternativeTitle: "Dacă autentificarea normală nu este disponibilă",
-      alternativeBody: `<p>Încearcă mai întâi <strong>Connect Last.fm</strong>. Dacă API-ul direct de autentificare nu este accesibil, YM Bridge poate finaliza schimbul tokenului aprobat prin serviciul său.</p><p>Formularul alternativ cu nume sau e-mail și parolă rulează numai după apăsarea butonului. Datele sunt trimise o singură dată prin HTTPS pentru o cheie de sesiune Last.fm; parola este ștearsă din formular, nu este salvată de extensie și nu este jurnalizată intenționat de relay. Fluxul complet este în <a href="/privacy-policy" data-locale-link>Politica de confidențialitate</a>.</p>`
+      alternativeBody: "<p>Dacă expiră timpul de așteptare, YM Bridge încearcă să finalizeze autentificarea prin propriul serviciu. Autentificarea nu activează trimiterea de rezervă.</p><p>Formularul alternativ cu nume sau e-mail și parolă rulează numai după apăsarea butonului. Datele sunt trimise o singură dată prin HTTPS pentru o cheie de sesiune Last.fm; parola este ștearsă din formular, nu este salvată de extensie și nu este jurnalizată intenționat de relay. Fluxul complet este în <a href=\"/privacy-policy\" data-locale-link>Politica de confidențialitate</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay Last.fm pentru Yandex Music | YM Bridge",
@@ -1627,15 +1833,15 @@
       intro: "Cloud relay este o rezervă opțională pentru rețelele care nu pot ajunge direct la API-ul Last.fm. Activarea sa nu înlocuiește livrarea directă normală.",
       imageAlt: "Setări Cloud relay și Last.fm în YM Bridge",
       directTitle: "Livrarea directă rămâne prima",
-      directBody: `<p>Opțiunea <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> este literală: YM Bridge încearcă mai întâi API-ul Last.fm direct din Chrome. Relay-ul primește scrobble-uri doar după o eroare directă de rețea eligibilă pentru rezervă.</p><p>Când accesul direct funcționează, panoul arată <strong>Delivery target: direct to Last.fm</strong>, iar relay-ul nu este folosit pentru acele scrobble-uri.</p>`,
+      directBody: "<p>Opțiunea <strong>Folosește releul cloud pentru scrobble-uri când trimiterea directă nu este disponibilă</strong> este literală: YM Bridge încearcă mai întâi API-ul Last.fm direct din Chrome. Relay-ul primește scrobble-uri doar după o eroare directă de rețea eligibilă pentru rezervă.</p><p>Când accesul direct funcționează, panoul arată <strong>Destinație · direct către Last.fm</strong>, iar relay-ul nu este folosit pentru acele scrobble-uri.</p>",
       enableTitle: "Activează rezerva",
-      enableBody: `<ol><li>Deschide <strong>Extension settings</strong> și găsește <strong>Cloud relay</strong>.</li><li>Activează <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>La prima folosire, citește notificarea despre date și apasă <strong>Accept and keep relay fallback</strong>. Livrarea de rezervă nu începe înainte de acceptare.</li></ol><p>Poți dezactiva opțiunea oricând pentru a cere numai livrare directă.</p>`,
+      enableBody: "<ol><li>Deschide <strong>Instrumente → Setări → Last.fm</strong> și găsește <strong>Releu cloud</strong>.</li><li>Activează <strong>Folosește releul cloud pentru scrobble-uri când trimiterea directă nu este disponibilă</strong>.</li><li>La prima folosire, citește notificarea despre date și apasă <strong>Acceptă și păstrează releul de rezervă</strong>. Livrarea de rezervă nu începe înainte de acceptare.</li></ol><p>Poți dezactiva opțiunea oricând pentru a cere numai livrare directă.</p>",
       dataTitle: "Ce primește relay-ul",
       dataBody: `<p>Numai când livrarea directă nu este disponibilă, metadatele pieselor finalizate și cheia de sesiune Last.fm sunt trimise prin HTTPS către Cloudflare Worker operat de dezvoltator și redirecționate către Last.fm.</p><p>Relay-ul nu păstrează intenționat istoricul, cheile de sesiune sau corpurile solicitărilor. Cloudflare poate prelucra adresa IP și metadatele tehnice ca furnizor de infrastructură. Detaliile sunt în <a href="/privacy-policy" data-locale-link>Politica de confidențialitate</a>.</p>`,
       batchingTitle: "Loturi și revenire automată",
-      batchingBody: `<p>Scrobble-urile de rezervă intră în listă și sunt trimise de obicei într-un lot după 10 piese sau 30 de minute. Astfel se reduce traficul prin Worker. Panoul le marchează <strong>Relay</strong> și le păstrează vizibile.</p><p>YM Bridge verifică periodic accesul direct la Last.fm. Când revine, noile livrări trec automat pe calea directă fără a elimina setarea relay.</p>`,
+      batchingBody: "<p>Scrobble-urile de rezervă intră în listă și sunt trimise de obicei într-un lot după 10 piese sau 30 de minute. Astfel se reduce traficul prin Worker. Panoul le marchează <strong>Releu</strong> și le păstrează vizibile.</p><p>YM Bridge verifică periodic accesul direct la Last.fm. Când revine, noile livrări trec automat pe calea directă fără a elimina setarea relay.</p>",
       checkTitle: "Verifică funcționarea",
-      checkBody: `<ul><li>Deschide panoul lateral și citește <strong>Delivery target</strong>.</li><li>Deschide <strong>View queue</strong> pentru Relay, Retry sau Failed.</li><li>Dacă un lot rămâne după termen, apasă o dată <strong>Retry</strong> și verifică eroarea actualizată.</li><li>Eticheta <strong>connected</strong> confirmă o sesiune Last.fm salvată, dar nu dovedește singură că API-ul direct este accesibil din rețeaua curentă.</li></ul>`
+      checkBody: "<ul><li>Deschide panoul lateral și citește <strong>Destinație</strong>.</li><li>Deschide <strong>Vezi coada</strong> pentru Releu, Reîncearcă sau Eșuat.</li><li>Dacă un lot rămâne după termen, apasă o dată <strong>Reîncearcă trimiterea</strong> și verifică eroarea actualizată.</li><li>Eticheta <strong>conectat</strong> confirmă o sesiune Last.fm salvată, dar nu dovedește singură că API-ul direct este accesibil din rețeaua curentă.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Repară scrobble-urile Last.fm și reîncearcă lista | YM Bridge",
@@ -1645,15 +1851,17 @@
       intro: "Lista face vizibilă livrarea întârziată către Last.fm în loc să piardă piese în tăcere. Starea separă ascultarea curentă de un element care necesită atenție.",
       imageAlt: "Panou lateral YM Bridge cu starea scrobbling-ului, listă și instrumente",
       normalTitle: "Când o listă goală este normală",
-      normalBody: `<p>Piesa curentă este procesată live și nu trebuie să rămână în lista vizibilă. Mesajul <strong>Queue is empty. Current playback is being handled live.</strong> indică deci o stare sănătoasă.</p><p>Folosește <strong>Last delivery</strong> și piesele recente Last.fm pentru a confirma livrarea finalizată. Piesa curentă nu apare imediat ca scrobble complet.</p>`,
+      normalBody: "<p>Piesa curentă este procesată live și nu trebuie să rămână în lista vizibilă. Mesajul <strong>Coada este goală. Redarea curentă este procesată în timp real.</strong> indică deci o stare sănătoasă.</p><p>Folosește <strong>Trimis</strong> și piesele recente Last.fm pentru a confirma livrarea finalizată. Piesa curentă nu apare imediat ca scrobble complet.</p>",
       statesTitle: "Citește stările listei",
-      statesBody: `<ul><li><strong>Pending</strong>: piesa așteaptă să devină eligibilă sau următoarea trecere.</li><li><strong>Relay</strong>: livrarea directă nu a fost disponibilă și elementul așteaptă lotul de rezervă.</li><li><strong>Retry</strong>: o încercare anterioară a eșuat și extensia a programat alta.</li><li><strong>Failed</strong>: este necesară o încercare manuală sau eliminarea cu <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>În așteptare</strong>: piesa așteaptă să devină eligibilă sau următoarea trecere.</li><li><strong>Releu</strong>: livrarea directă nu a fost disponibilă și elementul așteaptă lotul de rezervă.</li><li><strong>Reîncearcă</strong>: o încercare anterioară a eșuat și extensia a programat alta.</li><li><strong>Eșuat</strong>: este necesară o încercare manuală sau eliminarea cu <strong>Șterge cele eșuate</strong>.</li></ul>",
       retryTitle: "Reîncearcă în siguranță",
-      retryBody: `<ol><li>Deschide <strong>View queue</strong>.</li><li>Apasă o dată <strong>Retry</strong>. Extensia rulează livrările eligibile și actualizează fiecare stare.</li><li>Așteaptă rezultatul. Dacă ruta de rețea este încă indisponibilă, apăsările repetate nu o pot repara.</li><li>Folosește <strong>Clear failed</strong> doar pentru a elimina elementele eșuate. Nu reconectează Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Deschide <strong>Vezi coada</strong>.</li><li>Apasă o dată <strong>Reîncearcă trimiterea</strong>. Extensia rulează livrările eligibile și actualizează fiecare stare.</li><li>Așteaptă rezultatul. Dacă ruta de rețea este încă indisponibilă, apăsările repetate nu o pot repara.</li><li>Folosește <strong>Șterge cele eșuate</strong> doar pentru a elimina elementele eșuate. Nu reconectează Last.fm.</li></ol><p>Aceste înregistrări aparțin altui cont Last.fm. Conectați-vă la contul inițial.</p>",
       diagnoseTitle: "Diagnostichează calea de livrare",
-      diagnoseBody: `<p>Verifică sus <strong>Last.fm</strong>, <strong>Yandex Music</strong> și <strong>Scrobble queue</strong>, apoi <strong>Delivery target</strong> sub piesa curentă.</p><ul><li><strong>direct to Last.fm</strong> înseamnă că ruta directă a browserului este activă.</li><li><strong>Cloud relay</strong> înseamnă rezervă activă sau formarea unui lot.</li><li><strong>connected</strong> confirmă o sesiune Last.fm salvată. Cererile directe de profil sau statistici pot fi totuși blocate de rețea.</li></ul>`,
+      diagnoseBody: "<p>Verifică sus <strong>Last.fm</strong>, <strong>Yandex Music</strong> și <strong>Scrobbling</strong>, apoi <strong>Destinație</strong> sub piesa curentă.</p><ul><li><strong>direct către Last.fm</strong> înseamnă că ruta directă a browserului este activă.</li><li><strong>Releu cloud</strong> înseamnă rezervă activă sau formarea unui lot.</li><li><strong>conectat</strong> confirmă o sesiune Last.fm salvată. Cererile directe de profil sau statistici pot fi totuși blocate de rețea.</li></ul>",
       controlsTitle: "Repară datele sau comenzile învechite",
-      controlsBody: `<p>Dacă titlul, coperta sau redarea nu mai urmează Yandex Music, problema începe înainte de Last.fm. Deschide <strong>Tools</strong>, alege <strong>Settings</strong>, rulează <strong>Control health</strong>, apoi <strong>Repair controls</strong>. Reîncarcă fila Yandex Music dacă verificarea indică în continuare conexiuni învechite.</p><p>Pentru ajutor, folosește <strong>Copy diagnostics</strong> și elimină ce nu dorești să distribui. Nu publica niciodată parola sau cheia de sesiune Last.fm.</p>`
+      controlsBody: "<p>În panoul lateral complet, deschide „<strong>Instrumente → Acțiuni rapide → Starea comenzilor</strong>”. Apasă „<strong>Rulează verificările</strong>”, apoi „<strong>Repară comenzile</strong>”. Dacă e nevoie, reîncarcă fila Yandex Music.</p><p>Pentru ajutor, folosește <strong>Copiază diagnosticul</strong> și elimină ce nu dorești să distribui. Nu publica niciodată parola sau cheia de sesiune Last.fm.</p>",
+      playbackTitle: "Coada de redare",
+      playbackBody: "<p>Alege „<strong>Afișează coada de redare</strong>” pentru a reda sau evalua o piesă. Prin ⋯ o poți reda imediat după cea curentă sau o poți adăuga într-un playlist. Coada nu este disponibilă în reclame, la radio FM și în fluxuri generative.</p><p>Apasă pictograma de scrobbling din partea de sus a panoului lateral ca să vezi ce așteaptă trimiterea către Last.fm. Treci cu mouse-ul peste pictograme pentru detalii. Următoarele piese au o coadă separată.</p>"
     }
   },
   tr: {
@@ -1676,7 +1884,11 @@
     },
     support: {
       guidesTitle: "Adım adım kılavuzlar",
-      guidesBody: "Hesap kurulumu, ağ yedeği ve kuyruk tanısı için ayrıntılı kılavuzları kullanın."
+      guidesBody: "Hesap kurulumu, ağ yedeği ve kuyruk tanısı için ayrıntılı kılavuzları kullanın.",
+      sourcesTitle: "Yandex Kitaplar · Kinopoisk",
+      sourcesBody: "“<strong>Araçlar</strong>” bölümünden bir hizmet seçin. Chrome her site için ayrı izin ister. Destekleniyorsa duraklatmak, 15 saniye atlamak veya hızı değiştirmek için sekmeyi açık tutun. Kitaplar ve videolar Last.fm’e gönderilmez.",
+      controlsBody: "Tam yan panelde “<strong>Araçlar → Hızlı işlemler → Kontrollerin durumu</strong>” bölümünü açın. Önce “<strong>Denetimleri çalıştır</strong>”, sonra “<strong>Kontrolleri onar</strong>” düğmesine tıklayın. Gerekirse Yandex Music sekmesini yenileyin.",
+      filesBody: "“<strong>Araçlar → Ayarlar → OBS / dışa aktarma</strong>” bölümünü açın. “<strong>Klasör seç</strong>” ile ayrı bir klasör seçin, biçimleri belirleyin ve “<strong>Şu an çalan dosyalarını yaz</strong>” seçeneğini açın. Bir parça çalın, “<strong>Geçerli parçayı şimdi yaz</strong>” düğmesine tıklayın ve dosyaları kontrol edin."
     },
     "guide-install": {
       metaTitle: "Yandex Music'i Last.fm'e bağlayın | YM Bridge",
@@ -1688,11 +1900,11 @@
       beforeTitle: "Başlamadan önce",
       beforeBody: `<ul><li>Chrome kullanın ve Yandex Music'i bir sekmede açık tutun.</li><li>YM Bridge'i Chrome Web Store'dan yükleyin.</li><li>Bir Last.fm hesabı hazırlayın. Skroplama için Windows companion gerekli değildir.</li></ul>`,
       connectTitle: "Last.fm hesabınızı bağlayın",
-      connectBody: `<ol><li>YM Bridge yan panelini açın, <strong>Tools</strong> bölümünü genişletin, <strong>Settings</strong> ve ardından <strong>Extension settings</strong> seçin.</li><li><strong>Last.fm setup</strong> bölümünde <strong>Connect Last.fm</strong> düğmesine basın.</li><li>Last.fm erişimini onaylayın. Uzantı dönen oturum anahtarını Chrome uzantı depolamasında saklar.</li><li>Panele dönün ve Last.fm'in <strong>connected</strong> göründüğünü doğrulayın.</li></ol>`,
+      connectBody: "<p>Tam yan panelin üstündeki Last.fm simgesine tıklayıp “<strong>Last.fm'i bağla</strong>” seçeneğini belirleyin. Last.fm’de erişimi onaylayın. Bağlantıyı kontrol etmek için imleci simgenin üzerine getirin.</p>",
       verifyTitle: "Teslimatı doğrulayın",
-      verifyBody: `<p>Yandex Music'te bir parça başlatıp yan paneli açın. Başlık, sanatçı ve teslimat hedefi görünmelidir. Normal ağ erişiminde hedef <strong>direct to Last.fm</strong> olur.</p><p>Geçerli parça canlı işlenirken boş kuyruk normal olabilir. Uygun dinleme gönderilince <strong>Last delivery</strong> güncellenir ve parça Last.fm geçmişinde görünür.</p>`,
+      verifyBody: "<p>Yandex Music'te bir parça başlatıp yan paneli açın. Başlık, sanatçı ve teslimat hedefi görünmelidir. Normal ağ erişiminde hedef <strong>doğrudan Last.fm'e</strong> olur.</p><p>Geçerli parça canlı işlenirken boş kuyruk normal olabilir. Uygun dinleme gönderilince <strong>Gönderildi</strong> güncellenir ve parça Last.fm geçmişinde görünür.</p>",
       alternativeTitle: "Normal giriş kullanılamıyorsa",
-      alternativeBody: `<p>Önce <strong>Connect Last.fm</strong> deneyin. Doğrudan kimlik doğrulama API'sine ulaşılamıyorsa YM Bridge onaylanan token değişimini hizmeti üzerinden tamamlayabilir.</p><p>Kullanıcı adı veya e-posta ve parola içeren alternatif form yalnızca düğmesine bastığınızda çalışır. Bilgiler Last.fm oturum anahtarı almak için HTTPS ile bir kez gönderilir; parola formdan temizlenir, uzantı tarafından saklanmaz ve relay tarafından bilerek günlüğe alınmaz. Tam akış için <a href="/privacy-policy" data-locale-link>Gizlilik Politikası</a>na bakın.</p>`
+      alternativeBody: "<p>İstek zaman aşımına uğrarsa YM Bridge kendi hizmetiyle oturum açmayı tamamlamayı dener. Oturum açmak yedek gönderimi etkinleştirmez.</p><p>Kullanıcı adı veya e-posta ve parola içeren alternatif form yalnızca düğmesine bastığınızda çalışır. Bilgiler Last.fm oturum anahtarı almak için HTTPS ile bir kez gönderilir; parola formdan temizlenir, uzantı tarafından saklanmaz ve relay tarafından bilerek günlüğe alınmaz. Tam akış için <a href=\"/privacy-policy\" data-locale-link>Gizlilik Politikası</a>na bakın.</p>"
     },
     "guide-relay": {
       metaTitle: "Yandex Music için Last.fm Cloud relay | YM Bridge",
@@ -1702,15 +1914,15 @@
       intro: "Cloud relay, Last.fm API'sine doğrudan ulaşamayan ağlar için isteğe bağlı yedektir. Açılması normal doğrudan teslimatın yerini almaz.",
       imageAlt: "YM Bridge Cloud relay ve Last.fm ayarları",
       directTitle: "Doğrudan teslimat önce gelir",
-      directBody: `<p><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> ayarı tam anlamıyla böyledir: YM Bridge önce Chrome'dan Last.fm API'sini dener. Relay yalnızca yedeğe uygun doğrudan ağ hatasından sonra kullanılır.</p><p>Doğrudan erişim sağlıklıyken panel <strong>Delivery target: direct to Last.fm</strong> gösterir ve bu skroplar için relay kullanılmaz.</p>`,
+      directBody: "<p><strong>Doğrudan gönderim kullanılamadığında skroplamalar için bulut aktarıcısını kullan</strong> ayarı tam anlamıyla böyledir: YM Bridge önce Chrome'dan Last.fm API'sini dener. Relay yalnızca yedeğe uygun doğrudan ağ hatasından sonra kullanılır.</p><p>Doğrudan erişim sağlıklıyken panel <strong>Gönderim hedefi · doğrudan Last.fm'e</strong> gösterir ve bu skroplar için relay kullanılmaz.</p>",
       enableTitle: "Yedeği etkinleştirin",
-      enableBody: `<ol><li><strong>Extension settings</strong> açıp <strong>Cloud relay</strong> bölümünü bulun.</li><li><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> seçeneğini açın.</li><li>İlk kullanımda veri bildirimini okuyup <strong>Accept and keep relay fallback</strong> düğmesine basın. Onay verilmeden yedek teslimat başlamaz.</li></ol><p>Yalnızca doğrudan teslimat istemek için seçeneği istediğiniz zaman kapatabilirsiniz.</p>`,
+      enableBody: "<ol><li><strong>Araçlar → Ayarlar → Last.fm</strong> açıp <strong>Bulut aktarıcısı</strong> bölümünü bulun.</li><li><strong>Doğrudan gönderim kullanılamadığında skroplamalar için bulut aktarıcısını kullan</strong> seçeneğini açın.</li><li>İlk kullanımda veri bildirimini okuyup <strong>Kabul et ve yedek aktarıcıyı açık tut</strong> düğmesine basın. Onay verilmeden yedek teslimat başlamaz.</li></ol><p>Yalnızca doğrudan teslimat istemek için seçeneği istediğiniz zaman kapatabilirsiniz.</p>",
       dataTitle: "Relay'in aldığı veriler",
       dataBody: `<p>Yalnızca doğrudan teslimat kullanılamadığında tamamlanan parça meta verileri ve Last.fm oturum anahtarı HTTPS ile geliştiricinin işlettiği Cloudflare Worker'a gönderilip Last.fm'e iletilir.</p><p>Relay dinleme geçmişini, oturum anahtarlarını veya istek gövdelerini bilerek saklamaz. Cloudflare altyapı sağlayıcısı olarak IP adresini ve teknik istek meta verilerini işleyebilir. Ayrıntılar <a href="/privacy-policy" data-locale-link>Gizlilik Politikası</a>nda yer alır.</p>`,
       batchingTitle: "Paketleme ve otomatik dönüş",
-      batchingBody: `<p>Yedek skroplar kuyruğa alınır ve genellikle 10 parça veya 30 dakika sonra paket halinde gönderilir. Bu, Worker trafiğini azaltır. Panel bunları <strong>Relay</strong> olarak işaretler ve kuyrukta gösterir.</p><p>YM Bridge doğrudan Last.fm erişimini düzenli olarak kontrol eder. Erişim düzelince yeni teslimatlar relay ayarını silmeden otomatik olarak doğrudan yola döner.</p>`,
+      batchingBody: "<p>Yedek skroplar kuyruğa alınır ve genellikle 10 parça veya 30 dakika sonra paket halinde gönderilir. Bu, Worker trafiğini azaltır. Panel bunları <strong>Aktarıcı</strong> olarak işaretler ve kuyrukta gösterir.</p><p>YM Bridge doğrudan Last.fm erişimini düzenli olarak kontrol eder. Erişim düzelince yeni teslimatlar relay ayarını silmeden otomatik olarak doğrudan yola döner.</p>",
       checkTitle: "Çalıştığını kontrol edin",
-      checkBody: `<ul><li>Yan paneli açıp <strong>Delivery target</strong> değerini okuyun.</li><li>Relay, Retry veya Failed için <strong>View queue</strong> açın.</li><li>Süresi dolan paket kalırsa <strong>Retry</strong> düğmesine bir kez basıp güncel hatayı inceleyin.</li><li>Last.fm <strong>connected</strong> etiketi kayıtlı oturumu doğrular ancak doğrudan API'nin mevcut ağdan erişilebilir olduğunu tek başına kanıtlamaz.</li></ul>`
+      checkBody: "<ul><li>Yan paneli açıp <strong>Gönderim hedefi</strong> değerini okuyun.</li><li>Aktarıcı, Yeniden dene veya Başarısız için <strong>Kuyruğu görüntüle</strong> açın.</li><li>Süresi dolan paket kalırsa <strong>Göndermeyi yeniden dene</strong> düğmesine bir kez basıp güncel hatayı inceleyin.</li><li>Last.fm <strong>bağlı</strong> etiketi kayıtlı oturumu doğrular ancak doğrudan API'nin mevcut ağdan erişilebilir olduğunu tek başına kanıtlamaz.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Last.fm skroplarını düzeltin ve kuyruğu deneyin | YM Bridge",
@@ -1720,15 +1932,17 @@
       intro: "Kuyruk parçaları sessizce kaybetmek yerine geciken Last.fm teslimatını görünür kılar. Durum, canlı dinlemeyi gerçekten ilgi isteyen öğeden ayırır.",
       imageAlt: "Skrob durumu, kuyruk ve araçlar bulunan YM Bridge yan paneli",
       normalTitle: "Boş kuyruğun normal olduğu durum",
-      normalBody: `<p>Geçerli parça canlı işlenir ve görünür kuyrukta kalması gerekmez. Bu nedenle <strong>Queue is empty. Current playback is being handled live.</strong> sağlıklı durumu gösterir.</p><p>Tamamlanan teslimatı doğrulamak için <strong>Last delivery</strong> ve Last.fm son parçalarını kullanın. Çalan parça hemen tamamlanmış skrob olarak görünmez.</p>`,
+      normalBody: "<p>Geçerli parça canlı işlenir ve görünür kuyrukta kalması gerekmez. Bu nedenle <strong>Kuyruk boş. Geçerli oynatma anlık olarak işleniyor.</strong> sağlıklı durumu gösterir.</p><p>Tamamlanan teslimatı doğrulamak için <strong>Gönderildi</strong> ve Last.fm son parçalarını kullanın. Çalan parça hemen tamamlanmış skrob olarak görünmez.</p>",
       statesTitle: "Kuyruk durumlarını okuyun",
-      statesBody: `<ul><li><strong>Pending</strong>: parça uygun olmayı veya sonraki teslimat geçişini bekliyor.</li><li><strong>Relay</strong>: doğrudan teslimat yoktu ve öğe yedek paketi bekliyor.</li><li><strong>Retry</strong>: önceki deneme başarısız oldu ve uzantı yenisini planladı.</li><li><strong>Failed</strong>: elle yeniden deneme gerekir veya öğe <strong>Clear failed</strong> ile kaldırılabilir.</li></ul>`,
+      statesBody: "<ul><li><strong>Bekliyor</strong>: parça uygun olmayı veya sonraki teslimat geçişini bekliyor.</li><li><strong>Aktarıcı</strong>: doğrudan teslimat yoktu ve öğe yedek paketi bekliyor.</li><li><strong>Yeniden dene</strong>: önceki deneme başarısız oldu ve uzantı yenisini planladı.</li><li><strong>Başarısız</strong>: elle yeniden deneme gerekir veya öğe <strong>Başarısızları temizle</strong> ile kaldırılabilir.</li></ul>",
       retryTitle: "Güvenle yeniden deneyin",
-      retryBody: `<ol><li><strong>View queue</strong> açın.</li><li><strong>Retry</strong> düğmesine bir kez basın. Uzantı uygun teslimatları çalıştırıp durumları günceller.</li><li>Tekrar basmadan sonucu bekleyin. Ağ yolu hâlâ kapalıysa tekrarlanan tıklamalar onu düzeltemez.</li><li><strong>Clear failed</strong> yalnızca başarısız öğeleri atmak içindir. Last.fm'i yeniden bağlamaz.</li></ol>`,
+      retryBody: "<ol><li><strong>Kuyruğu görüntüle</strong> açın.</li><li><strong>Göndermeyi yeniden dene</strong> düğmesine bir kez basın. Uzantı uygun teslimatları çalıştırıp durumları günceller.</li><li>Tekrar basmadan sonucu bekleyin. Ağ yolu hâlâ kapalıysa tekrarlanan tıklamalar onu düzeltemez.</li><li><strong>Başarısızları temizle</strong> yalnızca başarısız öğeleri atmak içindir. Last.fm'i yeniden bağlamaz.</li></ol><p>Bu kayıtlar başka bir Last.fm hesabına ait. İlk hesabınızda oturum açın.</p>",
       diagnoseTitle: "Teslimat yolunu tanılayın",
-      diagnoseBody: `<p>Panelin üstündeki <strong>Last.fm</strong>, <strong>Yandex Music</strong> ve <strong>Scrobble queue</strong> alanlarını, sonra parçanın altındaki <strong>Delivery target</strong> değerini kontrol edin.</p><ul><li><strong>direct to Last.fm</strong> doğrudan tarayıcı yolunun etkin olduğunu gösterir.</li><li><strong>Cloud relay</strong> etkin yedek veya paketleme demektir.</li><li><strong>connected</strong> kayıtlı Last.fm oturumunu doğrular. Doğrudan profil veya istatistik istekleri yine de ağ tarafından engellenebilir.</li></ul>`,
+      diagnoseBody: "<p>Panelin üstündeki <strong>Last.fm</strong>, <strong>Yandex Music</strong> ve <strong>Skroplanıyor</strong> alanlarını, sonra parçanın altındaki <strong>Gönderim hedefi</strong> değerini kontrol edin.</p><ul><li><strong>doğrudan Last.fm'e</strong> doğrudan tarayıcı yolunun etkin olduğunu gösterir.</li><li><strong>Bulut aktarıcısı</strong> etkin yedek veya paketleme demektir.</li><li><strong>bağlı</strong> kayıtlı Last.fm oturumunu doğrular. Doğrudan profil veya istatistik istekleri yine de ağ tarafından engellenebilir.</li></ul>",
       controlsTitle: "Eski parça verisini veya kontrolleri onarın",
-      controlsBody: `<p>Başlık, kapak veya oynatma Yandex Music'i takip etmiyorsa sorun Last.fm'den önce başlar. <strong>Tools</strong> içinden <strong>Settings</strong> seçin, <strong>Control health</strong> çalıştırın ve <strong>Repair controls</strong> kullanın. Kontrol eski bağlantı bildirirse Yandex Music sekmesini yenileyin.</p><p>Yardım isterken <strong>Copy diagnostics</strong> kullanın ve paylaşmak istemediğiniz verileri kaldırın. Last.fm parolanızı veya oturum anahtarınızı asla yayımlamayın.</p>`
+      controlsBody: "<p>Tam yan panelde “<strong>Araçlar → Hızlı işlemler → Kontrollerin durumu</strong>” bölümünü açın. Önce “<strong>Denetimleri çalıştır</strong>”, sonra “<strong>Kontrolleri onar</strong>” düğmesine tıklayın. Gerekirse Yandex Music sekmesini yenileyin.</p><p>Yardım isterken <strong>Tanılamayı kopyala</strong> kullanın ve paylaşmak istemediğiniz verileri kaldırın. Last.fm parolanızı veya oturum anahtarınızı asla yayımlamayın.</p>",
+      playbackTitle: "Oynatma sırası",
+      playbackBody: "<p>Parçayı oynatmak veya değerlendirmek için “<strong>Oynatma sırasını göster</strong>” seçeneğini açın. ⋯ ile parçayı sıradaki parça yapın veya çalma listesine ekleyin. Reklam, FM radyo ve üretken akışlarda sıra kullanılamaz.</p><p>Last.fm’e gönderilmeyi bekleyen kayıtlar için yan panelin üstündeki skroplama simgesine tıklayın. Ayrıntılar için imleci simgelerin üzerine getirin. Sonraki parçalar ayrı bir sıradadır.</p>"
     }
   },
   uk: {
@@ -1751,7 +1965,11 @@
     },
     support: {
       guidesTitle: "Покрокові посібники",
-      guidesBody: "Докладні інструкції допоможуть налаштувати обліковий запис, мережевий резерв і діагностику черги."
+      guidesBody: "Докладні інструкції допоможуть налаштувати обліковий запис, мережевий резерв і діагностику черги.",
+      sourcesTitle: "Яндекс Книги · Кінопошук",
+      sourcesBody: "У розділі «<strong>Інструменти</strong>» виберіть сервіс. Chrome запитує доступ до кожного сайту окремо. Залиште вкладку відкритою, щоб поставити на паузу, перемотати на 15 секунд або змінити швидкість, якщо це підтримується. Книжки й відео не надсилаються до Last.fm.",
+      controlsBody: "У повній бічній панелі відкрийте «<strong>Інструменти → Швидкі дії → Стан керування</strong>». Натисніть «<strong>Запустити перевірку</strong>», а потім «<strong>Відновити керування</strong>». За потреби оновіть вкладку Yandex Music.",
+      filesBody: "Відкрийте «<strong>Інструменти → Налаштування → OBS / експорт</strong>». Натисніть «<strong>Вибрати теку</strong>», укажіть окрему папку, виберіть формати й увімкніть «<strong>Записувати файли поточного треку</strong>». Запустіть пісню, натисніть «<strong>Записати поточний трек зараз</strong>» і перевірте файли."
     },
     "guide-install": {
       metaTitle: "Як підключити Yandex Music до Last.fm | YM Bridge",
@@ -1763,11 +1981,11 @@
       beforeTitle: "Перед початком",
       beforeBody: `<ul><li>Використовуйте Chrome і тримайте Yandex Music відкритим у вкладці.</li><li>Установіть YM Bridge із Chrome Web Store.</li><li>Підготуйте обліковий запис Last.fm. Windows companion для скроблінгу не потрібний.</li></ul>`,
       connectTitle: "Підключіть обліковий запис Last.fm",
-      connectBody: `<ol><li>Відкрийте бічну панель YM Bridge, розгорніть <strong>Tools</strong>, виберіть <strong>Settings</strong>, а потім <strong>Extension settings</strong>.</li><li>У розділі <strong>Last.fm setup</strong> натисніть <strong>Connect Last.fm</strong>.</li><li>Дозвольте доступ на Last.fm. Розширення збереже отриманий ключ сесії у сховищі Chrome.</li><li>Поверніться до панелі й переконайтеся, що Last.fm має стан <strong>connected</strong>.</li></ol>`,
+      connectBody: "<p>У повній бічній панелі натисніть значок Last.fm угорі й виберіть «<strong>Підключити Last.fm</strong>». Дозвольте доступ на Last.fm. Наведіть вказівник на значок, щоб перевірити підключення.</p>",
       verifyTitle: "Перевірте доставку",
-      verifyBody: `<p>Запустіть трек у Yandex Music і відкрийте бічну панель. Мають з'явитися назва, виконавець і ціль доставки. За звичайного доступу показано <strong>direct to Last.fm</strong>.</p><p>Порожня черга може бути нормальною, поки поточний трек обробляється наживо. Після надсилання відповідного прослуховування оновиться <strong>Last delivery</strong>, а трек з'явиться в історії Last.fm.</p>`,
+      verifyBody: "<p>Запустіть трек у Yandex Music і відкрийте бічну панель. Мають з'явитися назва, виконавець і ціль доставки. За звичайного доступу показано <strong>напряму до Last.fm</strong>.</p><p>Порожня черга може бути нормальною, поки поточний трек обробляється наживо. Після надсилання відповідного прослуховування оновиться <strong>Надіслано</strong>, а трек з'явиться в історії Last.fm.</p>",
       alternativeTitle: "Якщо звичайний вхід недоступний",
-      alternativeBody: `<p>Спочатку спробуйте <strong>Connect Last.fm</strong>. Якщо прямий API автентифікації недоступний, YM Bridge може завершити обмін схваленого токена через свій сервіс.</p><p>Альтернативна форма з ім'ям або електронною поштою та паролем працює лише після натискання кнопки. Дані одноразово надсилаються через HTTPS для отримання ключа сесії Last.fm; пароль очищається з форми, не зберігається розширенням і навмисно не журналюється relay. Повну схему описує <a href="/privacy-policy" data-locale-link>Політика конфіденційності</a>.</p>`
+      alternativeBody: "<p>Якщо час очікування минув, YM Bridge спробує завершити вхід через власний сервіс. Вхід не вмикає резервне надсилання.</p><p>Альтернативна форма з ім'ям або електронною поштою та паролем працює лише після натискання кнопки. Дані одноразово надсилаються через HTTPS для отримання ключа сесії Last.fm; пароль очищається з форми, не зберігається розширенням і навмисно не журналюється relay. Повну схему описує <a href=\"/privacy-policy\" data-locale-link>Політика конфіденційності</a>.</p>"
     },
     "guide-relay": {
       metaTitle: "Cloud relay Last.fm для Yandex Music | YM Bridge",
@@ -1777,15 +1995,15 @@
       intro: "Cloud relay є необов'язковим резервом для мереж без прямого доступу до API Last.fm. Його ввімкнення не замінює звичайну пряму доставку.",
       imageAlt: "Налаштування Cloud relay і Last.fm у YM Bridge",
       directTitle: "Пряма доставка залишається першою",
-      directBody: `<p>Налаштування <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> означає саме резерв: YM Bridge спочатку звертається до API Last.fm напряму з Chrome. Relay використовується лише після придатної для резерву прямої мережевої помилки.</p><p>Коли прямий доступ працює, панель показує <strong>Delivery target: direct to Last.fm</strong>, а relay для цих скроблів не використовується.</p>`,
+      directBody: "<p>Налаштування <strong>Використовувати хмарний ретранслятор для скроблів, коли пряме надсилання недоступне</strong> означає саме резерв: YM Bridge спочатку звертається до API Last.fm напряму з Chrome. Relay використовується лише після придатної для резерву прямої мережевої помилки.</p><p>Коли прямий доступ працює, панель показує <strong>Одержувач · напряму до Last.fm</strong>, а relay для цих скроблів не використовується.</p>",
       enableTitle: "Увімкніть резерв",
-      enableBody: `<ol><li>Відкрийте <strong>Extension settings</strong> і знайдіть <strong>Cloud relay</strong>.</li><li>Увімкніть <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>.</li><li>Під час першого використання прочитайте повідомлення про дані й натисніть <strong>Accept and keep relay fallback</strong>. До підтвердження резервна доставка не починається.</li></ol><p>Опцію можна вимкнути будь-коли, щоб залишити лише пряму доставку.</p>`,
+      enableBody: "<ol><li>Відкрийте <strong>Інструменти → Налаштування → Last.fm</strong> і знайдіть <strong>Хмарний ретранслятор</strong>.</li><li>Увімкніть <strong>Використовувати хмарний ретранслятор для скроблів, коли пряме надсилання недоступне</strong>.</li><li>Під час першого використання прочитайте повідомлення про дані й натисніть <strong>Прийняти й залишити резервний ретранслятор</strong>. До підтвердження резервна доставка не починається.</li></ol><p>Опцію можна вимкнути будь-коли, щоб залишити лише пряму доставку.</p>",
       dataTitle: "Які дані отримує relay",
       dataBody: `<p>Лише коли пряма доставка недоступна, метадані завершених треків і ключ сесії Last.fm надсилаються через HTTPS до керованого розробником Cloudflare Worker і пересилаються в Last.fm.</p><p>Relay навмисно не зберігає історію, ключі сесій або тіла запитів. Cloudflare як постачальник інфраструктури може обробляти IP-адресу й технічні метадані. Повний опис є в <a href="/privacy-policy" data-locale-link>Політиці конфіденційності</a>.</p>`,
       batchingTitle: "Пакети й автоматичне відновлення",
-      batchingBody: `<p>Резервні скробли потрапляють у чергу й зазвичай надсилаються пакетом після 10 треків або 30 хвилин. Це зменшує трафік через Worker. Панель позначає їх як <strong>Relay</strong> і залишає видимими в черзі.</p><p>YM Bridge періодично перевіряє прямий доступ до Last.fm. Після відновлення нові доставки автоматично повертаються на прямий шлях без очищення налаштування relay.</p>`,
+      batchingBody: "<p>Резервні скробли потрапляють у чергу й зазвичай надсилаються пакетом після 10 треків або 30 хвилин. Це зменшує трафік через Worker. Панель позначає їх як <strong>Ретранслятор</strong> і залишає видимими в черзі.</p><p>YM Bridge періодично перевіряє прямий доступ до Last.fm. Після відновлення нові доставки автоматично повертаються на прямий шлях без очищення налаштування relay.</p>",
       checkTitle: "Перевірте роботу",
-      checkBody: `<ul><li>Відкрийте бічну панель і прочитайте <strong>Delivery target</strong>.</li><li>Відкрийте <strong>View queue</strong>, щоб побачити Relay, Retry або Failed.</li><li>Якщо пакет залишився після строку, один раз натисніть <strong>Retry</strong> і перевірте оновлену помилку.</li><li>Мітка Last.fm <strong>connected</strong> підтверджує збережену сесію, але сама не доводить доступність прямого API з поточної мережі.</li></ul>`
+      checkBody: "<ul><li>Відкрийте бічну панель і прочитайте <strong>Одержувач</strong>.</li><li>Відкрийте <strong>Переглянути чергу</strong>, щоб побачити Ретранслятор, Повторити або Не вдалося.</li><li>Якщо пакет залишився після строку, один раз натисніть <strong>Повторити надсилання</strong> і перевірте оновлену помилку.</li><li>Мітка Last.fm <strong>підключено</strong> підтверджує збережену сесію, але сама не доводить доступність прямого API з поточної мережі.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Виправити скробли Last.fm і повторити чергу | YM Bridge",
@@ -1795,15 +2013,17 @@
       intro: "Черга робить затриману доставку в Last.fm видимою замість тихої втрати треків. Її стан відрізняє поточне прослуховування від елемента, якому справді потрібна увага.",
       imageAlt: "Бічна панель YM Bridge зі станом скроблінгу, чергою та інструментами",
       normalTitle: "Коли порожня черга є нормальною",
-      normalBody: `<p>Поточний трек обробляється наживо й не мусить залишатися у видимій черзі. Тому <strong>Queue is empty. Current playback is being handled live.</strong> означає справний стан.</p><p>Для підтвердження завершеної доставки дивіться <strong>Last delivery</strong> і останні треки Last.fm. Поточний трек не з'являється одразу як завершений скробл.</p>`,
+      normalBody: "<p>Поточний трек обробляється наживо й не мусить залишатися у видимій черзі. Тому <strong>Черга порожня. Поточне відтворення обробляється наживо.</strong> означає справний стан.</p><p>Для підтвердження завершеної доставки дивіться <strong>Надіслано</strong> і останні треки Last.fm. Поточний трек не з'являється одразу як завершений скробл.</p>",
       statesTitle: "Стани черги",
-      statesBody: `<ul><li><strong>Pending</strong>: трек чекає відповідності умовам або наступного циклу.</li><li><strong>Relay</strong>: пряма доставка була недоступна, елемент чекає резервного пакета.</li><li><strong>Retry</strong>: попередня спроба не вдалася, розширення запланувало наступну.</li><li><strong>Failed</strong>: потрібна ручна спроба або видалення через <strong>Clear failed</strong>.</li></ul>`,
+      statesBody: "<ul><li><strong>Очікує</strong>: трек чекає відповідності умовам або наступного циклу.</li><li><strong>Ретранслятор</strong>: пряма доставка була недоступна, елемент чекає резервного пакета.</li><li><strong>Повторити</strong>: попередня спроба не вдалася, розширення запланувало наступну.</li><li><strong>Не вдалося</strong>: потрібна ручна спроба або видалення через <strong>Очистити невдалі</strong>.</li></ul>",
       retryTitle: "Безпечне повторне надсилання",
-      retryBody: `<ol><li>Відкрийте <strong>View queue</strong>.</li><li>Один раз натисніть <strong>Retry</strong>. Розширення запустить придатні операції та оновить стани.</li><li>Дочекайтеся результату. Якщо мережевий шлях досі недоступний, повторні натискання його не виправлять.</li><li>Використовуйте <strong>Clear failed</strong> лише для видалення невдалих елементів. Це не перепідключає Last.fm.</li></ol>`,
+      retryBody: "<ol><li>Відкрийте <strong>Переглянути чергу</strong>.</li><li>Один раз натисніть <strong>Повторити надсилання</strong>. Розширення запустить придатні операції та оновить стани.</li><li>Дочекайтеся результату. Якщо мережевий шлях досі недоступний, повторні натискання його не виправлять.</li><li>Використовуйте <strong>Очистити невдалі</strong> лише для видалення невдалих елементів. Це не перепідключає Last.fm.</li></ol><p>Ці записи належать іншому обліковому запису Last.fm. Увійдіть у початковий обліковий запис.</p>",
       diagnoseTitle: "Перевірте шлях доставки",
-      diagnoseBody: `<p>Перевірте вгорі панелі <strong>Last.fm</strong>, <strong>Yandex Music</strong> і <strong>Scrobble queue</strong>, а потім <strong>Delivery target</strong> під поточним треком.</p><ul><li><strong>direct to Last.fm</strong> означає активний прямий шлях браузера.</li><li><strong>Cloud relay</strong> означає активний резерв або формування пакета.</li><li><strong>connected</strong> підтверджує збережену сесію Last.fm. Прямі запити профілю чи статистики все одно можуть блокуватися мережею.</li></ul>`,
+      diagnoseBody: "<p>Перевірте вгорі панелі <strong>Last.fm</strong>, <strong>Yandex Music</strong> і <strong>Скроблінг</strong>, а потім <strong>Одержувач</strong> під поточним треком.</p><ul><li><strong>напряму до Last.fm</strong> означає активний прямий шлях браузера.</li><li><strong>Хмарний ретранслятор</strong> означає активний резерв або формування пакета.</li><li><strong>підключено</strong> підтверджує збережену сесію Last.fm. Прямі запити профілю чи статистики все одно можуть блокуватися мережею.</li></ul>",
       controlsTitle: "Відновіть дані треку або керування",
-      controlsBody: `<p>Якщо назва, обкладинка або відтворення перестали слідувати за Yandex Music, проблема виникає до Last.fm. Відкрийте <strong>Tools</strong>, виберіть <strong>Settings</strong>, запустіть <strong>Control health</strong>, потім <strong>Repair controls</strong>. Перезавантажте вкладку Yandex Music, якщо перевірка досі бачить застаріле підключення.</p><p>Для допомоги використовуйте <strong>Copy diagnostics</strong> і видаліть усе, чим не хочете ділитися. Ніколи не публікуйте пароль або ключ сесії Last.fm.</p>`
+      controlsBody: "<p>У повній бічній панелі відкрийте «<strong>Інструменти → Швидкі дії → Стан керування</strong>». Натисніть «<strong>Запустити перевірку</strong>», а потім «<strong>Відновити керування</strong>». За потреби оновіть вкладку Yandex Music.</p><p>Для допомоги використовуйте <strong>Копіювати діагностику</strong> і видаліть усе, чим не хочете ділитися. Ніколи не публікуйте пароль або ключ сесії Last.fm.</p>",
+      playbackTitle: "Черга відтворення",
+      playbackBody: "<p>Виберіть «<strong>Показати чергу відтворення</strong>», щоб запустити чи оцінити трек. Натисніть ⋯, щоб поставити його наступним або додати до плейліста. Під час реклами, FM-радіо та генеративних потоків черга недоступна.</p><p>Натисніть значок скроблінгу вгорі бічної панелі, щоб побачити записи для надсилання до Last.fm. Наведіть вказівник на значки для підказок. Наступні треки мають окрему чергу.</p>"
     }
   },
   ja: {
@@ -1826,7 +2046,11 @@
     },
     support: {
       guidesTitle: "手順ガイド",
-      guidesBody: "アカウント設定、ネットワークのフォールバック、キュー診断について詳しいガイドを参照してください。"
+      guidesBody: "アカウント設定、ネットワークのフォールバック、キュー診断について詳しいガイドを参照してください。",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "「<strong>ツール</strong>」でサービスを選ぶと、Chrome がサイトごとにアクセス許可を求めます。タブを開いたままにすると、対応するサービスで一時停止、15秒スキップ、速度変更ができます。本と動画は Last.fm に送信されません。",
+      controlsBody: "通常表示のサイドパネルで「<strong>ツール → クイック操作 → 操作機能の状態</strong>」を開きます。「<strong>確認を実行</strong>」の後に「<strong>操作機能を修復</strong>」を押します。必要に応じて Yandex Music のタブを再読み込みします。",
+      filesBody: "「<strong>ツール → 設定 → OBS / エクスポート</strong>」を開きます。「<strong>フォルダーを選択</strong>」で専用フォルダーを指定し、形式を選んで「<strong>再生中情報をファイルに書き出す</strong>」を有効にします。曲を再生し、「<strong>再生中の曲を今すぐ書き込む</strong>」を押してファイルを確認します。"
     },
     "guide-install": {
       metaTitle: "Yandex Music を Last.fm に接続 | YM Bridge",
@@ -1838,11 +2062,11 @@
       beforeTitle: "始める前に",
       beforeBody: `<ul><li>Chrome を使用し、Yandex Music をタブで開いたままにします。</li><li>Chrome ウェブストアから YM Bridge をインストールします。</li><li>Last.fm アカウントを用意します。スクロブリングに Windows companion は不要です。</li></ul>`,
       connectTitle: "Last.fm アカウントを接続",
-      connectBody: `<ol><li>YM Bridge のサイドパネルを開き、<strong>Tools</strong> を展開して <strong>Settings</strong>、続いて <strong>Extension settings</strong> を開きます。</li><li><strong>Last.fm setup</strong> で <strong>Connect Last.fm</strong> を押します。</li><li>Last.fm でアクセスを許可します。返されたセッションキーは Chrome 拡張機能ストレージに保存されます。</li><li>パネルに戻り、Last.fm が <strong>connected</strong> と表示されることを確認します。</li></ol>`,
+      connectBody: "<p>通常表示のサイドパネル上部で Last.fm アイコンをクリックし、「<strong>Last.fm に接続</strong>」を選びます。Last.fm でアクセスを許可したら、アイコンにポインターを合わせて接続を確認します。</p>",
       verifyTitle: "配信を確認",
-      verifyBody: `<p>Yandex Music で曲を再生してサイドパネルを開きます。曲名、アーティスト、配信先が表示されます。通常のネットワークでは <strong>direct to Last.fm</strong> と表示されます。</p><p>現在の曲をリアルタイム処理している間は、キューが空でも正常です。条件を満たした再生が送信されると <strong>Last delivery</strong> が更新され、Last.fm の履歴に曲が表示されます。</p>`,
+      verifyBody: "<p>Yandex Music で曲を再生してサイドパネルを開きます。曲名、アーティスト、配信先が表示されます。通常のネットワークでは <strong>Last.fm に直接送信</strong> と表示されます。</p><p>現在の曲をリアルタイム処理している間は、キューが空でも正常です。条件を満たした再生が送信されると <strong>送信済み</strong> が更新され、Last.fm の履歴に曲が表示されます。</p>",
       alternativeTitle: "通常のログインが使えない場合",
-      alternativeBody: `<p>まず <strong>Connect Last.fm</strong> を試してください。直接認証 API に接続できない場合、YM Bridge は承認済みトークンの交換をサービス経由で完了できます。</p><p>ユーザー名またはメールとパスワードを使う代替フォームは、ボタンを押したときだけ動作します。認証情報は Last.fm セッションキー取得のため HTTPS で一度だけ送られ、パスワードはフォームから消去され、拡張機能には保存されず、relay にも意図的に記録されません。完全な流れは<a href="/privacy-policy" data-locale-link>プライバシーポリシー</a>をご覧ください。</p>`
+      alternativeBody: "<p>タイムアウトした場合、YM Bridge は自身のサービスを経由してログインを試みます。ログインしても予備の送信経路は有効になりません。</p><p>ユーザー名またはメールとパスワードを使う代替フォームは、ボタンを押したときだけ動作します。認証情報は Last.fm セッションキー取得のため HTTPS で一度だけ送られ、パスワードはフォームから消去され、拡張機能には保存されず、relay にも意図的に記録されません。完全な流れは<a href=\"/privacy-policy\" data-locale-link>プライバシーポリシー</a>をご覧ください。</p>"
     },
     "guide-relay": {
       metaTitle: "Yandex Music 用 Last.fm Cloud relay | YM Bridge",
@@ -1852,15 +2076,15 @@
       intro: "Cloud relay は Last.fm API へ直接接続できないネットワーク向けの任意のフォールバックです。有効にしても通常の直接配信は置き換わりません。",
       imageAlt: "YM Bridge の Cloud relay と Last.fm 設定",
       directTitle: "直接配信が常に優先される",
-      directBody: `<p><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> は文字どおりの設定です。YM Bridge は最初に Chrome から Last.fm API へ直接接続します。relay はフォールバック対象の直接通信エラーが起きた後にのみ使われます。</p><p>直接接続が正常な場合、パネルには <strong>Delivery target: direct to Last.fm</strong> と表示され、そのスクロブルに relay は使用されません。</p>`,
+      directBody: "<p><strong>直接送信できない場合はスクロブルにクラウドリレーを使用</strong> は文字どおりの設定です。YM Bridge は最初に Chrome から Last.fm API へ直接接続します。relay はフォールバック対象の直接通信エラーが起きた後にのみ使われます。</p><p>直接接続が正常な場合、パネルには <strong>送信先 · Last.fm に直接送信</strong> と表示され、そのスクロブルに relay は使用されません。</p>",
       enableTitle: "フォールバックを有効にする",
-      enableBody: `<ol><li><strong>Extension settings</strong> を開き、<strong>Cloud relay</strong> を探します。</li><li><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> を有効にします。</li><li>初回はデータ利用の説明を読み、<strong>Accept and keep relay fallback</strong> を押します。承認するまでフォールバック配信は始まりません。</li></ol><p>直接配信だけを使いたい場合は、いつでも無効にできます。</p>`,
+      enableBody: "<ol><li><strong>ツール → 設定 → Last.fm</strong> を開き、<strong>クラウドリレー</strong> を探します。</li><li><strong>直接送信できない場合はスクロブルにクラウドリレーを使用</strong> を有効にします。</li><li>初回はデータ利用の説明を読み、<strong>同意してリレーの予備経路を維持</strong> を押します。承認するまでフォールバック配信は始まりません。</li></ol><p>直接配信だけを使いたい場合は、いつでも無効にできます。</p>",
       dataTitle: "relay が受け取るデータ",
       dataBody: `<p>直接配信が使えない場合に限り、完了した曲のメタデータと Last.fm セッションキーが HTTPS で開発者運用の Cloudflare Worker へ送られ、Last.fm に転送されます。</p><p>relay は再生履歴、セッションキー、リクエスト本文を意図的に保持しません。インフラ提供者の Cloudflare は IP アドレスと技術的なリクエスト情報を処理する場合があります。詳細は<a href="/privacy-policy" data-locale-link>プライバシーポリシー</a>に記載しています。</p>`,
       batchingTitle: "バッチ処理と自動復帰",
-      batchingBody: `<p>フォールバックのスクロブルはキューに入り、通常は 10 曲または 30 分後にまとめて送信されます。これにより Worker の通信量を抑えます。パネルでは <strong>Relay</strong> と表示され、キュー内で確認できます。</p><p>YM Bridge は Last.fm への直接接続を定期的に確認します。接続が回復すると、relay 設定を解除しなくても新しい配信は自動的に直接経路へ戻ります。</p>`,
+      batchingBody: "<p>フォールバックのスクロブルはキューに入り、通常は 10 曲または 30 分後にまとめて送信されます。これにより Worker の通信量を抑えます。パネルでは <strong>リレー</strong> と表示され、キュー内で確認できます。</p><p>YM Bridge は Last.fm への直接接続を定期的に確認します。接続が回復すると、relay 設定を解除しなくても新しい配信は自動的に直接経路へ戻ります。</p>",
       checkTitle: "動作を確認",
-      checkBody: `<ul><li>サイドパネルを開き、<strong>Delivery target</strong> を確認します。</li><li><strong>View queue</strong> で Relay、Retry、Failed を確認します。</li><li>送信予定を過ぎてもバッチが残る場合、<strong>Retry</strong> を一度押して更新されたエラーを確認します。</li><li>Last.fm の <strong>connected</strong> は保存済みセッションを示しますが、現在のネットワークから直接 API に接続できる証明ではありません。</li></ul>`
+      checkBody: "<ul><li>サイドパネルを開き、<strong>送信先</strong> を確認します。</li><li><strong>キューを表示</strong> で リレー、再試行、失敗 を確認します。</li><li>送信予定を過ぎてもバッチが残る場合、<strong>送信を再試行</strong> を一度押して更新されたエラーを確認します。</li><li>Last.fm の <strong>接続済み</strong> は保存済みセッションを示しますが、現在のネットワークから直接 API に接続できる証明ではありません。</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Last.fm スクロブルを修復してキューを再送 | YM Bridge",
@@ -1870,15 +2094,17 @@
       intro: "キューは Last.fm への遅延を見える形にし、曲を黙って失わないようにします。状態を見ることで、再生中の曲と対応が必要な項目を区別できます。",
       imageAlt: "スクロブル状態、キュー、ツールを表示する YM Bridge サイドパネル",
       normalTitle: "空のキューが正常な場合",
-      normalBody: `<p>現在の曲はリアルタイムで処理され、表示キューに残る必要はありません。そのため <strong>Queue is empty. Current playback is being handled live.</strong> は正常な状態です。</p><p>完了した配信はパネルの <strong>Last delivery</strong> と Last.fm の最近の曲で確認します。再生中の曲がすぐに完了済みスクロブルとして表示されるわけではありません。</p>`,
+      normalBody: "<p>現在の曲はリアルタイムで処理され、表示キューに残る必要はありません。そのため <strong>キューは空です。現在の再生はリアルタイムで処理されています。</strong> は正常な状態です。</p><p>完了した配信はパネルの <strong>送信済み</strong> と Last.fm の最近の曲で確認します。再生中の曲がすぐに完了済みスクロブルとして表示されるわけではありません。</p>",
       statesTitle: "キュー状態を読む",
-      statesBody: `<ul><li><strong>Pending</strong>: 条件を満たすか次の配信処理を待っています。</li><li><strong>Relay</strong>: 直接配信が使えず、フォールバックのバッチを待っています。</li><li><strong>Retry</strong>: 前回の試行に失敗し、拡張機能が次回を予定しています。</li><li><strong>Failed</strong>: 手動再試行が必要、または <strong>Clear failed</strong> で削除できます。</li></ul>`,
+      statesBody: "<ul><li><strong>待機中</strong>: 条件を満たすか次の配信処理を待っています。</li><li><strong>リレー</strong>: 直接配信が使えず、フォールバックのバッチを待っています。</li><li><strong>再試行</strong>: 前回の試行に失敗し、拡張機能が次回を予定しています。</li><li><strong>失敗</strong>: 手動再試行が必要、または <strong>失敗した項目を削除</strong> で削除できます。</li></ul>",
       retryTitle: "安全に再試行",
-      retryBody: `<ol><li><strong>View queue</strong> を開きます。</li><li><strong>Retry</strong> を一度押します。拡張機能は対象の配信を実行し、各状態を更新します。</li><li>もう一度押す前に結果を待ちます。ネットワーク経路が使えないままなら、連続クリックでは直りません。</li><li><strong>Clear failed</strong> は失敗項目を破棄するときだけ使います。Last.fm の再接続は行いません。</li></ol>`,
+      retryBody: "<ol><li><strong>キューを表示</strong> を開きます。</li><li><strong>送信を再試行</strong> を一度押します。拡張機能は対象の配信を実行し、各状態を更新します。</li><li>もう一度押す前に結果を待ちます。ネットワーク経路が使えないままなら、連続クリックでは直りません。</li><li><strong>失敗した項目を削除</strong> は失敗項目を破棄するときだけ使います。Last.fm の再接続は行いません。</li></ol><p>これらの記録は別のLast.fmアカウントのものです。元のアカウントにログインしてください。</p>",
       diagnoseTitle: "配信経路を診断",
-      diagnoseBody: `<p>パネル上部の <strong>Last.fm</strong>、<strong>Yandex Music</strong>、<strong>Scrobble queue</strong> を確認し、現在の曲の下にある <strong>Delivery target</strong> を読みます。</p><ul><li><strong>direct to Last.fm</strong> はブラウザの直接経路が有効です。</li><li><strong>Cloud relay</strong> はフォールバックまたはバッチ処理中です。</li><li><strong>connected</strong> は保存済み Last.fm セッションを示します。直接のプロフィールや統計リクエストはネットワークで遮断される場合があります。</li></ul>`,
+      diagnoseBody: "<p>パネル上部の <strong>Last.fm</strong>、<strong>Yandex Music</strong>、<strong>スクロブル</strong> を確認し、現在の曲の下にある <strong>送信先</strong> を読みます。</p><ul><li><strong>Last.fm に直接送信</strong> はブラウザの直接経路が有効です。</li><li><strong>クラウドリレー</strong> はフォールバックまたはバッチ処理中です。</li><li><strong>接続済み</strong> は保存済み Last.fm セッションを示します。直接のプロフィールや統計リクエストはネットワークで遮断される場合があります。</li></ul>",
       controlsTitle: "古い曲情報や操作を修復",
-      controlsBody: `<p>曲名、カバー、再生状態が Yandex Music と同期しない場合、問題は Last.fm より前にあります。<strong>Tools</strong> から <strong>Settings</strong> を開き、<strong>Control health</strong> を実行して <strong>Repair controls</strong> を使います。古い接続が残る場合は Yandex Music タブを再読み込みします。</p><p>問い合わせ時は <strong>Copy diagnostics</strong> を使い、共有したくない情報を削除してください。Last.fm のパスワードやセッションキーは絶対に公開しないでください。</p>`
+      controlsBody: "<p>通常表示のサイドパネルで「<strong>ツール → クイック操作 → 操作機能の状態</strong>」を開きます。「<strong>確認を実行</strong>」の後に「<strong>操作機能を修復</strong>」を押します。必要に応じて Yandex Music のタブを再読み込みします。</p><p>問い合わせ時は <strong>診断情報をコピー</strong> を使い、共有したくない情報を削除してください。Last.fm のパスワードやセッションキーは絶対に公開しないでください。</p>",
+      playbackTitle: "再生キュー",
+      playbackBody: "<p>「<strong>再生キューを表示</strong>」で曲を再生したり評価したりできます。⋯ から次に再生する曲に指定したり、プレイリストに追加したりできます。広告、FM ラジオ、生成音楽ではキューを利用できません。</p><p>サイドパネル上部のスクロブルアイコンを押すと、Last.fm への送信待ちの記録を確認できます。各アイコンにポインターを合わせると詳細が表示されます。次に再生する曲は別のキューにあります。</p>"
     }
   },
   ko: {
@@ -1901,7 +2127,11 @@
     },
     support: {
       guidesTitle: "단계별 가이드",
-      guidesBody: "계정 설정, 네트워크 대체 경로 및 대기열 진단에 대한 자세한 가이드를 이용하세요."
+      guidesBody: "계정 설정, 네트워크 대체 경로 및 대기열 진단에 대한 자세한 가이드를 이용하세요.",
+      sourcesTitle: "Yandex Books · Kinopoisk",
+      sourcesBody: "‘<strong>도구</strong>’에서 서비스를 선택하세요. Chrome이 사이트별로 권한을 요청합니다. 탭을 열어 두면 지원되는 서비스에서 일시 정지, 15초 이동, 속도 조절을 할 수 있습니다. 도서와 동영상은 Last.fm으로 전송되지 않습니다.",
+      controlsBody: "전체 사이드 패널에서 ‘<strong>도구 → 빠른 작업 → 컨트롤 상태</strong>’을 여세요. ‘<strong>점검 실행</strong>’를 누른 다음 ‘<strong>컨트롤 복구</strong>’를 누르세요. 필요하면 Yandex Music 탭을 새로고침하세요.",
+      filesBody: "‘<strong>도구 → 설정 → OBS / 내보내기</strong>’을 여세요. ‘<strong>폴더 선택</strong>’로 전용 폴더를 지정하고 형식을 선택한 뒤 ‘<strong>재생 중 정보 파일 기록</strong>’를 켜세요. 곡을 재생한 뒤 ‘<strong>현재 트랙 지금 기록</strong>’를 눌러 파일을 확인하세요."
     },
     "guide-install": {
       metaTitle: "Yandex Music을 Last.fm에 연결 | YM Bridge",
@@ -1913,11 +2143,11 @@
       beforeTitle: "시작하기 전에",
       beforeBody: `<ul><li>Chrome을 사용하고 Yandex Music을 탭에 열어 두세요.</li><li>Chrome 웹 스토어에서 YM Bridge를 설치하세요.</li><li>Last.fm 계정을 준비하세요. 스크로블링에 Windows companion은 필요하지 않습니다.</li></ul>`,
       connectTitle: "Last.fm 계정 연결",
-      connectBody: `<ol><li>YM Bridge 사이드 패널을 열고 <strong>Tools</strong>를 펼친 뒤 <strong>Settings</strong>, <strong>Extension settings</strong>를 차례로 여세요.</li><li><strong>Last.fm setup</strong>에서 <strong>Connect Last.fm</strong>을 누르세요.</li><li>Last.fm에서 접근을 승인하세요. 반환된 세션 키는 Chrome 확장 프로그램 저장소에 보관됩니다.</li><li>패널로 돌아와 Last.fm이 <strong>connected</strong>로 표시되는지 확인하세요.</li></ol>`,
+      connectBody: "<p>전체 사이드 패널 상단의 Last.fm 아이콘을 클릭하고 ‘<strong>Last.fm 연결</strong>’을 선택하세요. Last.fm에서 접근을 허용한 다음 아이콘에 마우스를 올려 연결을 확인하세요.</p>",
       verifyTitle: "전송 확인",
-      verifyBody: `<p>Yandex Music에서 곡을 재생하고 사이드 패널을 여세요. 곡명, 아티스트, 전송 대상이 표시되어야 합니다. 정상적인 네트워크에서는 <strong>direct to Last.fm</strong>이 표시됩니다.</p><p>현재 곡을 실시간으로 처리하는 동안 대기열이 비어 있어도 정상입니다. 조건을 충족한 재생이 전송되면 <strong>Last delivery</strong>가 갱신되고 Last.fm 기록에 곡이 나타납니다.</p>`,
+      verifyBody: "<p>Yandex Music에서 곡을 재생하고 사이드 패널을 여세요. 곡명, 아티스트, 전송 대상이 표시되어야 합니다. 정상적인 네트워크에서는 <strong>Last.fm에 직접 전송</strong>이 표시됩니다.</p><p>현재 곡을 실시간으로 처리하는 동안 대기열이 비어 있어도 정상입니다. 조건을 충족한 재생이 전송되면 <strong>전송됨</strong>가 갱신되고 Last.fm 기록에 곡이 나타납니다.</p>",
       alternativeTitle: "일반 로그인을 사용할 수 없을 때",
-      alternativeBody: `<p>먼저 <strong>Connect Last.fm</strong>을 시도하세요. 직접 인증 API에 연결할 수 없으면 YM Bridge 서비스가 승인된 토큰 교환을 완료할 수 있습니다.</p><p>사용자 이름 또는 이메일과 비밀번호를 쓰는 대체 양식은 버튼을 누른 뒤에만 실행됩니다. 인증 정보는 Last.fm 세션 키를 얻기 위해 HTTPS로 한 번 전송되며, 비밀번호는 양식에서 지워지고 확장 프로그램에 저장되지 않으며 relay에도 의도적으로 기록되지 않습니다. 전체 흐름은 <a href="/privacy-policy" data-locale-link>개인정보처리방침</a>을 확인하세요.</p>`
+      alternativeBody: "<p>시간이 초과되면 YM Bridge가 자체 서비스를 통해 로그인을 시도합니다. 로그인만으로는 대체 전송이 켜지지 않습니다.</p><p>사용자 이름 또는 이메일과 비밀번호를 쓰는 대체 양식은 버튼을 누른 뒤에만 실행됩니다. 인증 정보는 Last.fm 세션 키를 얻기 위해 HTTPS로 한 번 전송되며, 비밀번호는 양식에서 지워지고 확장 프로그램에 저장되지 않으며 relay에도 의도적으로 기록되지 않습니다. 전체 흐름은 <a href=\"/privacy-policy\" data-locale-link>개인정보처리방침</a>을 확인하세요.</p>"
     },
     "guide-relay": {
       metaTitle: "Yandex Music용 Last.fm Cloud relay | YM Bridge",
@@ -1927,15 +2157,15 @@
       intro: "Cloud relay는 Last.fm API에 직접 연결할 수 없는 네트워크를 위한 선택적 대체 경로입니다. 이를 켜도 일반 직접 전송은 대체되지 않습니다.",
       imageAlt: "YM Bridge Cloud relay 및 Last.fm 설정",
       directTitle: "직접 전송이 항상 우선",
-      directBody: `<p><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> 설정은 이름 그대로 동작합니다. YM Bridge는 먼저 Chrome에서 Last.fm API로 직접 연결합니다. relay는 대체 가능한 직접 네트워크 오류가 발생한 뒤에만 사용됩니다.</p><p>직접 연결이 정상이면 패널에 <strong>Delivery target: direct to Last.fm</strong>이 표시되고 해당 스크로블에는 relay가 사용되지 않습니다.</p>`,
+      directBody: "<p><strong>직접 전송할 수 없으면 스크로블에 클라우드 릴레이 사용</strong> 설정은 이름 그대로 동작합니다. YM Bridge는 먼저 Chrome에서 Last.fm API로 직접 연결합니다. relay는 대체 가능한 직접 네트워크 오류가 발생한 뒤에만 사용됩니다.</p><p>직접 연결이 정상이면 패널에 <strong>전송 대상 · Last.fm에 직접 전송</strong>이 표시되고 해당 스크로블에는 relay가 사용되지 않습니다.</p>",
       enableTitle: "대체 경로 활성화",
-      enableBody: `<ol><li><strong>Extension settings</strong>를 열고 <strong>Cloud relay</strong>를 찾으세요.</li><li><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>를 켜세요.</li><li>처음 사용할 때 데이터 안내를 읽고 <strong>Accept and keep relay fallback</strong>을 누르세요. 동의하기 전에는 대체 전송이 시작되지 않습니다.</li></ol><p>직접 전송만 요구하려면 언제든 옵션을 끌 수 있습니다.</p>`,
+      enableBody: "<ol><li><strong>도구 → 설정 → Last.fm</strong>를 열고 <strong>클라우드 릴레이</strong>를 찾으세요.</li><li><strong>직접 전송할 수 없으면 스크로블에 클라우드 릴레이 사용</strong>를 켜세요.</li><li>처음 사용할 때 데이터 안내를 읽고 <strong>동의하고 릴레이 대체 경로 유지</strong>을 누르세요. 동의하기 전에는 대체 전송이 시작되지 않습니다.</li></ol><p>직접 전송만 요구하려면 언제든 옵션을 끌 수 있습니다.</p>",
       dataTitle: "relay가 받는 데이터",
       dataBody: `<p>직접 전송을 사용할 수 없을 때만 완료된 곡의 메타데이터와 Last.fm 세션 키가 HTTPS로 개발자가 운영하는 Cloudflare Worker에 전송되고 Last.fm으로 전달됩니다.</p><p>relay는 청취 기록, 세션 키 또는 요청 본문을 의도적으로 보관하지 않습니다. 인프라 제공자인 Cloudflare는 IP 주소와 기술적 요청 메타데이터를 처리할 수 있습니다. 자세한 내용은 <a href="/privacy-policy" data-locale-link>개인정보처리방침</a>에 있습니다.</p>`,
       batchingTitle: "일괄 처리 및 자동 복구",
-      batchingBody: `<p>대체 스크로블은 대기열에 들어가며 일반적으로 10곡 또는 30분 후 한 번에 전송됩니다. Worker 트래픽을 줄이기 위한 방식입니다. 패널은 항목을 <strong>Relay</strong>로 표시하고 대기열에 보여 줍니다.</p><p>YM Bridge는 Last.fm 직접 연결을 주기적으로 확인합니다. 연결이 복구되면 relay 설정을 지우지 않아도 새 전송이 자동으로 직접 경로로 돌아갑니다.</p>`,
+      batchingBody: "<p>대체 스크로블은 대기열에 들어가며 일반적으로 10곡 또는 30분 후 한 번에 전송됩니다. Worker 트래픽을 줄이기 위한 방식입니다. 패널은 항목을 <strong>릴레이</strong>로 표시하고 대기열에 보여 줍니다.</p><p>YM Bridge는 Last.fm 직접 연결을 주기적으로 확인합니다. 연결이 복구되면 relay 설정을 지우지 않아도 새 전송이 자동으로 직접 경로로 돌아갑니다.</p>",
       checkTitle: "작동 확인",
-      checkBody: `<ul><li>사이드 패널을 열고 <strong>Delivery target</strong>을 확인하세요.</li><li><strong>View queue</strong>에서 Relay, Retry 또는 Failed 상태를 확인하세요.</li><li>예정 시간이 지나도 묶음이 남아 있으면 <strong>Retry</strong>를 한 번 누르고 갱신된 오류를 확인하세요.</li><li>Last.fm의 <strong>connected</strong> 표시는 저장된 세션을 확인할 뿐, 현재 네트워크에서 직접 API에 연결된다는 뜻은 아닙니다.</li></ul>`
+      checkBody: "<ul><li>사이드 패널을 열고 <strong>전송 대상</strong>을 확인하세요.</li><li><strong>대기열 보기</strong>에서 릴레이, 재시도 또는 실패 상태를 확인하세요.</li><li>예정 시간이 지나도 묶음이 남아 있으면 <strong>전송 재시도</strong>를 한 번 누르고 갱신된 오류를 확인하세요.</li><li>Last.fm의 <strong>연결됨</strong> 표시는 저장된 세션을 확인할 뿐, 현재 네트워크에서 직접 API에 연결된다는 뜻은 아닙니다.</li></ul>"
     },
     "guide-queue": {
       metaTitle: "Last.fm 스크로블 수정 및 대기열 재시도 | YM Bridge",
@@ -1945,15 +2175,17 @@
       intro: "대기열은 곡을 조용히 잃는 대신 지연된 Last.fm 전송을 보여 줍니다. 상태를 통해 현재 재생과 실제로 조치가 필요한 항목을 구분할 수 있습니다.",
       imageAlt: "스크로블 상태, 대기열 및 도구가 있는 YM Bridge 사이드 패널",
       normalTitle: "빈 대기열이 정상인 경우",
-      normalBody: `<p>현재 곡은 실시간으로 처리되므로 표시되는 대기열에 남아 있을 필요가 없습니다. 따라서 <strong>Queue is empty. Current playback is being handled live.</strong>는 정상 상태입니다.</p><p>완료된 전송은 패널의 <strong>Last delivery</strong>와 Last.fm 최근 곡에서 확인하세요. 재생 중인 곡이 즉시 완료된 스크로블로 나타나지는 않습니다.</p>`,
+      normalBody: "<p>현재 곡은 실시간으로 처리되므로 표시되는 대기열에 남아 있을 필요가 없습니다. 따라서 <strong>대기열이 비어 있습니다. 현재 재생은 실시간으로 처리 중입니다.</strong>는 정상 상태입니다.</p><p>완료된 전송은 패널의 <strong>전송됨</strong>와 Last.fm 최근 곡에서 확인하세요. 재생 중인 곡이 즉시 완료된 스크로블로 나타나지는 않습니다.</p>",
       statesTitle: "대기열 상태 읽기",
-      statesBody: `<ul><li><strong>Pending</strong>: 곡이 조건을 충족하거나 다음 전송 주기를 기다립니다.</li><li><strong>Relay</strong>: 직접 전송을 사용할 수 없어 대체 묶음을 기다립니다.</li><li><strong>Retry</strong>: 이전 시도가 실패해 확장 프로그램이 다음 시도를 예약했습니다.</li><li><strong>Failed</strong>: 수동 재시도가 필요하거나 <strong>Clear failed</strong>로 제거할 수 있습니다.</li></ul>`,
+      statesBody: "<ul><li><strong>대기 중</strong>: 곡이 조건을 충족하거나 다음 전송 주기를 기다립니다.</li><li><strong>릴레이</strong>: 직접 전송을 사용할 수 없어 대체 묶음을 기다립니다.</li><li><strong>재시도</strong>: 이전 시도가 실패해 확장 프로그램이 다음 시도를 예약했습니다.</li><li><strong>실패</strong>: 수동 재시도가 필요하거나 <strong>실패 항목 지우기</strong>로 제거할 수 있습니다.</li></ul>",
       retryTitle: "안전하게 재시도",
-      retryBody: `<ol><li><strong>View queue</strong>를 여세요.</li><li><strong>Retry</strong>를 한 번 누르세요. 확장 프로그램이 가능한 전송을 실행하고 각 상태를 갱신합니다.</li><li>다시 누르기 전에 결과를 기다리세요. 네트워크 경로가 여전히 막혀 있다면 반복 클릭으로 해결되지 않습니다.</li><li><strong>Clear failed</strong>는 실패 항목을 버릴 때만 사용하세요. Last.fm을 다시 연결하지는 않습니다.</li></ol>`,
+      retryBody: "<ol><li><strong>대기열 보기</strong>를 여세요.</li><li><strong>전송 재시도</strong>를 한 번 누르세요. 확장 프로그램이 가능한 전송을 실행하고 각 상태를 갱신합니다.</li><li>다시 누르기 전에 결과를 기다리세요. 네트워크 경로가 여전히 막혀 있다면 반복 클릭으로 해결되지 않습니다.</li><li><strong>실패 항목 지우기</strong>는 실패 항목을 버릴 때만 사용하세요. Last.fm을 다시 연결하지는 않습니다.</li></ol><p>이 기록들은 다른 Last.fm 계정에 속합니다. 원래 계정에 로그인하세요.</p>",
       diagnoseTitle: "전송 경로 진단",
-      diagnoseBody: `<p>패널 상단의 <strong>Last.fm</strong>, <strong>Yandex Music</strong>, <strong>Scrobble queue</strong>를 확인하고 현재 곡 아래의 <strong>Delivery target</strong>을 읽으세요.</p><ul><li><strong>direct to Last.fm</strong>은 브라우저의 직접 경로가 활성 상태임을 뜻합니다.</li><li><strong>Cloud relay</strong>는 대체 전송 또는 일괄 처리가 활성 상태임을 뜻합니다.</li><li><strong>connected</strong>는 저장된 Last.fm 세션을 확인합니다. 직접 프로필이나 통계 요청은 네트워크에서 여전히 차단될 수 있습니다.</li></ul>`,
+      diagnoseBody: "<p>패널 상단의 <strong>Last.fm</strong>, <strong>Yandex Music</strong>, <strong>스크로블</strong>를 확인하고 현재 곡 아래의 <strong>전송 대상</strong>을 읽으세요.</p><ul><li><strong>Last.fm에 직접 전송</strong>은 브라우저의 직접 경로가 활성 상태임을 뜻합니다.</li><li><strong>클라우드 릴레이</strong>는 대체 전송 또는 일괄 처리가 활성 상태임을 뜻합니다.</li><li><strong>연결됨</strong>는 저장된 Last.fm 세션을 확인합니다. 직접 프로필이나 통계 요청은 네트워크에서 여전히 차단될 수 있습니다.</li></ul>",
       controlsTitle: "오래된 곡 정보 또는 컨트롤 복구",
-      controlsBody: `<p>곡명, 커버 또는 재생 상태가 Yandex Music을 더 이상 따라가지 않으면 문제는 Last.fm 이전 단계에 있습니다. <strong>Tools</strong>에서 <strong>Settings</strong>를 열고 <strong>Control health</strong>를 실행한 뒤 <strong>Repair controls</strong>를 사용하세요. 오래된 연결이 계속 보고되면 Yandex Music 탭을 새로고침하세요.</p><p>도움을 요청할 때 <strong>Copy diagnostics</strong>를 사용하고 공유하고 싶지 않은 정보를 지우세요. Last.fm 비밀번호나 세션 키를 절대 공개하지 마세요.</p>`
+      controlsBody: "<p>전체 사이드 패널에서 ‘<strong>도구 → 빠른 작업 → 컨트롤 상태</strong>’을 여세요. ‘<strong>점검 실행</strong>’를 누른 다음 ‘<strong>컨트롤 복구</strong>’를 누르세요. 필요하면 Yandex Music 탭을 새로고침하세요.</p><p>도움을 요청할 때 <strong>진단 정보 복사</strong>를 사용하고 공유하고 싶지 않은 정보를 지우세요. Last.fm 비밀번호나 세션 키를 절대 공개하지 마세요.</p>",
+      playbackTitle: "재생 대기열",
+      playbackBody: "<p>‘<strong>재생 대기열 표시</strong>’를 선택하면 곡을 재생하거나 평가할 수 있습니다. ⋯ 메뉴로 다음 곡을 지정하거나 재생목록에 추가하세요. 광고, FM 라디오, 생성형 스트림에서는 대기열이 제공되지 않습니다.</p><p>사이드 패널 상단의 스크로블 아이콘을 누르면 Last.fm 전송 대기 기록이 표시됩니다. 자세한 내용은 아이콘에 마우스를 올려 확인하세요. 다음에 재생할 곡은 별도 대기열에 있습니다.</p>"
     }
   },
   "zh-CN": {
@@ -1976,7 +2208,11 @@
     },
     support: {
       guidesTitle: "分步指南",
-      guidesBody: "通过详细指南完成账户设置、网络备用通道和队列诊断。"
+      guidesBody: "通过详细指南完成账户设置、网络备用通道和队列诊断。",
+      sourcesTitle: "Yandex 图书 · Kinopoisk",
+      sourcesBody: "在“<strong>工具</strong>”中选择服务。Chrome 会分别请求各个网站的访问权限。请保持标签页打开，以便在支持的服务中暂停、前后跳转 15 秒或调整速度。书籍和视频不会提交到 Last.fm。",
+      controlsBody: "在完整侧边栏中打开“<strong>工具 → 快捷操作 → 控制状态</strong>”。点击“<strong>运行检查</strong>”，然后点击“<strong>修复控制</strong>”。必要时重新加载 Yandex Music 标签页。",
+      filesBody: "打开“<strong>工具 → 设置 → OBS / 导出</strong>”。点击“<strong>选择文件夹</strong>”指定专用文件夹，选好格式并开启“<strong>写入正在播放文件</strong>”。播放一首歌，点击“<strong>立即写入当前曲目</strong>”并检查文件夹中的文件。"
     },
     "guide-install": {
       metaTitle: "将 Yandex Music 连接到 Last.fm | YM Bridge",
@@ -1988,11 +2224,11 @@
       beforeTitle: "开始之前",
       beforeBody: `<ul><li>使用 Chrome，并在标签页中保持 Yandex Music 打开。</li><li>从 Chrome 应用商店安装 YM Bridge。</li><li>准备好 Last.fm 账户。播放记录提交不需要 Windows companion。</li></ul>`,
       connectTitle: "连接 Last.fm 账户",
-      connectBody: `<ol><li>打开 YM Bridge 侧边栏，展开 <strong>Tools</strong>，选择 <strong>Settings</strong>，然后打开 <strong>Extension settings</strong>。</li><li>在 <strong>Last.fm setup</strong> 中点击 <strong>Connect Last.fm</strong>。</li><li>在 Last.fm 上批准访问。扩展程序会把返回的会话密钥保存在 Chrome 扩展程序存储中。</li><li>返回面板，确认 Last.fm 显示为 <strong>connected</strong>。</li></ol>`,
+      connectBody: "<p>在完整侧边栏顶部点击 Last.fm 图标，选择“<strong>连接 Last.fm</strong>”。在 Last.fm 上授权后，将鼠标悬停在图标上检查连接状态。</p>",
       verifyTitle: "验证传输",
-      verifyBody: `<p>在 Yandex Music 中播放曲目并打开侧边栏。应显示曲名、艺术家和传输目标。网络正常时，目标为 <strong>direct to Last.fm</strong>。</p><p>当前曲目正在实时处理时，队列为空也可能是正常状态。符合条件的收听记录发送后，<strong>Last delivery</strong> 会更新，曲目也会出现在 Last.fm 历史中。</p>`,
+      verifyBody: "<p>在 Yandex Music 中播放曲目并打开侧边栏。应显示曲名、艺术家和传输目标。网络正常时，目标为 <strong>直连 Last.fm</strong>。</p><p>当前曲目正在实时处理时，队列为空也可能是正常状态。符合条件的收听记录发送后，<strong>已发送</strong> 会更新，曲目也会出现在 Last.fm 历史中。</p>",
       alternativeTitle: "无法使用常规登录时",
-      alternativeBody: `<p>请先尝试 <strong>Connect Last.fm</strong>。如果无法访问直接认证 API，YM Bridge 可以通过其服务完成已批准令牌的交换。</p><p>只有按下按钮后，使用用户名或电子邮件和密码的备用表单才会运行。凭据仅通过 HTTPS 发送一次以获取 Last.fm 会话密钥；密码会从表单中清除，不由扩展程序保存，也不会被 relay 有意记录。完整流程请查看<a href="/privacy-policy" data-locale-link>隐私政策</a>。</p>`
+      alternativeBody: "<p>如果请求超时，YM Bridge 会尝试通过自己的服务完成登录。登录不会开启备用提交。</p><p>只有按下按钮后，使用用户名或电子邮件和密码的备用表单才会运行。凭据仅通过 HTTPS 发送一次以获取 Last.fm 会话密钥；密码会从表单中清除，不由扩展程序保存，也不会被 relay 有意记录。完整流程请查看<a href=\"/privacy-policy\" data-locale-link>隐私政策</a>。</p>"
     },
     "guide-relay": {
       metaTitle: "Yandex Music 的 Last.fm Cloud relay | YM Bridge",
@@ -2002,15 +2238,15 @@
       intro: "Cloud relay 是为无法直连 Last.fm API 的网络提供的可选备用通道。启用它不会取代正常的直接传输。",
       imageAlt: "YM Bridge 中的 Cloud relay 和 Last.fm 设置",
       directTitle: "始终优先直接传输",
-      directBody: `<p><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> 的含义就是如此：YM Bridge 首先从 Chrome 直连 Last.fm API。只有发生符合备用条件的直接网络错误后，relay 才会用于提交。</p><p>直连正常时，面板显示 <strong>Delivery target: direct to Last.fm</strong>，这些播放记录不会经过 relay。</p>`,
+      directBody: "<p><strong>直连发送不可用时使用云端中继提交播放记录</strong> 的含义就是如此：YM Bridge 首先从 Chrome 直连 Last.fm API。只有发生符合备用条件的直接网络错误后，relay 才会用于提交。</p><p>直连正常时，面板显示 <strong>发送目标 · 直连 Last.fm</strong>，这些播放记录不会经过 relay。</p>",
       enableTitle: "启用备用通道",
-      enableBody: `<ol><li>打开 <strong>Extension settings</strong> 并找到 <strong>Cloud relay</strong>。</li><li>启用 <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>。</li><li>首次使用时阅读数据说明并点击 <strong>Accept and keep relay fallback</strong>。在确认之前，备用传输不会开始。</li></ol><p>您可以随时关闭此选项，只允许直接传输。</p>`,
+      enableBody: "<ol><li>打开 <strong>工具 → 设置 → Last.fm</strong> 并找到 <strong>云端中继</strong>。</li><li>启用 <strong>直连发送不可用时使用云端中继提交播放记录</strong>。</li><li>首次使用时阅读数据说明并点击 <strong>同意并保留中继备用通道</strong>。在确认之前，备用传输不会开始。</li></ol><p>您可以随时关闭此选项，只允许直接传输。</p>",
       dataTitle: "relay 接收哪些数据",
       dataBody: `<p>仅在直接传输不可用时，已播放完成曲目的元数据和 Last.fm 会话密钥才会通过 HTTPS 发送到开发者运营的 Cloudflare Worker，并转发到 Last.fm。</p><p>relay 不会有意保存收听历史、会话密钥或请求正文。Cloudflare 作为基础设施提供商可能处理 IP 地址和技术请求元数据。完整说明请查看<a href="/privacy-policy" data-locale-link>隐私政策</a>。</p>`,
       batchingTitle: "批量传输和自动恢复",
-      batchingBody: `<p>备用播放记录会进入队列，通常在累计 10 首曲目或 30 分钟后批量发送，以减少 Worker 流量。面板会把这些项目标记为 <strong>Relay</strong> 并显示在队列中。</p><p>YM Bridge 会定期检查 Last.fm 直连。连接恢复后，新的传输会自动回到直接通道，无需清除 relay 设置。</p>`,
+      batchingBody: "<p>备用播放记录会进入队列，通常在累计 10 首曲目或 30 分钟后批量发送，以减少 Worker 流量。面板会把这些项目标记为 <strong>中继</strong> 并显示在队列中。</p><p>YM Bridge 会定期检查 Last.fm 直连。连接恢复后，新的传输会自动回到直接通道，无需清除 relay 设置。</p>",
       checkTitle: "检查是否正常工作",
-      checkBody: `<ul><li>打开侧边栏并查看 <strong>Delivery target</strong>。</li><li>打开 <strong>View queue</strong> 查看 Relay、Retry 或 Failed。</li><li>如果批次超过预定时间仍未发送，请点击一次 <strong>Retry</strong> 并查看更新后的错误。</li><li>Last.fm 的 <strong>connected</strong> 仅确认已保存会话，并不能单独证明当前网络可以访问直接 API。</li></ul>`
+      checkBody: "<ul><li>打开侧边栏并查看 <strong>发送目标</strong>。</li><li>打开 <strong>查看队列</strong> 查看 中继、重试 或 失败。</li><li>如果批次超过预定时间仍未发送，请点击一次 <strong>重新发送</strong> 并查看更新后的错误。</li><li>Last.fm 的 <strong>已连接</strong> 仅确认已保存会话，并不能单独证明当前网络可以访问直接 API。</li></ul>"
     },
     "guide-queue": {
       metaTitle: "修复 Last.fm 播放记录并重试队列 | YM Bridge",
@@ -2020,15 +2256,17 @@
       intro: "队列会显示延迟的 Last.fm 传输，而不是静默丢失曲目。通过状态可区分当前播放和真正需要处理的项目。",
       imageAlt: "包含播放记录状态、队列和工具的 YM Bridge 侧边栏",
       normalTitle: "队列为空何时属于正常情况",
-      normalBody: `<p>当前曲目会实时处理，不必一直留在可见队列中。因此 <strong>Queue is empty. Current playback is being handled live.</strong> 表示正常状态。</p><p>请通过面板的 <strong>Last delivery</strong> 和 Last.fm 最近曲目确认已完成的传输。当前正在播放的曲目不会立即显示为已完成的播放记录。</p>`,
+      normalBody: "<p>当前曲目会实时处理，不必一直留在可见队列中。因此 <strong>队列为空。当前播放正在实时处理。</strong> 表示正常状态。</p><p>请通过面板的 <strong>已发送</strong> 和 Last.fm 最近曲目确认已完成的传输。当前正在播放的曲目不会立即显示为已完成的播放记录。</p>",
       statesTitle: "识别队列状态",
-      statesBody: `<ul><li><strong>Pending</strong>：曲目正在等待满足条件或下一次传输。</li><li><strong>Relay</strong>：无法直接传输，项目正在等待备用批次。</li><li><strong>Retry</strong>：上一次尝试失败，扩展程序已安排下一次尝试。</li><li><strong>Failed</strong>：需要手动重试，或可使用 <strong>Clear failed</strong> 删除。</li></ul>`,
+      statesBody: "<ul><li><strong>待处理</strong>：曲目正在等待满足条件或下一次传输。</li><li><strong>中继</strong>：无法直接传输，项目正在等待备用批次。</li><li><strong>重试</strong>：上一次尝试失败，扩展程序已安排下一次尝试。</li><li><strong>失败</strong>：需要手动重试，或可使用 <strong>清除失败项</strong> 删除。</li></ul>",
       retryTitle: "安全重试",
-      retryBody: `<ol><li>打开 <strong>View queue</strong>。</li><li>点击一次 <strong>Retry</strong>。扩展程序会立即执行符合条件的传输并更新状态。</li><li>再次点击前请等待结果。如果网络通道仍不可用，反复点击无法修复。</li><li>仅在确定要丢弃失败项目时使用 <strong>Clear failed</strong>。它不会重新连接 Last.fm。</li></ol>`,
+      retryBody: "<ol><li>打开 <strong>查看队列</strong>。</li><li>点击一次 <strong>重新发送</strong>。扩展程序会立即执行符合条件的传输并更新状态。</li><li>再次点击前请等待结果。如果网络通道仍不可用，反复点击无法修复。</li><li>仅在确定要丢弃失败项目时使用 <strong>清除失败项</strong>。它不会重新连接 Last.fm。</li></ol><p>这些记录属于另一个 Last.fm 账户。请登录原来的账户。</p>",
       diagnoseTitle: "诊断传输通道",
-      diagnoseBody: `<p>检查面板顶部的 <strong>Last.fm</strong>、<strong>Yandex Music</strong> 和 <strong>Scrobble queue</strong>，再查看当前曲目下方的 <strong>Delivery target</strong>。</p><ul><li><strong>direct to Last.fm</strong> 表示浏览器直连通道有效。</li><li><strong>Cloud relay</strong> 表示备用传输或批量处理有效。</li><li><strong>connected</strong> 表示已保存 Last.fm 会话。当前网络仍可能阻止直接获取个人资料或统计数据。</li></ul>`,
+      diagnoseBody: "<p>检查面板顶部的 <strong>Last.fm</strong>、<strong>Yandex Music</strong> 和 <strong>播放记录提交</strong>，再查看当前曲目下方的 <strong>发送目标</strong>。</p><ul><li><strong>直连 Last.fm</strong> 表示浏览器直连通道有效。</li><li><strong>云端中继</strong> 表示备用传输或批量处理有效。</li><li><strong>已连接</strong> 表示已保存 Last.fm 会话。当前网络仍可能阻止直接获取个人资料或统计数据。</li></ul>",
       controlsTitle: "修复过期的曲目数据或控制",
-      controlsBody: `<p>如果曲名、封面或播放状态不再跟随 Yandex Music，问题发生在 Last.fm 之前。打开 <strong>Tools</strong>，选择 <strong>Settings</strong>，运行 <strong>Control health</strong>，然后使用 <strong>Repair controls</strong>。如果仍报告旧连接，请重新加载 Yandex Music 标签页。</p><p>寻求帮助时，请使用 <strong>Copy diagnostics</strong> 并删除不想分享的信息。切勿公开 Last.fm 密码或会话密钥。</p>`
+      controlsBody: "<p>在完整侧边栏中打开“<strong>工具 → 快捷操作 → 控制状态</strong>”。点击“<strong>运行检查</strong>”，然后点击“<strong>修复控制</strong>”。必要时重新加载 Yandex Music 标签页。</p><p>寻求帮助时，请使用 <strong>复制诊断信息</strong> 并删除不想分享的信息。切勿公开 Last.fm 密码或会话密钥。</p>",
+      playbackTitle: "播放队列",
+      playbackBody: "<p>点击“<strong>显示播放队列</strong>”即可播放歌曲或评价歌曲。使用 ⋯ 将歌曲设为下一首或添加到歌单。广告、FM 广播和生成式音乐不支持播放队列。</p><p>点击侧边栏顶部的播放记录图标，查看等待提交到 Last.fm 的记录。将鼠标悬停在图标上可查看详情。即将播放的歌曲在另一个队列中。</p>"
     }
   },
   "zh-TW": {
@@ -2051,7 +2289,11 @@
     },
     support: {
       guidesTitle: "逐步指南",
-      guidesBody: "透過詳細指南完成帳戶設定、網路備援和佇列診斷。"
+      guidesBody: "透過詳細指南完成帳戶設定、網路備援和佇列診斷。",
+      sourcesTitle: "Yandex 圖書 · Kinopoisk",
+      sourcesBody: "在「<strong>工具</strong>」選擇服務。Chrome 會分別要求各網站的存取權。請保持分頁開啟，即可在支援的服務中暫停、前後跳轉 15 秒或調整速度。書籍和影片不會傳送到 Last.fm。",
+      controlsBody: "在完整側邊欄中開啟「<strong>工具 → 快速操作 → 控制狀態</strong>」。點選「<strong>執行檢查</strong>」，再點選「<strong>修復控制</strong>」。必要時請重新載入 Yandex Music 分頁。",
+      filesBody: "開啟「<strong>工具 → 設定 → OBS / 匯出</strong>」。點選「<strong>選擇資料夾</strong>」指定專用資料夾，選好格式並啟用「<strong>寫入正在播放檔案</strong>」。播放歌曲，點選「<strong>立即寫入當前曲目</strong>」並檢查資料夾中的檔案。"
     },
     "guide-install": {
       metaTitle: "將 Yandex Music 連接到 Last.fm | YM Bridge",
@@ -2063,11 +2305,11 @@
       beforeTitle: "開始之前",
       beforeBody: `<ul><li>使用 Chrome，並在分頁中保持 Yandex Music 開啟。</li><li>從 Chrome 線上應用程式商店安裝 YM Bridge。</li><li>準備好 Last.fm 帳戶。播放記錄提交不需要 Windows companion。</li></ul>`,
       connectTitle: "連接 Last.fm 帳戶",
-      connectBody: `<ol><li>開啟 YM Bridge 側邊欄，展開 <strong>Tools</strong>，選擇 <strong>Settings</strong>，再開啟 <strong>Extension settings</strong>。</li><li>在 <strong>Last.fm setup</strong> 中按下 <strong>Connect Last.fm</strong>。</li><li>在 Last.fm 核准存取。擴充功能會將傳回的工作階段金鑰儲存在 Chrome 擴充功能儲存空間。</li><li>返回面板，確認 Last.fm 顯示為 <strong>connected</strong>。</li></ol>`,
+      connectBody: "<p>在完整側邊欄頂端點選 Last.fm 圖示，選擇「<strong>連接 Last.fm</strong>」。在 Last.fm 授權後，將滑鼠游標移至圖示上查看連線狀態。</p>",
       verifyTitle: "驗證傳送",
-      verifyBody: `<p>在 Yandex Music 播放曲目並開啟側邊欄。應顯示曲名、藝術家和傳送目標。網路正常時，目標為 <strong>direct to Last.fm</strong>。</p><p>目前曲目正在即時處理時，佇列為空也可能是正常狀態。符合條件的收聽記錄送出後，<strong>Last delivery</strong> 會更新，曲目也會出現在 Last.fm 記錄中。</p>`,
+      verifyBody: "<p>在 Yandex Music 播放曲目並開啟側邊欄。應顯示曲名、藝術家和傳送目標。網路正常時，目標為 <strong>直連 Last.fm</strong>。</p><p>目前曲目正在即時處理時，佇列為空也可能是正常狀態。符合條件的收聽記錄送出後，<strong>已傳送</strong> 會更新，曲目也會出現在 Last.fm 記錄中。</p>",
       alternativeTitle: "無法使用一般登入時",
-      alternativeBody: `<p>請先嘗試 <strong>Connect Last.fm</strong>。如果無法連接直接驗證 API，YM Bridge 可以透過其服務完成已核准權杖的交換。</p><p>只有按下按鈕後，使用使用者名稱或電子郵件和密碼的備援表單才會執行。憑證僅透過 HTTPS 傳送一次以取得 Last.fm 工作階段金鑰；密碼會從表單清除，不由擴充功能儲存，也不會被 relay 刻意記錄。完整流程請參閱<a href="/privacy-policy" data-locale-link>隱私權政策</a>。</p>`
+      alternativeBody: "<p>如果請求逾時，YM Bridge 會嘗試透過自己的服務完成登入。登入不會啟用備援傳送。</p><p>只有按下按鈕後，使用使用者名稱或電子郵件和密碼的備援表單才會執行。憑證僅透過 HTTPS 傳送一次以取得 Last.fm 工作階段金鑰；密碼會從表單清除，不由擴充功能儲存，也不會被 relay 刻意記錄。完整流程請參閱<a href=\"/privacy-policy\" data-locale-link>隱私權政策</a>。</p>"
     },
     "guide-relay": {
       metaTitle: "Yandex Music 的 Last.fm Cloud relay | YM Bridge",
@@ -2077,15 +2319,15 @@
       intro: "Cloud relay 是為無法直接連接 Last.fm API 的網路提供的可選備援。啟用後不會取代正常的直接傳送。",
       imageAlt: "YM Bridge 中的 Cloud relay 和 Last.fm 設定",
       directTitle: "一律優先直接傳送",
-      directBody: `<p><strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong> 的含義正是如此：YM Bridge 先從 Chrome 直接連接 Last.fm API。只有發生符合備援條件的直接網路錯誤後，relay 才會用於提交。</p><p>直連正常時，面板顯示 <strong>Delivery target: direct to Last.fm</strong>，這些播放記錄不會經過 relay。</p>`,
+      directBody: "<p><strong>直連傳送不可用時使用雲端中繼提交播放紀錄</strong> 的含義正是如此：YM Bridge 先從 Chrome 直接連接 Last.fm API。只有發生符合備援條件的直接網路錯誤後，relay 才會用於提交。</p><p>直連正常時，面板顯示 <strong>傳送目標 · 直連 Last.fm</strong>，這些播放記錄不會經過 relay。</p>",
       enableTitle: "啟用備援",
-      enableBody: `<ol><li>開啟 <strong>Extension settings</strong> 並找到 <strong>Cloud relay</strong>。</li><li>啟用 <strong>Use Cloud relay for scrobbles when direct delivery is unavailable</strong>。</li><li>首次使用時閱讀資料說明並按下 <strong>Accept and keep relay fallback</strong>。確認前，備援傳送不會開始。</li></ol><p>您可以隨時關閉此選項，只允許直接傳送。</p>`,
+      enableBody: "<ol><li>開啟 <strong>工具 → 設定 → Last.fm</strong> 並找到 <strong>雲端中繼</strong>。</li><li>啟用 <strong>直連傳送不可用時使用雲端中繼提交播放紀錄</strong>。</li><li>首次使用時閱讀資料說明並按下 <strong>同意並保留中繼備用通道</strong>。確認前，備援傳送不會開始。</li></ol><p>您可以隨時關閉此選項，只允許直接傳送。</p>",
       dataTitle: "relay 接收哪些資料",
       dataBody: `<p>僅在直接傳送無法使用時，已播放完成曲目的中繼資料和 Last.fm 工作階段金鑰才會透過 HTTPS 傳送至開發者營運的 Cloudflare Worker，並轉送至 Last.fm。</p><p>relay 不會刻意保留收聽記錄、工作階段金鑰或要求本文。Cloudflare 作為基礎設施供應商可能處理 IP 位址和技術要求中繼資料。完整說明請參閱<a href="/privacy-policy" data-locale-link>隱私權政策</a>。</p>`,
       batchingTitle: "批次傳送和自動恢復",
-      batchingBody: `<p>備援播放記錄會進入佇列，通常在累積 10 首曲目或 30 分鐘後批次傳送，以減少 Worker 流量。面板會將項目標示為 <strong>Relay</strong> 並顯示在佇列中。</p><p>YM Bridge 會定期檢查 Last.fm 直連。連線恢復後，新的傳送會自動回到直接路徑，無需清除 relay 設定。</p>`,
+      batchingBody: "<p>備援播放記錄會進入佇列，通常在累積 10 首曲目或 30 分鐘後批次傳送，以減少 Worker 流量。面板會將項目標示為 <strong>中繼</strong> 並顯示在佇列中。</p><p>YM Bridge 會定期檢查 Last.fm 直連。連線恢復後，新的傳送會自動回到直接路徑，無需清除 relay 設定。</p>",
       checkTitle: "檢查是否正常運作",
-      checkBody: `<ul><li>開啟側邊欄並查看 <strong>Delivery target</strong>。</li><li>開啟 <strong>View queue</strong> 查看 Relay、Retry 或 Failed。</li><li>如果批次超過預定時間仍未傳送，請按一次 <strong>Retry</strong> 並查看更新後的錯誤。</li><li>Last.fm 的 <strong>connected</strong> 僅確認已儲存工作階段，無法單獨證明目前網路可連接直接 API。</li></ul>`
+      checkBody: "<ul><li>開啟側邊欄並查看 <strong>傳送目標</strong>。</li><li>開啟 <strong>查看佇列</strong> 查看 中繼、重試 或 失敗。</li><li>如果批次超過預定時間仍未傳送，請按一次 <strong>重新傳送</strong> 並查看更新後的錯誤。</li><li>Last.fm 的 <strong>已連接</strong> 僅確認已儲存工作階段，無法單獨證明目前網路可連接直接 API。</li></ul>"
     },
     "guide-queue": {
       metaTitle: "修復 Last.fm 播放記錄並重試佇列 | YM Bridge",
@@ -2095,15 +2337,17 @@
       intro: "佇列會顯示延遲的 Last.fm 傳送，而不是悄悄遺失曲目。透過狀態可區分目前播放和真正需要處理的項目。",
       imageAlt: "包含播放記錄狀態、佇列和工具的 YM Bridge 側邊欄",
       normalTitle: "佇列為空何時屬於正常情況",
-      normalBody: `<p>目前曲目會即時處理，不必一直留在可見佇列中。因此 <strong>Queue is empty. Current playback is being handled live.</strong> 表示正常狀態。</p><p>請透過面板的 <strong>Last delivery</strong> 和 Last.fm 最近曲目確認已完成的傳送。目前播放的曲目不會立即顯示為已完成的播放記錄。</p>`,
+      normalBody: "<p>目前曲目會即時處理，不必一直留在可見佇列中。因此 <strong>佇列為空。當前播放正在實時處理。</strong> 表示正常狀態。</p><p>請透過面板的 <strong>已傳送</strong> 和 Last.fm 最近曲目確認已完成的傳送。目前播放的曲目不會立即顯示為已完成的播放記錄。</p>",
       statesTitle: "識別佇列狀態",
-      statesBody: `<ul><li><strong>Pending</strong>：曲目正在等待符合條件或下一次傳送。</li><li><strong>Relay</strong>：無法直接傳送，項目正在等待備援批次。</li><li><strong>Retry</strong>：上一次嘗試失敗，擴充功能已排定下一次嘗試。</li><li><strong>Failed</strong>：需要手動重試，或可使用 <strong>Clear failed</strong> 移除。</li></ul>`,
+      statesBody: "<ul><li><strong>待處理</strong>：曲目正在等待符合條件或下一次傳送。</li><li><strong>中繼</strong>：無法直接傳送，項目正在等待備援批次。</li><li><strong>重試</strong>：上一次嘗試失敗，擴充功能已排定下一次嘗試。</li><li><strong>失敗</strong>：需要手動重試，或可使用 <strong>清除失敗項</strong> 移除。</li></ul>",
       retryTitle: "安全重試",
-      retryBody: `<ol><li>開啟 <strong>View queue</strong>。</li><li>按一次 <strong>Retry</strong>。擴充功能會立即執行符合條件的傳送並更新狀態。</li><li>再次按下前請等待結果。如果網路路徑仍無法使用，重複按下也無法修復。</li><li>僅在確定要捨棄失敗項目時使用 <strong>Clear failed</strong>。它不會重新連接 Last.fm。</li></ol>`,
+      retryBody: "<ol><li>開啟 <strong>查看佇列</strong>。</li><li>按一次 <strong>重新傳送</strong>。擴充功能會立即執行符合條件的傳送並更新狀態。</li><li>再次按下前請等待結果。如果網路路徑仍無法使用，重複按下也無法修復。</li><li>僅在確定要捨棄失敗項目時使用 <strong>清除失敗項</strong>。它不會重新連接 Last.fm。</li></ol><p>這些紀錄屬於另一個 Last.fm 帳戶。請登入原來的帳戶。</p>",
       diagnoseTitle: "診斷傳送路徑",
-      diagnoseBody: `<p>檢查面板頂端的 <strong>Last.fm</strong>、<strong>Yandex Music</strong> 和 <strong>Scrobble queue</strong>，再查看目前曲目下方的 <strong>Delivery target</strong>。</p><ul><li><strong>direct to Last.fm</strong> 表示瀏覽器直連路徑有效。</li><li><strong>Cloud relay</strong> 表示備援傳送或批次處理有效。</li><li><strong>connected</strong> 表示已儲存 Last.fm 工作階段。目前網路仍可能封鎖直接取得個人資料或統計資料。</li></ul>`,
+      diagnoseBody: "<p>檢查面板頂端的 <strong>Last.fm</strong>、<strong>Yandex Music</strong> 和 <strong>播放紀錄提交</strong>，再查看目前曲目下方的 <strong>傳送目標</strong>。</p><ul><li><strong>直連 Last.fm</strong> 表示瀏覽器直連路徑有效。</li><li><strong>雲端中繼</strong> 表示備援傳送或批次處理有效。</li><li><strong>已連接</strong> 表示已儲存 Last.fm 工作階段。目前網路仍可能封鎖直接取得個人資料或統計資料。</li></ul>",
       controlsTitle: "修復過期的曲目資料或控制",
-      controlsBody: `<p>如果曲名、封面或播放狀態不再跟隨 Yandex Music，問題發生在 Last.fm 之前。開啟 <strong>Tools</strong>，選擇 <strong>Settings</strong>，執行 <strong>Control health</strong>，再使用 <strong>Repair controls</strong>。如果仍回報舊連線，請重新載入 Yandex Music 分頁。</p><p>尋求協助時，請使用 <strong>Copy diagnostics</strong> 並移除不想分享的資訊。切勿公開 Last.fm 密碼或工作階段金鑰。</p>`
+      controlsBody: "<p>在完整側邊欄中開啟「<strong>工具 → 快速操作 → 控制狀態</strong>」。點選「<strong>執行檢查</strong>」，再點選「<strong>修復控制</strong>」。必要時請重新載入 Yandex Music 分頁。</p><p>尋求協助時，請使用 <strong>複製診斷資訊</strong> 並移除不想分享的資訊。切勿公開 Last.fm 密碼或工作階段金鑰。</p>",
+      playbackTitle: "播放佇列",
+      playbackBody: "<p>點選「<strong>顯示播放佇列</strong>」即可播放歌曲或評價歌曲。透過 ⋯ 將歌曲排在下一首或加入播放清單。廣告、FM 廣播與生成式音樂不支援播放佇列。</p><p>點選側邊欄頂端的播放記錄圖示，查看等待傳送到 Last.fm 的記錄。將滑鼠游標移至圖示上可查看詳細資訊。接下來播放的歌曲有獨立的佇列。</p>"
     }
   }
 }));

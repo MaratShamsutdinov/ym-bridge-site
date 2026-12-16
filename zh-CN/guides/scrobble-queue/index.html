@@ -13,13 +13,13 @@
   <meta property="og:image" content="https://www.ym-bridge.mytunnel.us.com/assets/showcase-scrobble-queue.png">
   <link rel="icon" href="/assets/icon128.png">
   <script src="/site-theme.1ef1088fe96be67f.js"></script>
-  <link rel="stylesheet" href="/site.7e4f51877d38f4db.css">
-  <script src="/site-guides-i18n.3f4b650aa9c1f8f6.js" defer></script>
-  <script src="/site-he.3e7eee0b70139a5c.js" defer></script>
-  <script src="/site-i18n.087a6af0c9b9f464.js" defer></script>
+  <link rel="stylesheet" href="/site.657e84c59435a178.css">
+  <script src="/site-guides-i18n.693859ceb7256323.js" defer></script>
+  <script src="/site-he.882ce863e33ec3b7.js" defer></script>
+  <script src="/site-i18n.c8a428ee2a75b0aa.js" defer></script>
   <script src="/site-lightbox.bf031311b6f4059e.js" defer></script>
   <title>修复 Last.fm 播放记录并重试队列 | YM Bridge</title>
-<link href="https://www.ym-bridge.mytunnel.us.com/zh-CN/guides/scrobble-queue/" rel="canonical"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="x-default" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/de/guides/scrobble-queue/" hreflang="de" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="en" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/es/guides/scrobble-queue/" hreflang="es" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/fr/guides/scrobble-queue/" hreflang="fr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/he/guides/scrobble-queue/" hreflang="he" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ja/guides/scrobble-queue/" hreflang="ja" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ko/guides/scrobble-queue/" hreflang="ko" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pl/guides/scrobble-queue/" hreflang="pl" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pt-BR/guides/scrobble-queue/" hreflang="pt-BR" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ro/guides/scrobble-queue/" hreflang="ro" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ru/guides/scrobble-queue/" hreflang="ru" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/tr/guides/scrobble-queue/" hreflang="tr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/uk/guides/scrobble-queue/" hreflang="uk" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-CN/guides/scrobble-queue/" hreflang="zh-CN" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-TW/guides/scrobble-queue/" hreflang="zh-TW" rel="alternate"></head>
+<script data-measurement-id="G-1Y013QTLXC" defer src="/site-analytics.2a0b855b37a1fcea.js"></script><link href="https://www.ym-bridge.mytunnel.us.com/zh-CN/guides/scrobble-queue/" rel="canonical"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="x-default" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/de/guides/scrobble-queue/" hreflang="de" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="en" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/es/guides/scrobble-queue/" hreflang="es" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/fr/guides/scrobble-queue/" hreflang="fr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/he/guides/scrobble-queue/" hreflang="he" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ja/guides/scrobble-queue/" hreflang="ja" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ko/guides/scrobble-queue/" hreflang="ko" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pl/guides/scrobble-queue/" hreflang="pl" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pt-BR/guides/scrobble-queue/" hreflang="pt-BR" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ro/guides/scrobble-queue/" hreflang="ro" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ru/guides/scrobble-queue/" hreflang="ru" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/tr/guides/scrobble-queue/" hreflang="tr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/uk/guides/scrobble-queue/" hreflang="uk" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-CN/guides/scrobble-queue/" hreflang="zh-CN" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-TW/guides/scrobble-queue/" hreflang="zh-TW" rel="alternate"></head>
 <body class="document-page guide-page">
   <a class="skip-link" href="#main" data-i18n="common.skip">跳到内容</a>
 
@@ -97,6 +97,7 @@
       <div class="guide-layout">
         <nav class="guide-toc" aria-label="本页内容" data-i18n-aria="common.onThisPage">
           <strong data-i18n="common.onThisPage">本页内容</strong>
+          <a href="#playback-queue" data-i18n="guide-queue.playbackTitle">播放队列</a>
           <a href="#normal" data-i18n="guide-queue.normalTitle">队列为空何时属于正常情况</a>
           <a href="#states" data-i18n="guide-queue.statesTitle">识别队列状态</a>
           <a href="#retry" data-i18n="guide-queue.retryTitle">安全重试</a>
@@ -109,29 +110,34 @@
             <img src="/assets/showcase-scrobble-queue.png" alt="包含播放记录状态、队列和工具的 YM Bridge 侧边栏" data-i18n-alt="guide-queue.imageAlt" width="1280" height="800">
           </figure>
 
+          <section class="guide-section" id="playback-queue">
+            <h2 data-i18n="guide-queue.playbackTitle">播放队列</h2>
+            <div data-i18n-html="guide-queue.playbackBody"><p>点击“<strong>显示播放队列</strong>”即可播放歌曲或评价歌曲。使用 ⋯ 将歌曲设为下一首或添加到歌单。广告、FM 广播和生成式音乐不支持播放队列。</p><p>点击侧边栏顶部的播放记录图标，查看等待提交到 Last.fm 的记录。将鼠标悬停在图标上可查看详情。即将播放的歌曲在另一个队列中。</p></div>
+          </section>
+
           <section class="guide-section" id="normal">
             <h2 data-i18n="guide-queue.normalTitle">队列为空何时属于正常情况</h2>
-            <div data-i18n-html="guide-queue.normalBody"><p>当前曲目会实时处理，不必一直留在可见队列中。因此 <strong>Queue is empty. Current playback is being handled live.</strong> 表示正常状态。</p><p>请通过面板的 <strong>Last delivery</strong> 和 Last.fm 最近曲目确认已完成的传输。当前正在播放的曲目不会立即显示为已完成的播放记录。</p></div>
+            <div data-i18n-html="guide-queue.normalBody"><p>当前曲目会实时处理，不必一直留在可见队列中。因此 <strong>队列为空。当前播放正在实时处理。</strong> 表示正常状态。</p><p>请通过面板的 <strong>已发送</strong> 和 Last.fm 最近曲目确认已完成的传输。当前正在播放的曲目不会立即显示为已完成的播放记录。</p></div>
           </section>
 
           <section class="guide-section" id="states">
             <h2 data-i18n="guide-queue.statesTitle">识别队列状态</h2>
-            <div data-i18n-html="guide-queue.statesBody"><ul><li><strong>Pending</strong>：曲目正在等待满足条件或下一次传输。</li><li><strong>Relay</strong>：无法直接传输，项目正在等待备用批次。</li><li><strong>Retry</strong>：上一次尝试失败，扩展程序已安排下一次尝试。</li><li><strong>Failed</strong>：需要手动重试，或可使用 <strong>Clear failed</strong> 删除。</li></ul></div>
+            <div data-i18n-html="guide-queue.statesBody"><ul><li><strong>待处理</strong>：曲目正在等待满足条件或下一次传输。</li><li><strong>中继</strong>：无法直接传输，项目正在等待备用批次。</li><li><strong>重试</strong>：上一次尝试失败，扩展程序已安排下一次尝试。</li><li><strong>失败</strong>：需要手动重试，或可使用 <strong>清除失败项</strong> 删除。</li></ul></div>
           </section>
 
           <section class="guide-section" id="retry">
             <h2 data-i18n="guide-queue.retryTitle">安全重试</h2>
-            <div data-i18n-html="guide-queue.retryBody"><ol><li>打开 <strong>View queue</strong>。</li><li>点击一次 <strong>Retry</strong>。扩展程序会立即执行符合条件的传输并更新状态。</li><li>再次点击前请等待结果。如果网络通道仍不可用，反复点击无法修复。</li><li>仅在确定要丢弃失败项目时使用 <strong>Clear failed</strong>。它不会重新连接 Last.fm。</li></ol></div>
+            <div data-i18n-html="guide-queue.retryBody"><ol><li>打开 <strong>查看队列</strong>。</li><li>点击一次 <strong>重新发送</strong>。扩展程序会立即执行符合条件的传输并更新状态。</li><li>再次点击前请等待结果。如果网络通道仍不可用，反复点击无法修复。</li><li>仅在确定要丢弃失败项目时使用 <strong>清除失败项</strong>。它不会重新连接 Last.fm。</li></ol><p>这些记录属于另一个 Last.fm 账户。请登录原来的账户。</p></div>
           </section>
 
           <section class="guide-section" id="diagnose">
             <h2 data-i18n="guide-queue.diagnoseTitle">诊断传输通道</h2>
-            <div data-i18n-html="guide-queue.diagnoseBody"><p>检查面板顶部的 <strong>Last.fm</strong>、<strong>Yandex Music</strong> 和 <strong>Scrobble queue</strong>，再查看当前曲目下方的 <strong>Delivery target</strong>。</p><ul><li><strong>direct to Last.fm</strong> 表示浏览器直连通道有效。</li><li><strong>Cloud relay</strong> 表示备用传输或批量处理有效。</li><li><strong>connected</strong> 表示已保存 Last.fm 会话。当前网络仍可能阻止直接获取个人资料或统计数据。</li></ul></div>
+            <div data-i18n-html="guide-queue.diagnoseBody"><p>检查面板顶部的 <strong>Last.fm</strong>、<strong>Yandex Music</strong> 和 <strong>播放记录提交</strong>，再查看当前曲目下方的 <strong>发送目标</strong>。</p><ul><li><strong>直连 Last.fm</strong> 表示浏览器直连通道有效。</li><li><strong>云端中继</strong> 表示备用传输或批量处理有效。</li><li><strong>已连接</strong> 表示已保存 Last.fm 会话。当前网络仍可能阻止直接获取个人资料或统计数据。</li></ul></div>
           </section>
 
           <section class="guide-section" id="controls">
             <h2 data-i18n="guide-queue.controlsTitle">修复过期的曲目数据或控制</h2>
-            <div data-i18n-html="guide-queue.controlsBody"><p>如果曲名、封面或播放状态不再跟随 Yandex Music，问题发生在 Last.fm 之前。打开 <strong>Tools</strong>，选择 <strong>Settings</strong>，运行 <strong>Control health</strong>，然后使用 <strong>Repair controls</strong>。如果仍报告旧连接，请重新加载 Yandex Music 标签页。</p><p>寻求帮助时，请使用 <strong>Copy diagnostics</strong> 并删除不想分享的信息。切勿公开 Last.fm 密码或会话密钥。</p></div>
+            <div data-i18n-html="guide-queue.controlsBody"><p>在完整侧边栏中打开“<strong>工具 → 快捷操作 → 控制状态</strong>”。点击“<strong>运行检查</strong>”，然后点击“<strong>修复控制</strong>”。必要时重新加载 Yandex Music 标签页。</p><p>寻求帮助时，请使用 <strong>复制诊断信息</strong> 并删除不想分享的信息。切勿公开 Last.fm 密码或会话密钥。</p></div>
           </section>
 
           <section class="related-guides" aria-label="相关指南" data-i18n-aria="common.relatedGuides">
@@ -161,14 +167,14 @@
         <img src="/assets/icon128.png" alt="" width="34" height="34">
         <span>Yandex Music to Last.fm Bridge</span>
       </div>
-      <div class="footer-links">
+      <div class="footer-links"><a dir="ltr" href="https://ymbridge.app/zh-CN/">ymbridge.app ↗</a>
         <a href="https://www.ym-bridge.mytunnel.us.com/zh-CN/#guides" data-locale-link="" data-i18n="common.guides">指南</a>
         <a href="https://www.ym-bridge.mytunnel.us.com/zh-CN/privacy-policy/" data-locale-link="" data-i18n="common.privacy">隐私</a>
         <a href="https://www.ym-bridge.mytunnel.us.com/zh-CN/support/" data-locale-link="" data-i18n="common.support">支持</a>
         <a data-store-link="" href="https://chromewebstore.google.com/detail/cjemkikpabifhldcdkopinpejahljcin?utm_source=ym_bridge_site&utm_medium=referral&utm_campaign=localized_site&utm_content=zh-CN_guide-queue" target="_blank" rel="noreferrer" data-i18n="common.store">Chrome 应用商店</a>
-      </div>
+      <button data-analytics-settings="" type="button">统计设置</button></div>
       <p data-i18n="common.disclaimer">独立项目，与 Yandex 或 Last.fm 无隶属关系。</p>
     </div>
   </footer>
-</body>
+<aside aria-labelledby="analytics-title" hidden data-analytics-banner=""><h2 id="analytics-title">网站访问统计</h2><p>是否允许使用 Google Analytics 的可选 Cookie 来统计页面浏览量、流量来源和 Chrome 应用商店链接的点击次数？ <a href="https://www.ym-bridge.mytunnel.us.com/zh-CN/privacy-policy/#site-analytics">隐私政策</a></p><div class="analytics-actions"><button data-analytics-choice="allow" type="button">允许</button><button data-analytics-choice="decline" type="button">拒绝</button></div></aside></body>
 </html>

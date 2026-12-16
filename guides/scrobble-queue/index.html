@@ -13,13 +13,13 @@
   <meta property="og:image" content="https://www.ym-bridge.mytunnel.us.com/assets/showcase-scrobble-queue.png">
   <link rel="icon" href="/assets/icon128.png">
   <script src="/site-theme.1ef1088fe96be67f.js"></script>
-  <link rel="stylesheet" href="/site.7e4f51877d38f4db.css">
-  <script src="/site-guides-i18n.3f4b650aa9c1f8f6.js" defer></script>
-  <script src="/site-he.3e7eee0b70139a5c.js" defer></script>
-  <script src="/site-i18n.087a6af0c9b9f464.js" defer></script>
+  <link rel="stylesheet" href="/site.657e84c59435a178.css">
+  <script src="/site-guides-i18n.693859ceb7256323.js" defer></script>
+  <script src="/site-he.882ce863e33ec3b7.js" defer></script>
+  <script src="/site-i18n.c8a428ee2a75b0aa.js" defer></script>
   <script src="/site-lightbox.bf031311b6f4059e.js" defer></script>
   <title>Fix Missing Last.fm Scrobbles and Retry the Queue | YM Bridge</title>
-<link href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" rel="canonical"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="x-default" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/de/guides/scrobble-queue/" hreflang="de" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="en" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/es/guides/scrobble-queue/" hreflang="es" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/fr/guides/scrobble-queue/" hreflang="fr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/he/guides/scrobble-queue/" hreflang="he" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ja/guides/scrobble-queue/" hreflang="ja" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ko/guides/scrobble-queue/" hreflang="ko" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pl/guides/scrobble-queue/" hreflang="pl" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pt-BR/guides/scrobble-queue/" hreflang="pt-BR" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ro/guides/scrobble-queue/" hreflang="ro" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ru/guides/scrobble-queue/" hreflang="ru" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/tr/guides/scrobble-queue/" hreflang="tr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/uk/guides/scrobble-queue/" hreflang="uk" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-CN/guides/scrobble-queue/" hreflang="zh-CN" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-TW/guides/scrobble-queue/" hreflang="zh-TW" rel="alternate"></head>
+<script data-measurement-id="G-1Y013QTLXC" defer src="/site-analytics.2a0b855b37a1fcea.js"></script><link href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" rel="canonical"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="x-default" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/de/guides/scrobble-queue/" hreflang="de" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/guides/scrobble-queue/" hreflang="en" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/es/guides/scrobble-queue/" hreflang="es" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/fr/guides/scrobble-queue/" hreflang="fr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/he/guides/scrobble-queue/" hreflang="he" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ja/guides/scrobble-queue/" hreflang="ja" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ko/guides/scrobble-queue/" hreflang="ko" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pl/guides/scrobble-queue/" hreflang="pl" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/pt-BR/guides/scrobble-queue/" hreflang="pt-BR" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ro/guides/scrobble-queue/" hreflang="ro" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/ru/guides/scrobble-queue/" hreflang="ru" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/tr/guides/scrobble-queue/" hreflang="tr" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/uk/guides/scrobble-queue/" hreflang="uk" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-CN/guides/scrobble-queue/" hreflang="zh-CN" rel="alternate"><link data-i18n-alternate="" href="https://www.ym-bridge.mytunnel.us.com/zh-TW/guides/scrobble-queue/" hreflang="zh-TW" rel="alternate"></head>
 <body class="document-page guide-page">
   <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
 
@@ -97,6 +97,7 @@
       <div class="guide-layout">
         <nav class="guide-toc" aria-label="On this page" data-i18n-aria="common.onThisPage">
           <strong data-i18n="common.onThisPage">On this page</strong>
+          <a href="#playback-queue" data-i18n="guide-queue.playbackTitle">Playback queue</a>
           <a href="#normal" data-i18n="guide-queue.normalTitle">When an empty queue is normal</a>
           <a href="#states" data-i18n="guide-queue.statesTitle">Read the queue states</a>
           <a href="#retry" data-i18n="guide-queue.retryTitle">Retry safely</a>
@@ -109,9 +110,14 @@
             <img src="/assets/showcase-scrobble-queue.png" alt="YM Bridge side panel with scrobble status, queue access and tools" data-i18n-alt="guide-queue.imageAlt" width="1280" height="800">
           </figure>
 
+          <section class="guide-section" id="playback-queue">
+            <h2 data-i18n="guide-queue.playbackTitle">Playback queue</h2>
+            <div data-i18n-html="guide-queue.playbackBody"><p>Use <strong>Show playback queue</strong> next to the music menu to play or rate a song. Use ⋯ to play it next or add it to a playlist. Ads, FM radio and generative streams have no playback queue.</p><p>For Last.fm, click the scrobbling status icon at the top of the side panel. Hover over the icons for details. The delivery queue holds listens awaiting submission, separately from the upcoming songs.</p></div>
+          </section>
+
           <section class="guide-section" id="normal">
             <h2 data-i18n="guide-queue.normalTitle">When an empty queue is normal</h2>
-            <div data-i18n-html="guide-queue.normalBody"><p>The current track is handled live and does not have to remain in the visible queue. The message <strong>Queue is empty. Current playback is being handled live.</strong> is therefore a healthy state.</p><p>Use the panel's <strong>Last delivery</strong> value and your Last.fm recent tracks to confirm completed delivery. Do not expect the currently playing track to appear as a completed scrobble immediately.</p></div>
+            <div data-i18n-html="guide-queue.normalBody"><p>The current track is handled live and does not have to remain in the visible queue. The message <strong>Queue is empty. Current playback is being handled live.</strong> is therefore a healthy state.</p><p>Use the panel's <strong>Sent</strong> value and your Last.fm recent tracks to confirm completed delivery. Do not expect the currently playing track to appear as a completed scrobble immediately.</p></div>
           </section>
 
           <section class="guide-section" id="states">
@@ -121,17 +127,17 @@
 
           <section class="guide-section" id="retry">
             <h2 data-i18n="guide-queue.retryTitle">Retry safely</h2>
-            <div data-i18n-html="guide-queue.retryBody"><ol><li>Open <strong>View queue</strong>.</li><li>Press <strong>Retry</strong> once. The extension immediately runs the eligible delivery work and updates each item's status.</li><li>Wait for the result before pressing it again. If the network path is still unavailable, repeated clicks cannot repair it.</li><li>Use <strong>Clear failed</strong> only when you want to discard failed items. It does not reconnect Last.fm.</li></ol></div>
+            <div data-i18n-html="guide-queue.retryBody"><ol><li>Open <strong>View queue</strong>.</li><li>Press <strong>Retry sending</strong> once. The extension immediately runs the eligible delivery work and updates each item's status.</li><li>Wait for the result before pressing it again. If the network path is still unavailable, repeated clicks cannot repair it.</li><li>Use <strong>Clear failed</strong> only when you want to discard failed items. It does not reconnect Last.fm.</li></ol><p>These entries belong to another Last.fm account. Sign in to the original account.</p></div>
           </section>
 
           <section class="guide-section" id="diagnose">
             <h2 data-i18n="guide-queue.diagnoseTitle">Diagnose the delivery path</h2>
-            <div data-i18n-html="guide-queue.diagnoseBody"><p>Check the three status areas at the top of the panel: <strong>Last.fm</strong>, <strong>Yandex Music</strong> and <strong>Scrobble queue</strong>. Then read <strong>Delivery target</strong> below the current track.</p><ul><li><strong>direct to Last.fm</strong> means the browser API path is active.</li><li><strong>Cloud relay</strong> means fallback delivery is active or batching.</li><li><strong>connected</strong> confirms that a Last.fm session is saved. Direct profile or statistics requests can still be blocked by the current network.</li></ul></div>
+            <div data-i18n-html="guide-queue.diagnoseBody"><p>Check the three status areas at the top of the panel: <strong>Last.fm</strong>, <strong>Yandex Music</strong> and <strong>Scrobbling</strong>. Then read <strong>Delivery target</strong> below the current track.</p><ul><li><strong>direct to Last.fm</strong> means the browser API path is active.</li><li><strong>Cloud relay</strong> means fallback delivery is active or batching.</li><li><strong>connected</strong> confirms that a Last.fm session is saved. Direct profile or statistics requests can still be blocked by the current network.</li></ul></div>
           </section>
 
           <section class="guide-section" id="controls">
             <h2 data-i18n="guide-queue.controlsTitle">Repair stale track data or controls</h2>
-            <div data-i18n-html="guide-queue.controlsBody"><p>If the title, artwork or playback state no longer follows Yandex Music, the delivery problem starts before Last.fm. Open <strong>Tools</strong>, choose <strong>Settings</strong>, run <strong>Control health</strong>, then use <strong>Repair controls</strong>. Reload the Yandex Music tab if the check still reports stale hooks.</p><p>When asking for help, use <strong>Copy diagnostics</strong> and remove anything you do not want to share. Never publish a Last.fm password or session key.</p></div>
+            <div data-i18n-html="guide-queue.controlsBody"><p>In the full side panel, go to <strong>Tools → Quick actions → Control health</strong>. Select <strong>Run checks</strong>, then <strong>Repair controls</strong>. If needed, reload the Yandex Music tab.</p><p>When asking for help, use <strong>Copy diagnostics</strong> and remove anything you do not want to share. Never publish a Last.fm password or session key.</p></div>
           </section>
 
           <section class="related-guides" aria-label="Related guides" data-i18n-aria="common.relatedGuides">
@@ -161,14 +167,14 @@
         <img src="/assets/icon128.png" alt="" width="34" height="34">
         <span>Yandex Music to Last.fm Bridge</span>
       </div>
-      <div class="footer-links">
+      <div class="footer-links"><a dir="ltr" href="https://ymbridge.app/">ymbridge.app ↗</a>
         <a href="https://www.ym-bridge.mytunnel.us.com/#guides" data-locale-link="" data-i18n="common.guides">Guides</a>
         <a href="https://www.ym-bridge.mytunnel.us.com/privacy-policy" data-locale-link="" data-i18n="common.privacy">Privacy</a>
         <a href="https://www.ym-bridge.mytunnel.us.com/support" data-locale-link="" data-i18n="common.support">Support</a>
         <a data-store-link="" href="https://chromewebstore.google.com/detail/cjemkikpabifhldcdkopinpejahljcin?utm_source=ym_bridge_site&utm_medium=referral&utm_campaign=localized_site&utm_content=en_guide-queue" target="_blank" rel="noreferrer" data-i18n="common.store">Chrome Web Store</a>
-      </div>
+      <button data-analytics-settings="" type="button">Analytics settings</button></div>
       <p data-i18n="common.disclaimer">Independent project. Not affiliated with Yandex or Last.fm.</p>
     </div>
   </footer>
-</body>
+<aside aria-labelledby="analytics-title" hidden data-analytics-banner=""><h2 id="analytics-title">Site analytics</h2><p>May we use optional Google Analytics cookies to measure page views, traffic sources and clicks through to the Chrome Web Store? <a href="https://www.ym-bridge.mytunnel.us.com/privacy-policy#site-analytics">Privacy Policy</a></p><div class="analytics-actions"><button data-analytics-choice="allow" type="button">Allow</button><button data-analytics-choice="decline" type="button">Decline</button></div></aside></body>
 </html>
