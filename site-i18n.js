@@ -2642,14 +2642,16 @@ function updateYmBridgeMeta(locale, page) {
 }
 
 
-function updateYmBridgeStoreLinks(locale, page) {
-  document.querySelectorAll("[data-store-link]").forEach(link => {
-    const url = new URL(YM_BRIDGE_STORE_URL);
-    url.searchParams.set("utm_source", "ym_bridge_site");
-    url.searchParams.set("utm_medium", "referral");
-    url.searchParams.set("utm_campaign", "localized_site");
-    url.searchParams.set("utm_content", `${locale}_${page}`);
-    link.href = url.toString();
+// Both the static build and client-side translations use this attribution.
+// Never forward the visitor's query string, fragment or referrer to the store.
+function updateYmBridgeStoreLinks(root, locale, page) {
+  const url = new URL(YM_BRIDGE_STORE_URL);
+  url.searchParams.set("utm_source", "ym_bridge_legacy");
+  url.searchParams.set("utm_medium", "referral");
+  url.searchParams.set("utm_campaign", "localized_site");
+  url.searchParams.set("utm_content", `${locale}_${page}`);
+  root.querySelectorAll("[data-store-link]").forEach(link => {
+    link.setAttribute("href", url.href);
   });
 }
 
@@ -2688,7 +2690,7 @@ function applyYmBridgeLocale(locale, preference) {
   });
 
   updateYmBridgeMeta(locale, page);
-  updateYmBridgeStoreLinks(locale, page);
+  updateYmBridgeStoreLinks(document, locale, page);
   updateYmBridgeLocaleLinks(locale);
   document.dispatchEvent(new CustomEvent("ymbridge:localechange", {
     detail: { locale, preference }
@@ -2745,6 +2747,7 @@ if (typeof module !== "undefined" && module.exports) {
     pagePaths: YM_BRIDGE_PAGE_PATHS,
     localeFromPath: ymBridgeLocaleFromPath,
     pageFromPath: ymBridgePageFromPath,
-    localizeUrl: localizeYmBridgeUrl
+    localizeUrl: localizeYmBridgeUrl,
+    updateStoreLinks: updateYmBridgeStoreLinks
   };
 }
